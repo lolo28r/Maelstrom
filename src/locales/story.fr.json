@@ -734,7 +734,13 @@
         "prompt": "Prononcer la prière",
         "placeholder": "Saisissez la formule...",
         "answer": "Mère qui veille derrière toute naissance, recevez-moi entre vos mains.",
-        "coreWords": ["mère", "veille", "naissance", "recevez", "mains"],
+        "coreWords": [
+          "mère",
+          "veille",
+          "naissance",
+          "recevez",
+          "mains"
+        ],
         "submit": "Prononcer",
         "cancel": "Se relever",
         "wrong": "Le silence ne change pas. Ce ne sont pas les bons mots.",
@@ -1155,119 +1161,146 @@
       },
       "opening": [
         {
-          "speaker": "characters.laurence",
-          "text": "Je reviens du camp. J'ai vu les registres et la fosse derrière la chapelle."
-        },
-        {
           "speaker": "characters.fatherThomas",
-          "text": "Vous êtes descendu sous la chapelle ?"
+          "text": "Laurence ! Que le Seigneur vous garde. Je suis heureux de vous revoir."
         },
         {
           "speaker": "characters.laurence",
-          "text": "Vous savez donc ce qu'il y a en bas."
+          "text": "Mon père... Il faut que nous parlions."
         },
         {
           "speaker": "characters.fatherThomas",
-          "text": "Ne haussez pas la voix. Qu'avez-vous vu en bas ?"
+          "text": "Venez, mon enfant."
         },
         {
           "speaker": "characters.laurence",
-          "text": "Une statue. J'ai récité la prière et la trappe s'est ouverte. C'est à elle que vos fidèles s'adressent ?"
+          "text": "Je suis allé dans les marais, hier.",
+          "pauseAfter": 1200
         },
         {
           "speaker": "characters.fatherThomas",
-          "text": "Oui. C'est moi qui ai consacré cette salle."
+          "text": "Je vois."
         },
         {
           "speaker": "characters.laurence",
-          "text": "Et le camp ?"
+          "text": "J'ai trouvé le camp. Et je suis descendu sous la chapelle."
         },
         {
           "speaker": "characters.fatherThomas",
-          "text": "Je leur ai demandé de se réunir là-bas. C'est moi qui organise les prières et les cérémonies."
+          "text": "Vous avez vu la statue ?"
         },
         {
           "speaker": "characters.laurence",
-          "text": "Quand je vous ai parlé des gens qui venaient la nuit, vous m'avez dit que vous leur aviez seulement ouvert l'église."
-        },
-        {
-          "speaker": "characters.fatherThomas",
-          "text": "Vous vouliez que je vous raconte cela au milieu de l'église ?"
+          "text": "Oui."
         },
         {
           "speaker": "characters.laurence",
-          "text": "Vous m'avez laissé vous raconter tout ce que je trouvais. Vous saviez depuis le début."
+          "text": "C'est vous qui avez installé tout cela ?"
         },
         {
           "speaker": "characters.fatherThomas",
-          "text": "Je voulais vous tenir à l'écart. Vous étiez déjà assez éprouvé par votre père."
+          "text": "C'est moi qui ai consacré ce lieu."
         },
         {
           "speaker": "characters.laurence",
-          "text": "Vous pensiez pouvoir régler cela seul ? Regardez ce qui se passe dans cette ville !"
-        },
-        {
-          "speaker": "characters.fatherThomas",
-          "text": "C'est justement pour cela qu'il est venu me trouver."
+          "text": "Mais à qui ? Cette statue n'avait rien de la Sainte Vierge.",
+          "pauseAfter": 1200
         },
         {
           "speaker": "characters.laurence",
-          "text": "Qui est venu ?"
+          "text": "Et aujourd'hui, j'ai rencontré Madame Ward."
         },
         {
           "speaker": "characters.fatherThomas",
-          "text": "Je l'appelle le Messager. Il dit que c'est lui qui s'est présenté à Marie. Je l'ai d'abord pris pour un ange, moi aussi."
+          "text": "La mère de Louise ?"
         },
         {
           "speaker": "characters.laurence",
-          "text": "Vous vous rendez compte de ce que vous dites ?"
+          "text": "Elle m'a raconté ce que vous aviez fait."
         },
         {
           "speaker": "characters.fatherThomas",
-          "text": "Asseyez-vous, Laurence. Si vous voulez comprendre, laissez-moi finir."
+          "text": "Ah..."
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Cette enfant était vraiment morte ?"
+        },
+        {
+          "speaker": "characters.fatherThomas",
+          "text": "Oui, Laurence."
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Comment avez-vous fait ?"
+        },
+        {
+          "speaker": "characters.fatherThomas",
+          "text": "« Je suis la résurrection et la vie. Celui qui croit en moi vivra, quand même il serait mort. »"
+        },
+        {
+          "speaker": "characters.fatherThomas",
+          "text": "J'ai récité ces paroles de Notre Seigneur à tant de mères endeuillées..."
+        },
+        {
+          "speaker": "characters.fatherThomas",
+          "text": "Jamais je n'aurais cru pouvoir rendre à l'une d'elles son enfant."
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Alors c'est Dieu qui vous a permis de faire cela ?",
+          "pauseAfter": 2400
+        },
+        {
+          "speaker": "characters.fatherThomas",
+          "text": "Asseyez-vous, mon enfant."
+        },
+        {
+          "speaker": "characters.fatherThomas",
+          "text": "Ce que je vais vous raconter, je ne l'ai confié qu'à peu de personnes."
         }
       ],
       "cinematic": {
         "village": [
           {
             "speaker": "characters.fatherThomas",
-            "text": "Vous connaissez le récit. Marie vivait en Judée, il y a près de deux mille ans."
+            "text": "Il y a près de deux mille ans, dans une petite ville de Galilée, vivait une jeune femme du nom de Marie."
           },
           {
             "speaker": "characters.fatherThomas",
-            "text": "Je l'ai raconté si souvent à l'église que je pourrais encore vous le réciter sans ouvrir ma Bible."
+            "text": "Vous connaissez son histoire."
           }
         ],
         "mary": [
           {
             "speaker": "characters.fatherThomas",
-            "text": "Je me demandais parfois pourquoi Dieu l'avait choisie, elle."
+            "text": "De toutes les femmes de son temps, c'est elle que le Seigneur aurait choisie pour porter son Fils."
           },
           {
             "speaker": "characters.fatherThomas",
-            "text": "On nous apprenait à admirer son obéissance. On parlait moins de ce qu'elle avait dû éprouver quand il était entré chez elle."
+            "text": "Pendant des siècles, les hommes ont cherché à comprendre pourquoi."
           }
         ],
         "annunciation": [
           {
             "speaker": "characters.fatherThomas",
-            "text": "Les Écritures disent que Gabriel lui est apparu."
+            "text": "Les Écritures nous enseignent que l'ange Gabriel fut envoyé auprès d'elle."
           },
           {
             "speaker": "characters.fatherThomas",
-            "text": "Le Messager affirme que c'était lui, ce jour-là. Il ne m'a jamais donné son nom."
+            "text": "Il y a quelques mois, un homme est venu me trouver. Il prétendait avoir été ce messager."
           }
         ],
         "chosenMary": [
           {
             "speaker": "story.day4Thomas.speakers.messenger",
-            "text": "N'aie pas peur, Marie. Tu as trouvé grâce auprès de Dieu."
+            "text": "Sois sans crainte, Marie, car tu as trouvé grâce auprès de Dieu."
           }
         ],
         "cradle": [
           {
             "speaker": "story.day4Thomas.speakers.messenger",
-            "text": "Tu concevras un fils et tu lui donneras le nom de Jésus."
+            "text": "Voici que tu concevras et enfanteras un fils, et tu lui donneras le nom de Jésus."
           },
           {
             "speaker": "story.day4Thomas.speakers.messenger",
@@ -1277,153 +1310,240 @@
         "houseShadow": [
           {
             "speaker": "story.day4Thomas.speakers.messenger",
-            "text": "La puissance du Très-Haut te couvrira de son ombre."
+            "text": "L'Esprit Saint viendra sur toi, et la puissance du Très-Haut te prendra sous son ombre."
           },
           {
             "speaker": "characters.fatherThomas",
-            "text": "Marie pouvait-elle comprendre ce qu'il lui annonçait ? J'ai lu ces mots pendant des années sans jamais m'en inquiéter."
+            "text": "J'ai médité ces paroles toute ma vie."
+          },
+          {
+            "speaker": "characters.fatherThomas",
+            "text": "Mais qu'était réellement cette puissance ?"
           }
         ],
         "birth": [
           {
             "speaker": "characters.fatherThomas",
-            "text": "D'après lui, Jésus était bien un enfant humain."
+            "text": "Le Messager m'a affirmé que Marie était une femme comme les autres. Une femme pieuse, innocente, qui avait placé toute sa confiance en Dieu."
           },
           {
             "speaker": "characters.fatherThomas",
-            "text": "Mais la puissance qui avait permis sa naissance continuait d'agir en lui."
+            "text": "Et que l'enfant qu'elle mit au monde était bien un enfant des hommes."
           }
         ],
         "miracle": [
           {
             "speaker": "characters.fatherThomas",
-            "text": "Les malades guérissaient à son contact. Des hommes que l'on croyait perdus se relevaient."
+            "text": "Les aveugles recouvraient la vue. Les infirmes se relevaient. Les lépreux étaient purifiés."
           },
           {
             "speaker": "characters.fatherThomas",
-            "text": "Je racontais ces guérisons aux malades qui venaient me voir. Je leur disais de garder confiance."
+            "text": "Et les morts revenaient parmi les vivants."
+          },
+          {
+            "speaker": "characters.fatherThomas",
+            "text": "Il m'a affirmé que cette puissance n'avait jamais quitté notre monde."
           }
         ],
         "crucifixion": [
           {
             "speaker": "characters.fatherThomas",
-            "text": "Ils l'ont crucifié. Tout ce qu'il avait fait pour eux ne l'a pas sauvé."
+            "text": "Pourtant, les hommes l'ont condamné."
           },
           {
             "speaker": "characters.fatherThomas",
-            "text": "J'ai demandé au Messager ce qu'il en était de la Résurrection. Il ne m'a pas répondu."
+            "text": "Ils ont crucifié celui qui était venu les secourir."
+          },
+          {
+            "speaker": "characters.fatherThomas",
+            "text": "Et Marie dut assister à la mort de son propre enfant."
           }
         ],
         "scribe": [
           {
             "speaker": "characters.fatherThomas",
-            "text": "Ceux qui ont transmis ce récit parlaient d'un ange, d'un Père céleste. Je croyais que le Messager m'avait choisi pour rendre la foi à ces gens. Alors j'ai fait ce qu'il me demandait."
+            "text": "J'ai longtemps refusé d'écouter le Messager. Tout ce qu'il me disait heurtait ce que l'Église m'avait enseigné."
           },
           {
             "speaker": "characters.fatherThomas",
-            "text": "Et nos prières ont reçu une réponse. Mais ce qui nous répondait… ce n'était pas le Dieu que la chrétienté m'avait enseigné."
+            "text": "Puis il m'a appris à invoquer cette puissance."
+          },
+          {
+            "speaker": "characters.fatherThomas",
+            "text": "Et mes prières ont commencé à recevoir une réponse."
           }
         ],
         "shubMary": [
           {
             "speaker": "characters.fatherThomas",
-            "text": "J'ai longtemps refusé de le croire. Même après ce qu'il m'avait montré. Cette présence, là-bas, aux confins de l'univers… elle nous entendait."
+            "text": "Il existe, Laurence, une puissance dont nous ignorons presque tout."
           },
           {
             "speaker": "characters.fatherThomas",
-            "text": "Nous l'appelons Shub-Niggurath."
+            "text": "Une puissance à laquelle il serait possible que nous devions jusqu'à notre propre existence."
+          },
+          {
+            "speaker": "characters.fatherThomas",
+            "text": "Le Messager lui donne un nom.",
+            "pauseAfter": 1200
+          },
+          {
+            "speaker": "characters.fatherThomas",
+            "text": "Shub-Niggurath."
           }
         ]
       },
       "returnToThomas": [
         {
           "speaker": "characters.laurence",
-          "text": "Vous avez cru ce qu'il vous racontait ?"
+          "text": "Ce n'est donc pas à Dieu que vous adressez vos prières ?"
         },
         {
           "speaker": "characters.fatherThomas",
-          "text": "Il connaissait des choses que je n'avais dites à personne. J'ai voulu savoir pourquoi il venait me voir, moi. Il aurait pu s'adresser à n'importe qui."
+          "text": "Je les adresse toujours au Créateur."
         },
         {
           "speaker": "characters.laurence",
-          "text": "Qu'est-ce qu'il vous a répondu ?"
+          "text": "Mais vous venez de me dire que..."
         },
         {
           "speaker": "characters.fatherThomas",
-          "text": "Que j'avais été élu pour préparer ces gens à ce qui nous attend. J'ai passé ma vie à les guider. Il savait que je ne les abandonnerais pas."
+          "text": "Et si nous nous étions trompés sur sa nature ?"
+        },
+        {
+          "speaker": "characters.fatherThomas",
+          "text": "Si les hommes avaient donné, au fil des siècles, un visage et un nom à une puissance qu'ils étaient incapables de comprendre ?"
         },
         {
           "speaker": "characters.laurence",
-          "text": "Et vous avez accepté de lui obéir."
+          "text": "Vous croyez que cette chose a rendu Louise à sa mère ?"
         },
         {
           "speaker": "characters.fatherThomas",
-          "text": "Que vouliez-vous que je fasse ? J'avais peur pour Arkham. Lui, au moins, me proposait d'agir. Je prépare ce qu'il m'a demandé pour l'éclipse de demain."
+          "text": "Je l'ai vue sortir vivante de cette terre.",
+          "pauseAfter": 1200
+        },
+        {
+          "speaker": "characters.fatherThomas",
+          "text": "Et je ne saurais renier ce que mes yeux ont vu."
         },
         {
           "speaker": "characters.laurence",
-          "text": "Je ne vous ai pas dit que je vous laisserais faire. D'abord, vous allez répondre à mes questions."
+          "text": "Qui est cet homme qui vous a appris tout cela ?"
         },
         {
           "speaker": "characters.fatherThomas",
-          "text": "Baissez la voix. Je suis devant vous."
+          "text": "Je l'appelle le Messager."
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "À quoi ressemble-t-il ?"
+        },
+        {
+          "speaker": "characters.fatherThomas",
+          "text": "Un homme vêtu de noir. Il m'est apparu pour la première fois alors que je priais, seul dans cette église.",
+          "pauseAfter": 1200
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Je crois savoir de qui vous parlez."
+        },
+        {
+          "speaker": "characters.fatherThomas",
+          "text": "Vous l'avez rencontré ?"
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Oui."
+        },
+        {
+          "speaker": "characters.fatherThomas",
+          "text": "Alors peut-être comprendrez-vous mieux pourquoi je ne peux ignorer ses avertissements."
+        },
+        {
+          "speaker": "characters.fatherThomas",
+          "text": "Demain aura lieu l'éclipse."
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Quel rapport avec tout cela ?"
+        },
+        {
+          "speaker": "characters.fatherThomas",
+          "text": "Le Messager m'a averti que quelque chose se produirait pendant l'occultation."
+        },
+        {
+          "speaker": "characters.fatherThomas",
+          "text": "Il m'a enseigné un rite qui devrait nous permettre de préserver cette ville."
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Préserver Arkham de quoi ?"
+        },
+        {
+          "speaker": "characters.fatherThomas",
+          "text": "Je l'ignore, mon enfant."
+        },
+        {
+          "speaker": "characters.fatherThomas",
+          "text": "Mais si les malades peuvent être guéris et les morts rendus à leurs familles, pourquoi cette même puissance ne pourrait-elle pas nous protéger ?"
         }
       ],
-      "choicePrompt": "Laissez-nous terminer les préparatifs. Je vous demande seulement cela.",
+      "choicePrompt": "Peut-être trouverez-vous enfin les réponses que vous cherchez.",
       "choices": {
-        "standAside": "Je vous laisse continuer.",
-        "refuse": "Je ne vous laisserai pas continuer.",
-        "observe": "Je viendrai surveiller ce que vous faites."
+        "standAside": "J'ai envie de vous croire.",
+        "refuse": "J'ai encore des réserves.",
+        "observe": "Je viendrai voir de mes propres yeux."
       },
       "responses": {
         "standAside": [
           {
             "speaker": "characters.laurence",
-            "text": "Je ne m'opposerai pas aux préparatifs."
+            "text": "Après ce que j'ai vu chez Madame Ward... J'ai envie de vous croire."
           },
           {
             "speaker": "characters.fatherThomas",
-            "text": "Merci. Je vais retourner auprès d'eux."
+            "text": "Je comprends, mon enfant."
           },
           {
-            "speaker": "characters.laurence",
-            "text": "Mais allez leur dire ce que vous venez de m'avouer. Tout, cette fois."
+            "speaker": "characters.fatherThomas",
+            "text": "Que le Seigneur vous accompagne."
           }
         ],
         "refuse": [
           {
             "speaker": "characters.laurence",
-            "text": "Je ne vous laisserai pas continuer."
+            "text": "Je ne sais pas si vous faites bien, mon père."
           },
           {
             "speaker": "characters.fatherThomas",
-            "text": "Et comment ? Vous allez chercher la police ?"
+            "text": "Moi-même, je ne possède pas toutes les réponses."
+          },
+          {
+            "speaker": "characters.fatherThomas",
+            "text": "Mais je ne puis abandonner ceux qui ont placé leur confiance en moi."
           },
           {
             "speaker": "characters.laurence",
-            "text": "S'il le faut. Je vais commencer par dire à ces gens ce que vous venez de m'avouer."
+            "text": "Je viendrai quand même."
           },
           {
             "speaker": "characters.fatherThomas",
-            "text": "Ils savent qui nous prions. Vous pouvez leur parler, mais je serai au camp demain. Ceux qui voudront rester resteront."
+            "text": "Alors je vous attendrai."
           }
         ],
         "observe": [
           {
             "speaker": "characters.laurence",
-            "text": "Je viendrai au camp. Je veux parler aux fidèles et voir les préparatifs avant que vous commenciez."
+            "text": "Je viendrai demain. Je veux voir de mes propres yeux ce qui se produira."
           },
           {
             "speaker": "characters.fatherThomas",
-            "text": "Vous pourrez leur parler. Je leur dirai de vous attendre."
-          },
-          {
-            "speaker": "characters.laurence",
-            "text": "Si je vois quelqu'un attaché qui demande à partir, je le détache. Vous m'entendez ?"
+            "text": "Bien sûr."
           },
           {
             "speaker": "characters.fatherThomas",
-            "text": "Je ne retiendrai personne de force. Venez dès le matin si vous y tenez."
+            "text": "Vous n'êtes pas tenu de partager notre foi pour vous tenir auprès de nous."
           }
         ]
       },
@@ -1436,172 +1556,165 @@
         "topics": {
           "shub": "Cette créature que vous appelez Shub-Niggurath.",
           "messenger": "Le Messager et ce qu'il attend de vous.",
-          "ritual": "Le camp et les préparatifs de l'éclipse."
+          "ritual": "Le camp et les préparatifs de l'éclipse.",
+          "father": "Le père de Laurence."
         },
         "entries": {
           "nature": {
-            "label": "Qu'est-ce que Shub-Niggurath, exactement ?",
+            "label": "Qu'est-ce que Shub-Niggurath ?",
             "dialogue": [
               {
                 "speaker": "characters.laurence",
-                "text": "Shub-Niggurath. Qu'est-ce que je suis censé comprendre avec ce nom ?"
+                "text": "Savez-vous réellement ce qu'est cette puissance ?"
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "Le Messager parle d'une puissance capable d'engendrer la vie. Il dit qu'elle existait bien avant nous. Quand je lui ai demandé ce qui pouvait naître d'elle, il m'a dit de regarder la terre du camp."
-              },
-              {
-                "speaker": "characters.laurence",
-                "text": "Pourquoi lui donner le nom de mère ?"
+                "text": "Pas davantage que je ne saurais vous expliquer la nature de Dieu."
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "C'est le mot qu'il a employé. Une mère, je pouvais encore le comprendre. Puis j'ai vu ce qui poussait dans la terre du camp... Je m'attendais à autre chose."
-              },
-              {
-                "speaker": "characters.laurence",
-                "text": "Vous avez quand même installé ses fidèles là-bas."
+                "text": "Mais « c'est à leurs fruits que vous les reconnaîtrez »."
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "Ils sont venus avec moi. Nous apprenons à l'approcher. Cela ne se fait pas en un jour."
+                "text": "J'ai vu des hommes recouvrer la vue. J'ai vu des malades se relever. Et vous-même avez rencontré Louise."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Que suis-je censé faire de ces miracles, Laurence ? Prétendre qu'ils n'ont jamais eu lieu ?"
               }
             ]
           },
           "mary": {
-            "label": "Quel rapport y a-t-il entre elle et Marie ?",
+            "label": "Marie et la statue",
             "dialogue": [
               {
                 "speaker": "characters.laurence",
-                "text": "Marie était une femme ou une apparence de cette chose ?"
+                "text": "Pourquoi votre statue porte-t-elle le visage de la Vierge ?"
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "Une femme. D'après ce qu'il m'a montré, c'est Shub-Niggurath qui aurait rendu la naissance possible. Marie aurait porté l'enfant sans savoir à quelle puissance elle le devait."
+                "text": "Parce que c'est auprès d'elle que ces gens ont toujours cherché du réconfort."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Lorsque j'ai commencé à leur parler de cette puissance, ils ont continué à prier avec les mots qu'ils connaissaient."
               },
               {
                 "speaker": "characters.laurence",
-                "text": "Alors pourquoi votre statue a-t-elle le visage de la Vierge ?"
+                "text": "Mais Marie n'était pas cette puissance."
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "Les gens qui venaient me voir priaient déjà Marie. Moi aussi. Quand je leur ai parlé d'une mère à l'origine de toute vie, ils ont continué à s'adresser à elle avec les mots qu'ils connaissaient."
-              },
-              {
-                "speaker": "characters.laurence",
-                "text": "Vous les avez laissés croire qu'ils priaient toujours la même personne ?"
+                "text": "Non. Marie était une mère."
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "Ils connaissent son nom maintenant. Je le leur ai dit. Au début... au début, je ne savais pas moi-même où était la différence."
+                "text": "Et je continuerai de l'aimer comme telle."
               }
             ]
           },
           "growth": {
-            "label": "La plante et les racines viennent d'elle ?",
+            "label": "Les fleurs et les racines",
             "dialogue": [
               {
                 "speaker": "characters.laurence",
-                "text": "Il y a des racines vivantes sous la chapelle. Et cette plante qui fleurit dans la neige..."
+                "text": "Les plantes qui poussent dans la neige... Cela vient d'elle ?"
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "J'en ai vu pousser après les premières prières. La terre restait humide alors que tout gelait autour. C'est pour cela que je vous ai dit de ne pas toucher la plante."
+                "text": "Oui, je le crois."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Elles sont apparues après les premières guérisons."
               },
               {
                 "speaker": "characters.laurence",
-                "text": "Vous m'avez surtout dit que j'étais épuisé."
+                "text": "J'ai vu d'étranges racines sous la chapelle."
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "Et vous auriez fait quoi ? Vous auriez arraché la plante pour voir ce qu'il y avait dessous ? Je voulais vous éloigner."
-              },
-              {
-                "speaker": "characters.laurence",
-                "text": "Est-ce qu'elle peut faire la même chose à un corps humain ?"
+                "text": "La vie semble se répandre partout où nous l'invoquons."
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "Il parle de guérisons, de naissances. Je n'en ai pas vu. Mais les racines, Laurence, vous les avez vues aussi. Elles poussent dans une terre gelée."
+                "text": "J'ignore encore pourquoi certaines de ses manifestations diffèrent tant des autres."
               }
             ]
           },
           "chosen": {
-            "label": "Pourquoi pensez-vous qu'il vous a choisi ?",
+            "label": "Pourquoi vous a-t-il choisi ?",
             "dialogue": [
               {
                 "speaker": "characters.laurence",
-                "text": "Qu'avez-vous de particulier pour qu'il vous choisisse ?"
+                "text": "Pourquoi s'est-il adressé à vous ?"
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "Il m'a dit que j'avais été élu. Que ces gens me faisaient confiance et que je saurais les réunir. J'attendais depuis des années de savoir ce que Dieu voulait de moi."
-              },
-              {
-                "speaker": "characters.laurence",
-                "text": "Il avait besoin d'un prêtre qu'on écouterait."
+                "text": "J'ai passé ma vie à prier pour ceux que je ne pouvais secourir."
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "Il connaissait mes doutes. Même les choses dont j'avais honte. Il m'a laissé parler, et il est revenu. Je ne peux pas croire qu'il ait fait tout cela pour se servir de moi."
-              },
-              {
-                "speaker": "characters.laurence",
-                "text": "Vous ne pouvez pas le croire, ou vous ne voulez pas ?"
+                "text": "À demander au Seigneur pourquoi il permettait à tant d'innocents de souffrir."
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "Je n'ai pas rêvé sa visite, Laurence. Il m'a confié ces gens. Ils ont quitté leur maison pour me suivre, et je les conduirai jusqu'au bout."
+                "text": "Peut-être ai-je enfin reçu une réponse."
               }
             ]
           },
           "trust": {
-            "label": "Et s'il vous mentait comme il a menti à Marie ?",
+            "label": "Et s'il vous mentait ?",
             "dialogue": [
               {
                 "speaker": "characters.laurence",
-                "text": "Vous dites qu'il s'est fait passer pour un ange auprès de Marie. Pourquoi serait-il honnête avec vous ?"
+                "text": "Et si cet homme vous mentait ?"
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "Il m'a montré ce qu'il avait caché à d'autres. Pourquoi me révéler cela si je devais seulement lui servir d'instrument ?"
+                "text": "J'y ai songé. Croyez-moi, j'y ai songé."
               },
               {
                 "speaker": "characters.laurence",
-                "text": "Et vous l'avez cru sur parole ? Vous avez pu vérifier quoi que ce soit ?"
+                "text": "Vous ne savez pourtant rien de ses intentions."
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "Il m'a annoncé des choses qui sont arrivées ensuite. Les prières ont fait pousser des racines dans la terre du camp. Vous voulez que je ferme les yeux là-dessus ?"
+                "text": "C'est vrai."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Mais que diriez-vous à Madame Ward ? Que j'aurais dû laisser sa fille dans la tombe ?"
               },
               {
                 "speaker": "characters.laurence",
-                "text": "Je vous demande pourquoi vous lui faites confiance. Il pourrait faire pousser toute une forêt pour vous attirer là-bas."
+                "text": "Ce n'est pas ce que je dis."
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "Vous avez une autre façon de protéger ces gens ? Dites-la-moi. Ils m'attendent au camp, et demain je devrai leur parler."
+                "text": "Je sais, mon enfant."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Pardonnez-moi. Il m'est difficile de douter après avoir vu de telles choses."
               }
             ]
           },
           "pit": {
-            "label": "À quoi servent la fosse, la pierre et les cordes ?",
+            "label": "La fosse et les cordes",
             "dialogue": [
               {
                 "speaker": "characters.laurence",
-                "text": "La fosse est vide, mais elle est prête. Il y a une pierre tachée et des cordes. Que comptez-vous y faire ?"
+                "text": "J'ai vu les préparatifs derrière la chapelle. La fosse, la pierre, les cordes..."
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "Nous devons nous réunir autour de la pierre. Les cordes serviront à retenir ceux qui risquent de s'agiter pendant les prières. Il m'a demandé que personne ne quitte le cercle avant la fin."
-              },
-              {
-                "speaker": "characters.laurence",
-                "text": "Vous comptez attacher des gens ?"
+                "text": "Certains de nos fidèles ont été pris de convulsions durant les premières cérémonies."
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "Ils sont prévenus. Je n'ai pas caché les cordes."
+                "text": "Nous avons pris des dispositions pour qu'ils ne se blessent pas."
               },
               {
                 "speaker": "characters.laurence",
@@ -1609,20 +1722,21 @@
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "Il nous a demandé de la creuser près de la pierre et de laisser la terre à découvert. Les pousses sont apparues ensuite. Je ne sais pas ce qui doit y naître."
+                "text": "Le Messager nous a demandé de laisser la terre à découvert."
               },
               {
                 "speaker": "characters.laurence",
-                "text": "Vous préparez cela sans savoir ce qui va en sortir ?"
+                "text": "Vous savez ce qui doit en sortir ?",
+                "pauseAfter": 1200
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "Il m'a dit que je comprendrais le moment venu. Ne me regardez pas comme cela. Je vous réponds."
+                "text": "Non."
               }
             ]
           },
           "eclipse": {
-            "label": "Que doit-il se passer pendant l'éclipse ?",
+            "label": "Pourquoi l'éclipse ?",
             "dialogue": [
               {
                 "speaker": "characters.laurence",
@@ -1630,65 +1744,136 @@
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "D'après lui, Shub-Niggurath pourra agir ici plus directement à ce moment-là. Les prières doivent commencer avant que le soleil soit entièrement couvert."
-              },
-              {
-                "speaker": "characters.laurence",
-                "text": "Vous cherchez à la faire venir ou à l'empêcher de venir ?"
+                "text": "Le Messager affirme que cette puissance pourra agir plus librement durant l'occultation."
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "Il dit que sa présence est déjà là. Le rite doit lui donner un endroit où se manifester, au camp, pour épargner le reste d'Arkham."
-              },
-              {
-                "speaker": "characters.laurence",
-                "text": "Et les gens qui seront au camp ?"
-              },
-              {
-                "speaker": "characters.fatherThomas",
-                "text": "Il m'a assuré qu'ils seraient reconnus comme ses fidèles. Je resterai avec eux."
-              },
-              {
-                "speaker": "characters.laurence",
-                "text": "Et s'il vous a menti ? Vous serez au milieu d'eux quand cela arrivera."
-              },
-              {
-                "speaker": "characters.fatherThomas",
-                "text": "Oui, j'y serai. Je leur ai demandé de venir. Vous me voyez les laisser là-bas et m'enfermer dans ma sacristie ?"
+                "text": "Il nous faudra être réunis avant que le soleil disparaisse entièrement."
               }
             ]
           },
           "stop": {
-            "label": "Pourquoi ne pas annuler et faire partir les fidèles ?",
+            "label": "Pourquoi ne pas tout arrêter ?",
             "dialogue": [
               {
                 "speaker": "characters.laurence",
-                "text": "Vous pourriez encore leur dire de partir. Pourquoi ne pas évacuer le camp ?"
+                "text": "Vous pourriez encore renoncer à cette cérémonie."
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "Parce que l'éclipse aura lieu avec ou sans nous. Si ce qu'il m'a dit est vrai, disperser les fidèles ne suffira pas à arrêter ce qui arrive."
+                "text": "J'ai déjà essayé."
               },
               {
                 "speaker": "characters.laurence",
-                "text": "Et si les préparatifs servaient justement à provoquer ce que vous craignez ?"
+                "text": "Quand ?"
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "J'y ai pensé. J'ai même cessé les prières une nuit. Les racines ont continué de pousser."
+                "text": "Lorsque les premières racines sont apparues sous la chapelle."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "J'ai interrompu nos prières. Mais elles ont continué de pousser."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Je ne crois plus que notre silence suffira à nous préserver."
+              }
+            ]
+          },
+          "father": {
+            "label": "Pourriez-vous m'aider à retrouver mon père ?",
+            "dialogue": [
+              {
+                "speaker": "characters.laurence",
+                "text": "Mon père a disparu."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "J'en ai été informé. Je prie pour lui depuis plusieurs jours."
               },
               {
                 "speaker": "characters.laurence",
-                "text": "Vous avez attendu une nuit, puis vous avez recommencé ?"
+                "text": "Vous avez réussi à rendre Louise à sa mère. Pourriez-vous faire quelque chose pour lui ?"
               },
               {
                 "speaker": "characters.fatherThomas",
-                "text": "Les racines passaient déjà sous la chapelle. Je n'allais pas attendre qu'elles atteignent les maisons. Demain, je serai au camp."
+                "text": "Je ne saurais vous le promettre."
+              },
+              {
+                "speaker": "characters.laurence",
+                "text": "Mais c'est possible ?",
+                "pauseAfter": 1200
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Il y a un mois encore, je vous aurais répondu que certaines choses n'appartenaient qu'à Dieu."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Aujourd'hui, Laurence, je ne sais plus où se trouvent les limites de ce qui nous est permis."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Venez au camp demain. Nous prierons pour votre père."
+              }
+            ]
+          },
+          "manifestation": {
+            "label": "Que cherchez-vous à faire ?",
+            "dialogue": [
+              {
+                "speaker": "characters.laurence",
+                "text": "Vous cherchez à faire venir cette chose jusqu'à nous ?"
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Non. D'après lui, sa présence se manifestera quoi que nous fassions."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Nous cherchons à lui offrir un lieu où cette manifestation pourra s'accomplir, loin des habitants d'Arkham."
+              },
+              {
+                "speaker": "characters.laurence",
+                "text": "Et ceux qui seront présents au camp ?"
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Le Messager m'a assuré qu'ils seraient reconnus comme ses fidèles."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Je resterai auprès d'eux."
               }
             ]
           }
         }
-      }
+      },
+      "invitation": [
+        {
+          "speaker": "characters.fatherThomas",
+          "text": "Nous partirons demain matin."
+        },
+        {
+          "speaker": "characters.fatherThomas",
+          "text": "Vous serez le bienvenu parmi nous, Laurence."
+        },
+        {
+          "speaker": "characters.fatherThomas",
+          "text": "Peut-être trouverez-vous enfin les réponses que vous cherchez."
+        }
+      ],
+      "conclusion": [
+        {
+          "speaker": "characters.fatherThomas",
+          "text": "Rentrez chez vous, Laurence. Reposez-vous."
+        },
+        {
+          "speaker": "characters.fatherThomas",
+          "text": "Demain sera une longue journée."
+        }
+      ]
     },
     "church1": {
       "choices": {
@@ -1705,7 +1890,313 @@
       "rosaryOffer2": "Prenez-le. Quand vous n'arrivez plus à dormir, passez les grains entre vos doigts et respirez lentement. C'est ce que je fais.",
       "rosaryName": "Chapelet du Père Thomas",
       "rosaryDescription": "Un vieux chapelet sombre offert par le Père Thomas comme point d'ancrage.",
-      "rosaryExamine": "Les grains sont lisses et usés. Ils ont longtemps glissé entre des doigts patients."
+      "rosaryExamine": "Les grains sont lisses et usés. Ils ont longtemps glissé entre des doigts patients.",
+      "j1": {
+        "opening": [
+          {
+            "speaker": "characters.fatherThomas",
+            "text": "Que Dieu vous bénisse, mon enfant. Vous désirez vous confesser ?"
+          },
+          {
+            "speaker": "characters.laurence",
+            "text": "Non, mon Père. J'aurais simplement besoin de parler."
+          },
+          {
+            "speaker": "characters.fatherThomas",
+            "text": "Venez donc vous asseoir auprès de moi. Qu'est-ce qui vous amène ?"
+          },
+          {
+            "speaker": "characters.laurence",
+            "text": "C'est mon père. Il est interné à l'asile d'Arkham."
+          },
+          {
+            "speaker": "characters.laurence",
+            "text": "Depuis quatre ans, je ne reconnais plus l'homme qu'il était. Il a oublié jusqu'à mon prénom."
+          },
+          {
+            "speaker": "characters.laurence",
+            "text": "J'ai beau prier pour lui, son état ne fait qu'empirer."
+          },
+          {
+            "speaker": "characters.fatherThomas",
+            "text": "Ne perdez pas courage, mon enfant. Notre-Seigneur entend chacune de vos prières."
+          },
+          {
+            "speaker": "characters.fatherThomas",
+            "text": "Il nous appartient de garder la foi, même lorsque nos prières semblent demeurer sans réponse."
+          },
+          {
+            "speaker": "characters.fatherThomas",
+            "text": "Souvenez-vous des paroles du Christ : « Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. »"
+          },
+          {
+            "speaker": "characters.laurence",
+            "text": "J'aimerais trouver ce repos, mon Père. Mais tant de questions m'empêchent de dormir."
+          },
+          {
+            "speaker": "characters.fatherThomas",
+            "text": "Lesquelles, mon enfant ?"
+          }
+        ],
+        "prompt": "Quelle question poser au père Thomas ?",
+        "questions": {
+          "existence": {
+            "label": "Pourquoi existons-nous ?",
+            "dialogue": [
+              {
+                "speaker": "characters.laurence",
+                "text": "Pourquoi existe-t-il quelque chose plutôt que rien ? Pourquoi cet univers, pourquoi la vie ?"
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Parce que Dieu, dans son infinie bonté, a voulu la Création."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Les premières paroles de la Genèse nous l'enseignent : « Au commencement, Dieu créa le ciel et la terre. »"
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Rien ne contraignait le Seigneur à nous donner l'existence. Dieu se suffit à Lui-même. C'est par amour qu'Il nous a créés."
+              },
+              {
+                "speaker": "characters.laurence",
+                "text": "Mais dans quel but ?"
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Pour Le connaître, L'aimer, Le servir en ce monde et jouir de Sa présence dans l'éternité."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Voilà la fin pour laquelle tout homme a été créé. Et aucune richesse, aucune connaissance terrestre ne saurait combler entièrement une âme qui demeure éloignée de Dieu."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Saint Augustin nous l'enseigne : notre cœur demeure sans repos tant qu'il ne repose en Lui."
+              }
+            ]
+          },
+          "origin": {
+            "label": "Qui a créé Dieu ?",
+            "dialogue": [
+              {
+                "speaker": "characters.laurence",
+                "text": "Mais si toute chose doit son existence à quelque chose d'autre, à qui Dieu doit-il la sienne ?"
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "À personne, mon enfant. Dieu est éternel et incréé."
+              },
+              {
+                "speaker": "characters.laurence",
+                "text": "Comment peut-Il avoir toujours existé ? Il faut bien que tout ait commencé quelque part."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Vous confondez le Créateur avec Sa création."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Le temps lui-même est l'œuvre de Dieu. Il n'y eut jamais un instant où Dieu n'était pas."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Lorsque Moïse demanda au Seigneur de lui révéler Son nom, que lui répondit-Il ?"
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "« Je suis Celui qui suis. »"
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Il ne dit pas qu'Il fut créé, ni qu'Il devint Dieu. Il est."
+              },
+              {
+                "speaker": "characters.laurence",
+                "text": "Je n'arrive pas à concevoir une telle existence."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Comment notre intelligence, si petite et si imparfaite, pourrait-elle embrasser l'infinité du Tout-Puissant ?"
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Ne renoncez pas à votre raison, Laurence. Elle est un don de Dieu. Mais sachez reconnaître humblement ses limites."
+              }
+            ]
+          },
+          "chance": {
+            "label": "Dieu ou le hasard ?",
+            "dialogue": [
+              {
+                "speaker": "characters.laurence",
+                "text": "Lorsque je contemple les étoiles, lorsque je considère la complexité de la vie... Comment croire que tout cela ne soit que le fruit du hasard ?"
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Regardez autour de vous, mon enfant."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "La course des astres, le retour des saisons, la naissance d'un enfant. Toute la Création témoigne de la sagesse de son Auteur."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Le psalmiste nous le rappelle : « Les cieux racontent la gloire de Dieu. »"
+              },
+              {
+                "speaker": "characters.laurence",
+                "text": "Vous pensez donc que notre existence a véritablement été voulue ?"
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Assurément."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Notre-Seigneur nous enseigne que pas même un passereau ne tombe à terre à l'insu de notre Père céleste."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Il connaît jusqu'au nombre des cheveux de votre tête. Croyez-vous donc qu'Il ignore vos souffrances, vos pensées ou vos prières ?"
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Vous n'êtes pas le fruit d'un accident, Laurence. Dieu vous connaissait avant même que vous ne veniez au monde."
+              }
+            ]
+          },
+          "suffering": {
+            "label": "Pourquoi Dieu permet-il la souffrance ?",
+            "dialogue": [
+              {
+                "speaker": "characters.laurence",
+                "text": "Alors pourquoi souffrons-nous autant ? Si Dieu est tout-puissant et infiniment bon, pourquoi laisse-t-Il mon père dans cet état ?"
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Avez-vous lu le livre de Job ?"
+              },
+              {
+                "speaker": "characters.laurence",
+                "text": "Oui, mon Père."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Job était un homme juste et fidèle. Il perdit pourtant ses enfants, ses biens et sa santé."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Ses souffrances n'étaient pas la preuve que Dieu l'avait abandonné."
+              },
+              {
+                "speaker": "characters.laurence",
+                "text": "Mais Dieu aurait pu les lui épargner."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Certes. Et Il aurait pu épargner à Son Fils les humiliations, la flagellation et la Croix."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Regardez le crucifix, Laurence. Voyez ce que Notre-Seigneur a enduré par amour pour nous."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Dieu n'est pas étranger à nos souffrances. Il a voulu les partager, jusqu'à connaître Lui-même la mort."
+              },
+              {
+                "speaker": "characters.laurence",
+                "text": "Alors comment accepter ce qui arrive à mon père ?"
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Priez pour lui. Aimez-le, même lorsqu'il ne vous reconnaît plus. Soutenez votre mère dans cette épreuve."
+              },
+              {
+                "speaker": "characters.fatherThomas",
+                "text": "Et gardez l'espérance en la Résurrection. La maladie, la souffrance et la mort n'auront pas le dernier mot."
+              }
+            ]
+          }
+        },
+        "conclusion": [
+          {
+            "speaker": "characters.fatherThomas",
+            "text": "Vous avez beaucoup de questions, Laurence. Ce n'est pas une mauvaise chose."
+          },
+          {
+            "speaker": "characters.fatherThomas",
+            "text": "Mais ne négligez pas le salut de votre âme en cherchant à pénétrer tous les mystères de la Création."
+          },
+          {
+            "speaker": "characters.fatherThomas",
+            "text": "Allons, agenouillons-nous. Prions pour votre père."
+          }
+        ],
+        "conclusionChoicePrompt": "Que lui répondre ?",
+        "choices": {
+          "pray": "S'agenouiller et prier.",
+          "mother": "Demander à Thomas de prier également pour sa mère.",
+          "refuse": "Refuser poliment."
+        },
+        "responses": {
+          "pray": [
+            {
+              "speaker": "characters.laurence",
+              "text": "Oui, mon Père. Je vais prier avec vous."
+            }
+          ],
+          "mother": [
+            {
+              "speaker": "characters.laurence",
+              "text": "Prions aussi pour ma mère. Elle ne dit pas grand-chose, mais je sais qu'elle a peur."
+            },
+            {
+              "speaker": "characters.fatherThomas",
+              "text": "Bien sûr, Laurence. Nous prierons pour elle aussi."
+            }
+          ],
+          "refuse": [
+            {
+              "speaker": "characters.laurence",
+              "text": "Merci, mon Père. Je préfère partir."
+            },
+            {
+              "speaker": "characters.fatherThomas",
+              "text": "Je comprends. Vous pourrez revenir quand vous voudrez."
+            }
+          ]
+        },
+        "prayer": [
+          {
+            "speaker": "characters.fatherThomas",
+            "text": "Notre Père, qui êtes aux cieux,\nque Votre nom soit sanctifié,\nque Votre règne arrive,\nque Votre volonté soit faite sur la terre comme au ciel.\n\nDonnez-nous aujourd'hui notre pain quotidien.\nPardonnez-nous nos offenses,\ncomme nous pardonnons à ceux qui nous ont offensés.\n\nEt ne nous laissez pas succomber à la tentation,\nmais délivrez-nous du mal.\n\nAinsi soit-il."
+          }
+        ],
+        "rosaryIntro": [
+          {
+            "speaker": "characters.fatherThomas",
+            "text": "Avant que vous ne partiez, prenez ceci."
+          }
+        ],
+        "rosary": [
+          {
+            "speaker": "characters.fatherThomas",
+            "text": "Lorsque l'angoisse vous saisira, confiez-vous à la Sainte Vierge. Elle connaît mieux que quiconque la douleur de voir souffrir ceux que l'on aime."
+          },
+          {
+            "speaker": "characters.laurence",
+            "text": "Merci, mon Père."
+          },
+          {
+            "speaker": "characters.fatherThomas",
+            "text": "Allez en paix, mon enfant. Que le Seigneur vous garde."
+          }
+        ],
+        "rosaryAction": "Thomas détache son chapelet."
+      }
     }
   }
 }

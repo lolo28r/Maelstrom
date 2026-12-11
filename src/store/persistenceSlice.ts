@@ -2,6 +2,12 @@ import type { StateCreator } from 'zustand';
 import type { GameState } from './useGameStore';
 import type { PersistenceSlice } from './types';
 import { initialAct1Progress, initialDay2Progress } from './worldSlice';
+import { initialPrologueProgress } from './prologueSlice';
+import { initialArkhamFamilyProgress } from './arkhamFamilySlice';
+import { initialPressProgress } from './pressSlice';
+import { initialDay4WardProgress } from './day4WardSlice';
+import { normalizeDay4Progress } from './day4Slice';
+import { refreshDay4Documents } from '../utils/day4Documents';
 
 const SAVE_KEY = 'maelstrom_save_v2';
 
@@ -17,6 +23,11 @@ type SavedGame = Partial<Pick<GameState,
     | 'resolvedConnections'
     | 'investigationConclusions'
     | 'currentScene'
+    | 'prologueProgress'
+    | 'arkhamFamilyProgress'
+    | 'pressProgress'
+    | 'day4WardProgress'
+    | 'day4Progress'
     | 'inventory'
     | 'act1Progress'
     | 'day2Progress'
@@ -45,6 +56,11 @@ export const createPersistenceSlice: StateCreator<GameState, [], [], Persistence
                 resolvedConnections: state.resolvedConnections,
                 investigationConclusions: state.investigationConclusions,
                 currentScene: state.currentScene,
+                prologueProgress: state.prologueProgress,
+                arkhamFamilyProgress: state.arkhamFamilyProgress,
+                pressProgress: state.pressProgress,
+                day4WardProgress: state.day4WardProgress,
+                day4Progress: state.day4Progress,
                 inventory: state.inventory,
                 act1Progress: state.act1Progress,
                 day2Progress: state.day2Progress,
@@ -83,6 +99,14 @@ export const createPersistenceSlice: StateCreator<GameState, [], [], Persistence
                 connectionBoardScope: 'nightmare',
                 connectionBoardRevision: 0,
                 currentScene: data.currentScene ?? 'ProfessorOffice',
+                prologueProgress: { ...initialPrologueProgress, ...(data.prologueProgress ?? {}) },
+                arkhamFamilyProgress: { ...initialArkhamFamilyProgress, ...(data.arkhamFamilyProgress ?? {}) },
+                pressProgress: { ...initialPressProgress, ...(data.pressProgress ?? {}) },
+                day4WardProgress: { ...initialDay4WardProgress, ...(data.day4WardProgress ?? {}) },
+                day4Progress: normalizeDay4Progress({ ...data.day4Progress,
+                    day4VisitedWardHouse: data.day4WardProgress?.houseDiscovered ?? data.day4Progress?.day4VisitedWardHouse ?? false,
+                    day4LearnedLouiseTruth: data.day4WardProgress?.resurrectionRevealed ?? data.day4Progress?.day4LearnedLouiseTruth ?? false,
+                }),
                 inventory: data.inventory ?? [],
                 selectedItem: null,
                 act1Progress: data.act1Progress ?? { ...initialAct1Progress },
@@ -93,7 +117,7 @@ export const createPersistenceSlice: StateCreator<GameState, [], [], Persistence
                 currentDate: data.currentDate ?? get().currentDate,
                 notes: data.notes ?? [],
                 discoveredKeywords: data.discoveredKeywords ?? [],
-                documents: data.documents ?? [],
+                documents: refreshDay4Documents(data.documents ?? []),
                 pendingNote: null,
                 hasNewJournalEntry: false,
                 isStatusRevealed: false,
@@ -129,6 +153,11 @@ export const createPersistenceSlice: StateCreator<GameState, [], [], Persistence
         connectionBoardRevision: 0,
         activeToast: null,
         currentScene: 'MainMenu',
+        prologueProgress: { ...initialPrologueProgress },
+        arkhamFamilyProgress: { ...initialArkhamFamilyProgress },
+        pressProgress: { ...initialPressProgress },
+        day4WardProgress: { ...initialDay4WardProgress },
+        day4Progress: normalizeDay4Progress(),
         inventory: [],
         selectedItem: null,
         isInventoryLocked: true,

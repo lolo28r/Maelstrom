@@ -1,0 +1,137 @@
+MAELSTRÖM — J4 : CAFÉ, BLACKWATER, GRAVURE ET PROGRESSION
+Compte rendu du 10 décembre 2026
+
+1. FICHIERS AJOUTÉS ET MODIFIÉS
+
+Nouvelles scènes et composants de jeu :
+- src/game/scenes/Day4CafeScene.ts
+- src/game/scenes/Day4BlackwaterScene.ts
+- src/game/helper/Day4SceneBase.ts
+- src/game/helper/day4Progression.ts
+- src/game/helper/day4CabinetTexture.ts
+- src/audio/SceneAudioMixer.ts
+- src/store/day4Slice.ts
+- src/locales/day4.fr.json
+
+Raccords dans les scènes existantes :
+- src/game/scenes/Day4CityScene.ts : intention initiale.
+- src/game/scenes/CityExplorerScene.ts : accès au café, absence de Thomas et disponibilité différée en J4 uniquement.
+- src/game/scenes/ArkhamFamilyScene.ts : accès à la maison fleurie après les deux découvertes du café.
+- src/game/scenes/Day4WardScene.ts : protection contre un accès direct avant le café.
+- src/game/scenes/Day4ThomasScene.ts : contrôle des découvertes requises avant la confrontation existante.
+- src/game/config.ts : enregistrement des deux nouvelles scènes.
+
+État, sauvegarde et localisation :
+- src/store/useGameStore.ts
+- src/store/persistenceSlice.ts
+- src/store/day4WardSlice.ts : synchronisation de la visite Ward et de la vérité sur Louise.
+- src/store/types.ts : titre facultatif pour une modale narrative.
+- src/components/ui/CenterNarrativeModal.tsx : affichage de ce titre, sans changer les modales qui n'en ont pas.
+- src/i18n.ts : chargement des textes J4.
+
+Préparation des sons et vérifications reproductibles :
+- scripts/build-day4-lock-audio.py
+- scripts/prepare-day4-cafe-source.py
+- scripts/build-day4-cafe-audio.cjs
+- output/check-day4-flow.cjs
+- output/check-day4-finish.cjs
+- output/check-ward.cjs et output/check-ward-audio.cjs : adaptation des états de départ au nouveau passage obligatoire par le café.
+
+2. ASSETS UTILISÉS
+
+Les huit illustrations étaient déjà présentes dans public/assets en JPG :
+café ext.jpg ; interieur café.jpg ; maison tah conjuring.jpg ; hall maison tah conjuring.jpg ;
+chambre maison tah conjuring.jpg ; salle a manger maison tah conjuring.jpg ; cabinet gravure.jpg ; gravure yogg.jpg.
+Ces versions sont utilisées directement. L'image de chambre reste intacte, tache comprise, conformément à la dernière instruction.
+
+Enregistrements fournis utilisés :
+- ost cafe.mp3
+- ambiance cafe.mp3, comme source de la boucle préparée
+- 363018__j_o_j__horse-carriage-2-edited.mp3
+- 876049__reflektwave__small-lock-lock-mechanism.wav, comme source des trois effets mécaniques
+
+Nouveaux assets audio produits dans public/assets :
+- day4-cafe-ambience.wav
+- day4-lock-click.wav
+- day4-lock-reset.wav
+- day4-lock-unlock.wav
+
+Le FLAC coffee-shop n'est pas chargé ni superposé à l'ambiance retenue : une seule ambiance suffit au café.
+Aucune nouvelle illustration générée n'est intégrée au projet.
+
+3. ÉTATS SAUVEGARDÉS
+
+Dans day4Progress :
+- intentionHeard
+- day4WentToChurchFirst
+- day4LearnedThomasAbsent
+- day4EnteredCafe
+- day4ReadBlackwaterArticle
+- day4HeardFlowerHouseConversation
+- day4CanPursueLeads
+- day4VisitedSwampHouse
+- day4SolvedEngravingPuzzle
+- day4ReadHiddenNote
+- day4VisitedWardHouse
+- day4LearnedLouiseTruth
+- cafeLocation, blackwaterLocation, pendingJourney
+- cafeConversations, coffeeSips, houseDocuments, engravingSequence
+
+day4CanPursueLeads est recalculé à partir de l'entrée au café, de la lecture de l'article et de l'écoute de la conversation sur les fleurs. Un booléen isolé ne suffit pas à contourner ces trois conditions.
+La vérité sur Louise et la visite de sa maison restent synchronisées avec day4WardProgress.
+Les anciennes sauvegardes dépourvues de ces nouvelles données reçoivent des valeurs initiales. Une confrontation Thomas déjà terminée n'est pas rejouée.
+
+4. CHOIX AUDIO
+
+L'ambiance du café a été extraite sur des limites de trames MP3 complètes, décodée, ramenée en mono à 22 050 Hz puis bouclée avec un raccord fondu d'une seconde. La boucle finale dure 44 secondes et pèse 1 940 444 octets, au lieu de charger les quelque 29 Mo de la source entière.
+L'OST et l'ambiance ont des gains distincts : 0,46 pour la musique et 0,16 pour l'ambiance, avant les réglages globaux du joueur. Elles entrent et sortent par fondu.
+La calèche accompagne un trajet sur écran noir avec ouverture et fermeture progressives du son. Un trajet interrompu peut reprendre au chargement.
+Le mécanisme fournit un clic court de validation, un retour de ressort pour l'erreur et un déverrouillage final. Les fichiers sont découpés, ramenés en mono, normalisés séparément et adoucis à leurs extrémités.
+Les nouveaux sons respectent les volumes musique, effets et général.
+
+5. INCRUSTATION DE LA GRAVURE
+
+La gravure est composée dans une texture Canvas au chargement du cabinet. Elle est ajustée au quadrilatère intérieur du cadre, puis reçoit une correction chaude et l'ombre diagonale de la pièce.
+Les pixels du télescope qui passent devant le tableau sont rétablis en retirant l'ancien fond beige de cette zone. L'instrument reste donc au premier plan.
+Le fichier du cabinet et le fichier de la gravure sont conservés séparément et intacts.
+Aperçus : output/day4-cabinet-composite-final.png et output/day4-cabinet-800.png.
+
+6. PARCOURS FONCTIONNEL ET VÉRIFICATIONS
+
+Début : Laurence veut parler à Thomas. La première arrivée à l'extérieur de l'église mène au noir et à la modale annonçant son absence. Laurence situe ensuite le café en face de la route de l'asile.
+
+Café : tasse, journal, trois conversations, sortie et cocher sont interactifs. L'article et la conversation sur la maison fleurie sont tous deux nécessaires. Les deux autres conversations restent facultatives.
+Une lecture n'est enregistrée que si le document est reposé depuis sa dernière page. Fermer trop tôt ne débloque pas la piste.
+
+Après le café : les deux pistes peuvent être suivies dans l'ordre choisi. La maison fleurie reste au fond de la rue résidentielle existante.
+Le cocher demande une saisie d'adresse. Les variantes de casse, d'espacement, « Road » et « Rd. » sont acceptées ; un mauvais numéro ou une autre route sont refusés.
+
+Blackwater : extérieur → hall → cabinet à gauche / salle à manger à droite / chambre à l'étage.
+Les documents sont consultables et archivés. Les observations environnementales restent courtes. La tache n'a aucune interaction ni rôle narratif.
+
+Énigme : ruines → cité → éclipse → clé → porte → Yog-Sothoth.
+Le livre de la salle à manger donne les trois premières positions ; les notes de l'étage expliquent la clé, la porte et l'observateur ; le bureau identifie le dernier repère et le fonctionnement du cadre.
+Une erreur remet le ressort et la séquence à zéro. La progression correcte intermédiaire est sauvegardée. La résolution déverrouille l'armoire et permet de lire la feuille cachée.
+
+Thomas : le café doit être terminé, la feuille cachée de Blackwater lue et la résurrection de Louise apprise. Les questions facultatives de Madame Ward ne sont pas exigées. La confrontation déjà existante est conservée.
+
+Tests réussis :
+- Parcours navigateur complet depuis le début de J4 jusqu'aux deux révélations.
+- Blocage du café et de la maison Ward avant leurs conditions.
+- Refus d'une adresse erronée et acceptation de l'adresse valide.
+- Trajets aller et retour en calèche.
+- Documents, serrure bloquée, erreur de séquence, résolution et lecture de la note.
+- Rechargement réel de la page au milieu de l'énigme et reprise de la séquence enregistrée.
+- Synchronisation et restauration des nouveaux états de sauvegarde.
+- Conditions de Thomas avec les deux ordres possibles des pistes.
+- Absence du nouvel accès dans les rues résidentielles de J1 et J2.
+- Incrustation contrôlée à 1280 × 720 et 800 × 450.
+- Titre de la modale narrative et repli de localisation en français pour fr/en/ar.
+- Compilation TypeScript et Vite ; git diff --check.
+
+7. LIMITES ET AJUSTEMENTS POSSIBLES
+
+Les nouvelles répliques et les documents sont écrits en français dans un fichier de localisation dédié. Les langues anglaise et arabe utilisent le repli français existant pour ce contenu ; leurs traductions intégrales ne sont pas encore rédigées.
+La fonction cosmique exacte de la clé demeure indéterminée. La note finale suggère des échanges entre époques et des dépôts d'objets sans identifier définitivement l'occupant ou expliquer tout le fonctionnement des Yith.
+La chambre fournie et sa tache sont volontairement conservées.
+La compilation conserve les avertissements existants sur la police Tangerine et la taille du bundle. Aucun de ces avertissements ne bloque le build.

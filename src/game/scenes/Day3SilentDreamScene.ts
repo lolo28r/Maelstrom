@@ -152,7 +152,7 @@ export class Day3SilentDreamScene extends Phaser.Scene {
                 onComplete: () => this.time.delayedCall(2300, () => {
                     this.cameras.main.fadeOut(900, 0, 0, 0);
                     this.cameras.main.once(Phaser.Cameras.Scene2D.Events.FADE_OUT_COMPLETE, () => {
-                        this.scene.start('Day4ThomasScene');
+                        this.scene.start('Day4CityScene');
                     });
                 }),
             });

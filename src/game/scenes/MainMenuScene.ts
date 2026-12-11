@@ -42,7 +42,7 @@ export class MainMenuScene extends Phaser.Scene {
         });
 
         // On attend explicitement que les polices soient chargées par le DOM avant de dessiner
-        document.fonts.ready.then(() => {
+        Promise.all([document.fonts.ready, document.fonts.load('700 120px "Tangerine"')]).then(() => {
             if (!this.sys.isActive()) return;
             this.initMenuUI();
         });
@@ -244,6 +244,11 @@ export class MainMenuScene extends Phaser.Scene {
                     consequences: {},
                 },
                 {
+                    id: 'dev_day4_ward',
+                    text: i18n.t('ward.city.devDay4'),
+                    consequences: {},
+                },
+                {
                     id: 'dev_day4_thomas',
                     text: i18n.t('menu_dialogs.devDay4Thomas'),
                     consequences: {},
@@ -272,6 +277,7 @@ export class MainMenuScene extends Phaser.Scene {
                 if (selectedChoiceId === 'dev_dream3') targetScene = 'Day2DreamScene';
                 if (selectedChoiceId === 'dev_day3') targetScene = 'Day3ForestScene';
                 if (selectedChoiceId === 'dev_dream4') targetScene = 'Day3SilentDreamScene';
+                if (selectedChoiceId === 'dev_day4_ward') targetScene = 'Day4CityScene';
                 if (selectedChoiceId === 'dev_day4_thomas') targetScene = 'Day4ThomasScene';
                 if (selectedChoiceId === 'dev_day3' && store.devMode) store.toggleDevMode();
                 store.closeDialog();
@@ -306,7 +312,7 @@ export class MainMenuScene extends Phaser.Scene {
 
         const baseUrl = import.meta.env.BASE_URL;
         const loader = new Phaser.Loader.LoaderPlugin(this);
-        loader.image('introEarth', `${baseUrl}assets/introEarth.png`);
+        loader.image('introEarth', `${baseUrl}assets/introEarth.jpg`);
         loader.image('introGalaxy', `${baseUrl}assets/introGalaxy.png`);
         loader.image('introVoid', `${baseUrl}assets/introVoid.png`);
         if (!this.cache.audio.exists('intro_theme')) {
@@ -325,10 +331,13 @@ export class MainMenuScene extends Phaser.Scene {
             loadingText.destroy();
             loadingBg.destroy();
 
-            this.sound.stopAll();
-            this.cameras.main.fadeOut(800, 0, 0, 0);
+            this.sound.getAllPlaying().forEach((sound) => {
+                this.tweens.add({targets:sound, volume:0, duration:1400, ease:'Sine.easeInOut'});
+            });
+            this.cameras.main.fadeOut(1400, 0, 0, 0);
             this.cameras.main.once(Phaser.Cameras.Scene2D.Events.FADE_OUT_COMPLETE, () => {
-                this.scene.start('IntroSequence');
+                this.sound.stopAll();
+                this.scene.start('FamilyPrologueScene');
             });
         });
 
@@ -338,7 +347,7 @@ export class MainMenuScene extends Phaser.Scene {
     continueSavedGame() {
         const store = useGameStore.getState();
         if (store.loadGame()) {
-            const targetScene = store.currentScene || 'ProfessorOffice';
+            const targetScene = useGameStore.getState().currentScene || 'ProfessorOffice';
             this.sound.stopAll();
             this.cameras.main.fadeOut(800, 0, 0, 0);
             this.cameras.main.once(Phaser.Cameras.Scene2D.Events.FADE_OUT_COMPLETE, () => {

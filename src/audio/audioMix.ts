@@ -3,9 +3,20 @@ import { useGameStore } from '../store/useGameStore';
 
 export type AudioChannel = 'music' | 'sfx';
 
+const managedVolumes = new WeakMap<Phaser.Sound.BaseSound, () => number>();
+
+// Let scene-owned fades and relative gains survive changes in the settings UI.
+export const registerPhaserSoundVolume = (sound: Phaser.Sound.BaseSound, getVolume: () => number) => {
+    managedVolumes.set(sound, getVolume);
+};
+
 const MUSIC_KEYS = new Set([
     'menu_music',
     'intro_theme',
+    'familyPrologueMusic',
+    'familyDayMusic',
+    'arkhamFamilyStreetMusic',
+    'louiseTheme',
     'streetOst',
     'ostSalon',
     'ostStore',
@@ -43,11 +54,12 @@ export const applyPhaserAudioMix = (game: Phaser.Game) => {
     game.sound.volume = masterVolume;
 
     for (const sound of game.sound.getAllPlaying()) {
+        const managedVolume = managedVolumes.get(sound);
         const channelVolume = MUSIC_KEYS.has(sound.key)
             ? musicVolume * (MUSIC_RELATIVE_GAINS[sound.key] ?? 1)
             : sfxVolume * (SFX_RELATIVE_GAINS[sound.key] ?? 1);
         const adjustableSound = sound as Phaser.Sound.BaseSound & { setVolume?: (volume: number) => unknown };
-        adjustableSound.setVolume?.(channelVolume);
+        adjustableSound.setVolume?.(managedVolume ? managedVolume() : channelVolume);
     }
 };
 

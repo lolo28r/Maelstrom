@@ -7,6 +7,7 @@ export const CenterNarrativeModal: React.FC = () => {
     const { t } = useTranslation();
     const currentDialog = useGameStore((state) => state.currentDialog);
     const closeDialog = useGameStore((state) => state.closeDialog);
+    const isFamilyPrologue = useGameStore((state) => state.currentScene === 'FamilyPrologueScene');
 
     // Ce composant ne s'affiche QUE pour les dialogues de type 'center'
     if (!currentDialog || currentDialog.type !== 'center') return null;
@@ -34,7 +35,8 @@ export const CenterNarrativeModal: React.FC = () => {
         <div className="center-modal-overlay" onClick={handleClose}>
             <div className="center-modal-parchment" onClick={(e) => e.stopPropagation()}>
                 <div className="center-modal-header-tag">
-                    <span>{t('intro.psychological_event_tag', { defaultValue: ' AIDE ' })}</span>
+                    <span>{currentDialog.titleKey ? t(currentDialog.titleKey)
+                        : isFamilyPrologue ? currentDialog.speaker : t('intro.psychological_event_tag', { defaultValue: ' AIDE ' })}</span>
                 </div>
 
                 <div className="center-modal-content">

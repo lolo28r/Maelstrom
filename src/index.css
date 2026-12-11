@@ -1,5 +1,21 @@
 /* index.css — Styles globaux uniquement */
 
+.family-prologue .narrative-dialog-container {
+    animation: family-dialogue-opening 900ms ease-out;
+}
+
+.family-prologue .narrative-dialog-box {
+    max-height: calc(100dvh - 5rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+}
+
+@keyframes family-dialogue-opening {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
 *,
 *::before,
 *::after {
@@ -221,4 +237,7 @@ canvas {
 /* Curseur Objet/Fouille : Loupe */
 .cursor-inspect {
     cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23f4ebd0' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><circle cx='11' cy='11' r='8'></circle><line x1='21' y1='21' x2='16.65' y2='16.65'></line></svg>"), zoom-in;
+}
+.game-shell.ward-cinematic .game-ui-event-boundary {
+    visibility: hidden;
 }

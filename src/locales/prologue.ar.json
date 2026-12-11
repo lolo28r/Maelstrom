@@ -1,0 +1,409 @@
+{
+  "prologue": {
+    "speakers": {
+      "mother": "أمي",
+      "father": "أبي",
+      "laurence": "لورنس"
+    },
+    "dialogue": {
+      "opening": [
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "لورنس!"
+        }
+      ],
+      "day_frog_catch": [
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "رأيت ضفدعة!"
+        },
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "أرجو أنك تركتها في الخارج؟"
+        },
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "لقد هربت!"
+        }
+      ],
+      "day_frog_watch": [
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "رأيت ضفدعة!"
+        },
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "أرجو أنك تركتها في الخارج؟"
+        },
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "نعم، اكتفيت بمشاهدتها."
+        }
+      ],
+      "motherRequest": [
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "إنه في مكتبه. العشاء جاهز تقريبًا."
+        }
+      ],
+      "notify_joke": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "لقد بدأت تعرفني جيدًا."
+        }
+      ],
+      "father_work": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "أدرس أناسًا عاشوا منذ زمن بعيد جدًا."
+        },
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "قبل جدي؟"
+        },
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "قبل جدي بزمن طويل."
+        }
+      ],
+      "father_sources": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "تركوا لنا كتبًا ورسائل وأشياء."
+        },
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "علينا أن نتعلم قراءتها."
+        }
+      ],
+      "sources_learn": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "بالطبع. متى شئت."
+        }
+      ],
+      "dinner": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "هل تتذكر سؤالك عن النجوم؟"
+        },
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "إن كان بإمكاننا رؤيتها عن قرب؟"
+        },
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "نعم. لدي مفاجأة لك في الخارج."
+        },
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "هل يمكننا الذهاب الآن؟"
+        },
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "أنه طعامك."
+        },
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "سأنتظرك في الخارج."
+        }
+      ],
+      "telescope": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "ها أنت ذا!"
+        },
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "ما هذا؟"
+        },
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "تلسكوب. تعال وانظر."
+        }
+      ],
+      "scope_owner": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "أعاره لي زميل لبضعة أيام."
+        }
+      ],
+      "moon_craters": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "إنها فوهات. اصطدمت به صخور."
+        }
+      ],
+      "moon_visit": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "ربما. من يدري؟"
+        },
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "أود ذلك."
+        },
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "ستخبرني بكل شيء."
+        }
+      ],
+      "bright_far": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "بعيد جدًا. ربما سافر ضوؤه سنوات حتى وصل إلينا."
+        }
+      ],
+      "bright_past": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "بطريقة ما، نعم."
+        }
+      ],
+      "name_frog": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "ضفدعة بين النجوم؟ لِمَ لا!"
+        }
+      ],
+      "name_boat": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "هناك متسع له ليبحر في الأعلى."
+        }
+      ],
+      "dense_all": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "لا. نرى جزءًا صغيرًا جدًا فقط."
+        }
+      ],
+      "dark_hidden": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "ربما. لا تستطيع أعيننا رؤية كل شيء."
+        }
+      ],
+      "dark_find": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "نواصل البحث."
+        }
+      ],
+      "arrival_moon": [
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "أمي، رأيت القمر!"
+        },
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "ستريني إياه. هل يمكنني الجلوس معكما؟"
+        }
+      ],
+      "arrival_constellation": [
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "ابتكرت كوكبة!"
+        },
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "ما اسمها؟"
+        }
+      ],
+      "arrival_join": [
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "هل يمكنني الجلوس معكما؟"
+        },
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "نعم يا أمي!"
+        }
+      ],
+      "arrival_show": [
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "عليك أن تريني إياها."
+        }
+      ],
+      "family_sun": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "نعم. إنها ببساطة أقرب النجوم إلينا."
+        },
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "إذًا، هل النجوم الأخرى كبيرة مثلها؟"
+        },
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "بعضها أكبر منها."
+        }
+      ],
+      "family_others": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "لا نعرف بعد."
+        },
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "ربما هناك أطفال ينظرون إلى نجومهم أيضًا."
+        }
+      ],
+      "hand_god": [
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "هذا ما أؤمن به، نعم."
+        },
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "حتى التي لا نراها؟"
+        },
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "حتى تلك."
+        }
+      ],
+      "hand_many": [
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "لا أعرف يا حبيبي."
+        },
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "ربما لا نحتاج إلى فهم كل شيء لنراه جميلًا."
+        }
+      ],
+      "sky_always": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "لا، لا أظن ذلك. لا بد أنها تولد يومًا ما."
+        }
+      ],
+      "sky_before": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "لا أعرف."
+        }
+      ],
+      "before_evenYou": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "حتى أنا."
+        }
+      ],
+      "ending_more": [
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "ستنام على العشب."
+        }
+      ],
+      "ending_tomorrow": [
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "بالطبع يا حبيبي."
+        }
+      ],
+      "ending": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "لا تقلق يا لورنس."
+        },
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "ستظل النجوم هناك غدًا."
+        }
+      ]
+    },
+    "prompts": {
+      "opening": "حان وقت الدخول!",
+      "wash": "اغسل يديك، ثم اذهب لتنادي أباك.",
+      "father": "أبي؟",
+      "notifyFather": "حسنًا. دقيقة واحدة فقط.",
+      "constellation": "بالطبع. ماذا تريد أن تسميها؟",
+      "family": "يمكنني البقاء هنا طويلًا.",
+      "hand": "يد أمي دافئة.",
+      "sky": "أنظر إلى السماء مع أبي.",
+      "ending": "هيا يا لورنس. حان وقت النوم."
+    },
+    "choices": {
+      "catch": "محاولة الإمساك بها.",
+      "watch": "مشاهدتها وهي تقفز.",
+      "notifyFather": "أبي، العشاء جاهز.",
+      "notify_joke": "تقول أمي إن هذا يعني نصف ساعة.",
+      "father_work": "ماذا تفعل؟",
+      "father_sources": "كيف تعرف ما كانوا يفعلونه؟",
+      "returnMother": "العودة إلى أمي.",
+      "leave": "الاكتفاء بهذا.",
+      "learn": "هل ستعلمني؟",
+      "scope_owner": "هل هو لك؟",
+      "keepLooking": "متابعة النظر.",
+      "moon_craters": "لماذا توجد فيه حفر؟",
+      "moon_visit": "هل سنستطيع الذهاب إليه يومًا؟",
+      "bright_far": "هل هو بعيد؟",
+      "bright_past": "إذًا أنا أنظر إلى الماضي؟",
+      "group_name": "هل يمكنني تسميتها؟",
+      "dark_hidden": "ربما توجد نجوم مختبئة؟",
+      "dark_find": "كيف نعرف ما يوجد هناك؟",
+      "family_sun": "هل الشمس نجم أيضًا؟",
+      "family_others": "هل هناك أناس في مكان آخر؟",
+      "hand_god": "أمي، هل تظنين أن الله خلق النجوم؟",
+      "hand_many": "لماذا عددها كبير هكذا؟",
+      "sky_always": "هل كانت النجوم موجودة دائمًا؟",
+      "sky_before": "وماذا كان هناك قبل النجوم؟",
+      "before_evenYou": "حتى أنت؟",
+      "ending_more": "قليلًا بعد...",
+      "ending_tomorrow": "هل سنعود غدًا؟"
+    },
+    "actions": {
+      "enter": "الدخول إلى البيت",
+      "mother": "الذهاب إلى أمي",
+      "father": "الذهاب إلى أبي",
+      "talkMother": "التحدث إلى أمي",
+      "talkFather": "التحدث إلى أبي",
+      "flowers": "النظر إلى الأزهار",
+      "tree": "النظر إلى الشجرة",
+      "frog": "النظر بين العشب",
+      "clock": "النظر إلى الساعة",
+      "chair": "النظر إلى الكرسي",
+      "drawers": "النظر إلى الخزانة",
+      "books": "النظر إلى الكتب",
+      "globe": "النظر إلى الكرة الأرضية",
+      "papers": "النظر إلى الأوراق",
+      "telescope": "النظر عبر التلسكوب",
+      "finishObservation": "الانضمام إلى أمي",
+      "skip": "تخطي المقدمة",
+      "takeHand": "إمساك يد أمي",
+      "skyQuestions": "سؤال أبي",
+      "goHome": "العودة إلى البيت"
+    },
+    "observations": {
+      "flowers": "زرعتها أمي في الربيع.",
+      "tree": "ما زال أول غصن مرتفعًا جدًا بالنسبة إليّ.",
+      "frog": "ضفدعة صغيرة!",
+      "frog_catch": "آه! لقد هربت!",
+      "frog_watch": "إنها تقفز لمسافة بعيدة جدًا.",
+      "clock": "إنها تحدث ضجيجًا كبيرًا.",
+      "chair": "ينام أبي هنا أحيانًا.",
+      "drawers": "تحتفظ أمي بأشياء كثيرة في هذه الأدراج.",
+      "fatherBooks": "هناك كلمات لا أعرفها.",
+      "papers": "خط أبي صغير جدًا.",
+      "globe": "هناك بلدان كثيرة جدًا...",
+      "moon": "أبي! أرى القمر!",
+      "bright": "ذلك النجم شديد اللمعان!",
+      "group": "إنها تبدو كرسمة.",
+      "dense": "إنها كثيرة جدًا...",
+      "dark": "لا يوجد شيء هناك."
+    },
+    "constellations": {
+      "frog": "الضفدعة",
+      "boat": "القارب الكبير",
+      "house": "البيت"
+    },
+    "motherReminder": "هل نسيت أباك؟",
+    "motherReady": "هيا، تعال واجلس.",
+    "fatherEarly": "مرحبًا يا لورنس.",
+    "telescopeReminder": "هل تريد أن تسألني عن شيء؟",
+    "controls": "اسحب للنظر حولك. استخدم العجلة أو زري + / − للتقريب. على الشاشة اللمسية، باعد بين إصبعين. اضغط Escape للخروج."
+  }
+}

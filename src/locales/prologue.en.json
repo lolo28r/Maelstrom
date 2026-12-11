@@ -1,0 +1,409 @@
+{
+  "prologue": {
+    "speakers": {
+      "mother": "Mum",
+      "father": "Dad",
+      "laurence": "Laurence"
+    },
+    "dialogue": {
+      "opening": [
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "Laurence!"
+        }
+      ],
+      "day_frog_catch": [
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "I saw a frog!"
+        },
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "You left it outside, I hope?"
+        },
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "It got away!"
+        }
+      ],
+      "day_frog_watch": [
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "I saw a frog!"
+        },
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "You left it outside, I hope?"
+        },
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "Yes, I only watched it."
+        }
+      ],
+      "motherRequest": [
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "He's in his study. Dinner's nearly ready."
+        }
+      ],
+      "notify_joke": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "She's getting to know me well."
+        }
+      ],
+      "father_work": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "I'm studying people who lived a very long time ago."
+        },
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "Before Grandfather?"
+        },
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "Long before Grandfather."
+        }
+      ],
+      "father_sources": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "They left us books, letters and objects."
+        },
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "We have to learn to read them."
+        }
+      ],
+      "sources_learn": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "Of course. Whenever you like."
+        }
+      ],
+      "dinner": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "Remember your question about the stars?"
+        },
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "Whether we could see them up close?"
+        },
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "Yes. I've got a surprise for you outside."
+        },
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "Can we go now?"
+        },
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "Finish your dinner."
+        },
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "I'll wait for you outside."
+        }
+      ],
+      "telescope": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "There you are!"
+        },
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "What's that?"
+        },
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "A telescope. Come and look."
+        }
+      ],
+      "scope_owner": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "A colleague lent it to me for a few days."
+        }
+      ],
+      "moon_craters": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "Those are craters. Rocks crashed into it."
+        }
+      ],
+      "moon_visit": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "Perhaps. Who knows?"
+        },
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "I'd like to."
+        },
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "You'll tell me all about it."
+        }
+      ],
+      "bright_far": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "Very far. Its light may have travelled for years to reach us."
+        }
+      ],
+      "bright_past": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "In a way, yes."
+        }
+      ],
+      "name_frog": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "A frog among the stars? Why not!"
+        }
+      ],
+      "name_boat": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "There's plenty of room to sail up there."
+        }
+      ],
+      "dense_all": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "No. Only a tiny fraction."
+        }
+      ],
+      "dark_hidden": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "Perhaps. Our eyes can't see everything."
+        }
+      ],
+      "dark_find": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "We keep looking."
+        }
+      ],
+      "arrival_moon": [
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "Mum, I saw the Moon!"
+        },
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "You can show me. May I sit with you?"
+        }
+      ],
+      "arrival_constellation": [
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "I invented a constellation!"
+        },
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "What is it called?"
+        }
+      ],
+      "arrival_join": [
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "May I sit with you?"
+        },
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "Yes, Mum!"
+        }
+      ],
+      "arrival_show": [
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "You'll have to show me."
+        }
+      ],
+      "family_sun": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "Yes. It's simply the closest one to us."
+        },
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "Are the others just as big, then?"
+        },
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "Some are even bigger."
+        }
+      ],
+      "family_others": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "We don't know yet."
+        },
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "Perhaps there are children watching their stars too."
+        }
+      ],
+      "hand_god": [
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "That's what I believe, yes."
+        },
+        {
+          "speaker": "prologue.speakers.laurence",
+          "text": "Even the ones we can't see?"
+        },
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "Even those."
+        }
+      ],
+      "hand_many": [
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "I don't know, sweetheart."
+        },
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "Perhaps we don't have to understand everything to find it beautiful."
+        }
+      ],
+      "sky_always": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "No, I don't think so. They must be born at some point."
+        }
+      ],
+      "sky_before": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "I don't know."
+        }
+      ],
+      "before_evenYou": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "Even me."
+        }
+      ],
+      "ending_more": [
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "You'll fall asleep in the grass."
+        }
+      ],
+      "ending_tomorrow": [
+        {
+          "speaker": "prologue.speakers.mother",
+          "text": "Of course, sweetheart."
+        }
+      ],
+      "ending": [
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "Don't worry, Laurence."
+        },
+        {
+          "speaker": "prologue.speakers.father",
+          "text": "The stars will still be there tomorrow."
+        }
+      ]
+    },
+    "prompts": {
+      "opening": "Time to come inside!",
+      "wash": "Wash your hands, then fetch your father.",
+      "father": "Dad?",
+      "notifyFather": "Very well. Just a minute.",
+      "constellation": "Of course. What would you like to call it?",
+      "family": "I could stay here for ages.",
+      "hand": "Mum's hand is warm.",
+      "sky": "I look at the sky with Dad.",
+      "ending": "Come on, Laurence. Time for bed."
+    },
+    "choices": {
+      "catch": "Try to catch it.",
+      "watch": "Watch it jump.",
+      "notifyFather": "Dad, dinner is ready.",
+      "notify_joke": "Mum says that means half an hour.",
+      "father_work": "What are you doing?",
+      "father_sources": "How do you know what they did?",
+      "returnMother": "Go back to Mum.",
+      "leave": "Leave it there.",
+      "learn": "Will you teach me?",
+      "scope_owner": "Is it yours?",
+      "keepLooking": "Keep looking.",
+      "moon_craters": "Why has it got holes?",
+      "moon_visit": "Will we go there one day?",
+      "bright_far": "Is it far away?",
+      "bright_past": "So am I looking at the past?",
+      "group_name": "Can I give it a name?",
+      "dark_hidden": "Could there be stars hiding there?",
+      "dark_find": "How do we find out what is there?",
+      "family_sun": "Is the Sun a star too?",
+      "family_others": "Are there people elsewhere?",
+      "hand_god": "Mum, do you think God made the stars?",
+      "hand_many": "Why are there so many?",
+      "sky_always": "Have the stars always been there?",
+      "sky_before": "What was there before the stars?",
+      "before_evenYou": "Even you?",
+      "ending_more": "A little longer...",
+      "ending_tomorrow": "Will we come back tomorrow?"
+    },
+    "actions": {
+      "enter": "Go inside",
+      "mother": "Go to Mum",
+      "father": "Go to Dad",
+      "talkMother": "Talk to Mum",
+      "talkFather": "Talk to Dad",
+      "flowers": "Look at the flowers",
+      "tree": "Look at the tree",
+      "frog": "Look in the grass",
+      "clock": "Look at the clock",
+      "chair": "Look at the armchair",
+      "drawers": "Look at the chest of drawers",
+      "books": "Look at the books",
+      "globe": "Look at the globe",
+      "papers": "Look at the papers",
+      "telescope": "Look through the telescope",
+      "finishObservation": "Join Mum",
+      "skip": "Skip prologue",
+      "takeHand": "Take Mum's hand",
+      "skyQuestions": "Ask Dad a question",
+      "goHome": "Go home"
+    },
+    "observations": {
+      "flowers": "Mum planted them in the spring.",
+      "tree": "The first branch is still too high for me.",
+      "frog": "A little frog!",
+      "frog_catch": "Oh! It got away!",
+      "frog_watch": "It can jump awfully far.",
+      "clock": "It's very loud.",
+      "chair": "Dad sometimes falls asleep here.",
+      "drawers": "Mum keeps all sorts of things in these drawers.",
+      "fatherBooks": "There are words I don't know.",
+      "papers": "Dad's writing is so tiny.",
+      "globe": "There are so many countries...",
+      "moon": "Dad! I can see the Moon!",
+      "bright": "That one is so bright!",
+      "group": "It looks like a picture.",
+      "dense": "There are so many...",
+      "dark": "There's nothing there."
+    },
+    "constellations": {
+      "frog": "The Frog",
+      "boat": "The Great Boat",
+      "house": "The House"
+    },
+    "motherReminder": "Have you forgotten your father?",
+    "motherReady": "Come on, sit down.",
+    "fatherEarly": "Hello, Laurence.",
+    "telescopeReminder": "Did you want to ask me something?",
+    "controls": "Drag to look around. Scroll or use + / − to zoom. On a touchscreen, spread two fingers. Escape to leave."
+  }
+}

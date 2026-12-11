@@ -1,0 +1,2348 @@
+﻿MAELSTRÖM — J1 ET J2 : PARCOURS ET TEXTES ACTUELS
+Relevé du 10 décembre 2026. Lecture du code et des fichiers de langue uniquement ; aucune documentation narrative consultée.
+Ce relevé décrit la version présente dans le workspace. Il ne reconstitue pas une ancienne version des dialogues.
+Les textes entre branches peuvent être mutuellement exclusifs. Les identifiants servent à retrouver chaque passage dans les JSON.
+Les textes du jeu sont reproduits sans réécriture. Les paragraphes de parcours sont des explications du fonctionnement lu dans le code.
+
+SOMMAIRE
+1. J1 — Ouverture au bureau, lettre et réaction
+2. J1 — Première rencontre en rêve
+3. J1 — Réveil et journal
+4. J1 — Gazette et retour chez soi
+5. J1 — Dispute derrière la porte
+6. J1 — Bibliothécaire et Bell
+7. J1 — Magasin et Courrier de Miskatonic
+8. J1 — Louise et visite à la mère
+9. J1 — Église et Thomas : dialogue actuel intégral
+10. J1 — Nuit : souvenirs et visions
+11. J1 — Nuit : conversation actuelle et choix
+12. J2 — Bureau et télégramme
+13. J2 — Asile : tous les échanges, observations et documents
+14. J2 — Ville, commerçante, Thomas, cimetière et crypte
+15. J2 — Tableau : fragments et conclusions possibles
+16. J2 — Nuit : présentation de l’Homme en noir
+
+==============================================================================
+1. J1 — OUVERTURE AU BUREAU, LETTRE ET RÉACTION
+==============================================================================
+
+Préambule à la première journée en ville. La transition mentionne encore l’alcool même si le joueur choisit de ne pas boire.
+
+[intro.monologue_city_steps]
+Je m'appelle Laurence Lindner.
+Au cours des derniers mois, j'ai vu mon père s'absenter d'entre les vivants.
+Ce n'était plus tout à fait lui.
+Une ombre dans le regard, une manière d'articuler qui m'était inconnue...
+Puis la catatonie s'est installée, muette et impénétrable.
+Et ce soir de janvier 1925, l'hiver semblait peser sur Arkham comme un linceul...
+
+[intro.monologue_office_steps]
+J'avais passé la journée à la Bibliothèque Miskatonic, perdu(e) dans d'anciens traités d'astronomie.
+À l'approche de l'éclipse, une fièvre étrange saisissait la ville...
+... et je cherchais dans le mouvement des astres un calme que ma propre raison ne m'offrait plus.
+Mon bureau m'accueillit enfin, saturé d'encre sèche et de tabac froid.
+Mais sur le buvard de cuir, une enveloppe de l'Asile d'Arkham m'attendait.
+
+[intro.letter_title]
+Asile d'Arkham — Notification de Transfert
+
+[intro.letter_content]
+À l'attention de Laurence Lindner,
+
+Nous vous informons par la présente que l'état de votre père, le Patient #402 (Dr. Lindner), a connu un déclin mental sévère au cours des dernières 48 heures.
+
+Le sujet présentant une catatonie intermittente et des troubles du comportement majeurs, la direction médicale a pris la décision de procéder à son transfert immédiat vers le Pavillon d'Isolement des cas incurables.
+
+À compter de ce jour, les visites sont suspendues jusqu'à nouvel ordre. Les effets personnels restants du patient sont tenus à votre disposition à l'accueil de l'établissement.
+
+— La Direction Médicale, Asile d'Arkham
+
+[intro.tutoriel_jauges_reaction]
+Le jeu repose sur deux jauges :
+
+• La Lucidité mesure la capacité de Laurence à distinguer une observation, un souvenir et une interprétation. À zéro, une crise survient : le jeu continue, mais certaines réponses deviennent momentanément impossibles.
+
+• La Conscience cosmique représente les connaissances acquises sur les phénomènes cosmiques. Elle ouvre de nouvelles observations sans garantir leur bonne interprétation.
+
+Le whisky masque une crise sans restaurer la Lucidité. Le tabac permet d'évaluer son état.
+
+[new_content.office.prompt]
+Choisissez comment Laurence réagit au choc. Chaque option a une fonction différente ; aucune ne change ce qui est écrit dans la lettre.
+
+[new_content.office.verify]
+[ ANCRAGE — restaure 10 de Lucidité, une fois ] Relire la date et la signature.
+
+[new_content.office.drink]
+[ ALCOOL — masque une crise, ne restaure pas la Lucidité ] Boire pour calmer le tremblement.
+
+[new_content.office.smoke]
+[ TABAC — révèle votre état, ne restaure rien ] Rouler une cigarette et faire le point.
+
+[new_content.office.reactionVerify]
+La date, la signature, le papier. Ces choses sont réelles. Je peux partir de là.
+
+[new_content.office.reactionDrink]
+La peur ne disparaît pas. Elle recule juste assez pour me laisser dormir.
+
+[new_content.office.reactionSmoke]
+Mes doigts sont froids. J'ai la bouche sèche. Je roule ma cigarette en essayant de ne pas déchirer le papier.
+
+[intro.transition_sommeil]
+Le vertige de l'alcool se mêle à une fatigue écrasante. Mes paupières deviennent de plomb... La réalité du bureau s'efface.
+
+==============================================================================
+2. J1 — PREMIÈRE RENCONTRE EN RÊVE
+==============================================================================
+
+Les réponses sont des variantes : elles ne sont pas toutes prononcées dans une seule partie. Le vrai visage peut être demandé maintenant, mais sa révélation est différée.
+
+[story.dream1.alcoholDrank]
+Tu as bu pour trouver un peu de silence. Je sais que tu n'en as pas trouvé, Laurence.
+
+[story.dream1.alcoholResisted]
+Tu as laissé le verre sur la table ce soir. Cela t'a demandé plus d'effort que tu ne veux l'admettre.
+
+[story.dream1.opening]
+Laurence Lindner : Qui êtes-vous ?
+???????????? : Quelqu'un qui t'a entendu.
+Laurence Lindner : Je n'ai appelé personne.
+???????????? : Tu as prié pour ton père. Tu pensais que personne ne t'entendait ?
+???????????? : Écoute-moi, Laurence. Tu pourras me chasser ensuite.
+???????????? : Ceux qui n'ont pas de noms descendront bientôt sur la Terre.
+???????????? : Le ciel ne les retiendra plus très longtemps. Me laisseras-tu te préparer à leur venue ?
+
+[story.dream1.measured]
+Il parle comme s'il connaissait mes prières. Peut-être qu'il les a trouvées dans ma mémoire.
+
+[story.dream1.choices.curiosity]
+« Qu'est-ce qu'ils veulent ? »
+
+[story.dream1.choices.refusal]
+« Vous n'êtes pas envoyé par Dieu. »
+
+[story.dream1.choices.threat]
+« Sortez de ma tête. »
+
+[story.dream1.choices.face]
+« Montrez-moi votre vrai visage. »
+
+[story.dream1.answers.curiosity]
+Ils attendent depuis bien avant ta naissance. Leur venue changera jusqu'au sens du mot humain.
+
+[story.dream1.answers.refusal]
+Tu attendais quelqu'un d'autre ? Regarde ce que je peux te montrer.
+
+[story.dream1.answers.threat]
+Je partirai bientôt. Tu garderas malgré tout ce que tu viens d'entendre.
+
+[story.dream1.temptation]
+???????????? : Tu observes mon visage depuis que je suis apparu.
+???????????? : Tu sais déjà que je l'ai choisi pour toi. Veux-tu me demander ce que je cache ?
+
+[story.dream1.voiceCloser]
+Sa voix semble venir de tout près. La silhouette n'a pourtant pas bougé.
+
+[new_content.dream.askIdentity]
+« Qui êtes-vous, et pourquoi vous intéressez-vous à moi ? »
+
+[new_content.dream.askWakeUp]
+« Je ne veux rien de plus. Laissez-moi me réveiller. »
+
+[new_content.dream.reactionTrueFace]
+Je pourrais te le montrer maintenant, mais tu n'es pas prêt.
+Demande-le-moi encore lorsque nous nous reverrons. Je tiendrai parole.
+
+[new_content.dream.reactionIdentity]
+Je porte des paroles que les hommes n'entendent plus seuls. Tu connaîtras bientôt le nom qu'ils m'ont donné.
+
+[new_content.dream.reactionWakeUp]
+D'accord, Laurence. Ouvre les yeux. Je serai là si tu as de nouveau besoin d'une réponse.
+
+[new_content.dream.outro]
+Au réveil, souviens-toi seulement que quelqu'un t'a enfin répondu.
+
+[story.hallucinations.nyarl]
+Il parle avec la voix de quelqu'un que je connais. Je ne retrouve plus qui.
+
+==============================================================================
+3. J1 — RÉVEIL ET JOURNAL
+==============================================================================
+
+Les anciens choix directs asile/ville ne sont pas proposés par DeskMorningScene : la sortie mène à la ville.
+
+[act1_morning.need_fresh_air]
+L'encre de mes notes n'a pas séché que l'air étouffant de cette pièce pèse sur mes tempes.
+Il faut que je sorte. Ne serait-ce que pour dissiper ce brouillard persistant...
+
+[act1_morning.headache]
+Je me suis réveillé ce matin-là avachi sur le bois froid de mon bureau.
+Une douleur lancinante me martelait les tempes, un mal de crâne dont l'accoutumance ne diminuait en rien la cruauté.
+
+[act1_morning.missing]
+En reprenant peu à peu mes esprits, j'ai machinalement porté la main là où je rangeais mes affaires.
+Le constat fut immédiat, glaçant : ma réserve d'alcool et l'ensemble de mes notes de recherche avaient disparu.
+Je suis pourtant le seul à détenir la clé de cette modeste chambre.
+Aurais-je commis des actes dans mon sommeil, guidé par une inconscience que je refuse d'admettre ?
+Quoi qu'il en soit, je n'ai plus le choix : il me faut tout consigner par écrit.
+
+[act1_morning.tutorial_desc]
+NOUVEAU SYSTÈME DÉBLOQUÉ : JOURNAL DE BORD
+Votre journal personnel a été débloqué.
+Face aux troubles qui s'accumulent, Laurence doit consigner par écrit ses pensées et les indices de son enquête.
+Ouvrez régulièrement votre grimoire pour valider et rédiger les notes en attente.
+
+[act1_morning.open_journal_btn]
+Ouvrir le journal / Commencer l'enquête
+
+[act1_morning.skip_journal_btn]
+Continuer
+
+[act1_morning.note_title]
+Premier journal - Le réveil
+
+[act1_morning.note_content]
+Mes notes ont volé en éclats et ma mémoire flanche depuis cette vision. Je dois tout consigner par écrit, avant que mon propre esprit ne m'échappe.
+
+[act1_morning.note_timestamp]
+Jour 1 - Matin
+
+==============================================================================
+4. J1 — GAZETTE ET RETOUR CHEZ SOI
+==============================================================================
+
+La Gazette se lit toujours dans la rue. La discussion au magasin n’est accessible qu’après lecture. Le retour chez soi se débloque après deux pistes parmi Bell, Thomas et la dispute, sans exiger la Gazette.
+
+[press.names.gazette]
+La Gazette d'Arkham
+
+[press.dates.1]
+20 janvier 1925
+
+[press.articles.gazette.1.headline]
+L'ÉCLIPSE ALIMENTE LES CRAINTES DE LA POPULATION
+
+[press.articles.gazette.1.content]
+L'éclipse totale annoncée pour le 24 janvier ne laisse pas Arkham indifférente. Malgré les appels au calme de l'Observatoire de Miskatonic, les rumeurs se multiplient.
+
+Des habitants signalent des rassemblements nocturnes en lisière des bois. Un prédicateur, que ses fidèles appelleraient le Guide, attirerait de nouveaux adeptes à l'approche du phénomène. La police invite les témoins à se faire connaître.
+
+Aucun lien entre ces réunions et l'éclipse n'est établi. Mais cette réserve suffira-t-elle à rassurer les familles ?
+
+[press.articles.gazette.1.summary]
+La Gazette rapporte des rumeurs de rassemblements autour d'un prédicateur et les rapproche de l'éclipse, sans établir de lien.
+
+[act1_city.tired_return_thought]
+J'ai assez fait aujourd'hui... Je suis fatigué, il est temps de rentrer.
+
+[act1_city.choice_go_home]
+[ Rentrer chez soi ]
+
+[act1_city.choice_stay_here]
+[ Rester encore un peu ]
+
+==============================================================================
+5. J1 — DISPUTE DERRIÈRE LA PORTE
+==============================================================================
+
+f = voix de la femme ; h = voix de l’homme. dispute_intro et une partie de dispute_f4 sont des descriptions.
+
+[act1_street.dispute_intro]
+Je m'arrête un instant, retenant ma respiration près d'une façade. Derrière la porte close, des voix s'élèvent, rendues étouffées par le bois.
+
+[act1_street.dispute_f1]
+Tu m'avais promis que tu n'irais plus là-bas !
+
+[act1_street.dispute_h1]
+Tu ne comprends pas ce que nous avons découvert.
+
+[act1_street.dispute_f2]
+Tu appelles ça une découverte ? C'est une secte !
+
+[act1_street.dispute_h2]
+Baisse la voix. Et ne redis pas ça.
+
+[act1_street.dispute_f3]
+Alors comment dois-je appeler ça ? Tes réunions ? Tes prières ? Cet homme qui vous parle comme s'il était envoyé par Dieu ?
+
+[act1_street.dispute_h3]
+Il nous montre ce que l'Église nous a caché... Il sait qui est derrière les prières.
+
+[act1_street.dispute_f4]
+Un bruit sourd résonne à l'intérieur, comme un meuble bousculé, suivi d'un silence lourd. La voix de la femme tremble : — Tu devrais avoir peur de lui...
+
+[act1_street.dispute_h4]
+J'ai peur de ce qui arrivera si nous cessons de l'écouter.
+
+==============================================================================
+6. J1 — BIBLIOTHÉCAIRE ET BELL
+==============================================================================
+
+Les cinq sujets du menu de Bell sont facultatifs. Les répliques internes à chacun sont regroupées ici avec leurs identifiants. Sonnerie répétée quatre fois : réponse agacée du bibliothécaire.
+
+[act1_library.librarian_annoyed]
+Je suis juste là, jeune homme. Pas besoin de réduire cette cloche en miettes.
+
+[act1_library.laurence_excuse]
+Excusez-moi.
+
+[act1_library.librarian_greeting]
+Oui ?
+
+[act1_library.laurence_father_search]
+Je cherche quelqu'un qui aurait connu mon père.
+Il s'appelait Lindner. Un historien.
+
+[act1_library.librarian_no_idea]
+Non. Je suis désolé, ce nom ne me dit rien.
+
+[act1_library.laurence_historian_work]
+Il travaillait sur l'histoire des civilisations anciennes.
+Il fréquentait peut-être cette bibliothèque.
+
+[act1_library.librarian_historians]
+Des historiens, il en passe beaucoup par ici.
+
+[act1_library.librarian_no_remember]
+Non. Mais...
+
+[act1_library.librarian_suggest_bell]
+Il y a un habitué qui passe presque tous ses après-midi dans le salon de lecture.
+Monsieur Bell.
+Il connaît bien la bibliothèque. Peut-être qu'il se souvient de votre père.
+
+[act1_library.laurence_where_bell]
+Où puis-je le trouver ?
+
+[act1_library.librarian_bell_location]
+Au fond de la bibliothèque, dans le salon de lecture.
+Près de la cheminée.
+
+[act1_library.bell_hmm]
+Hm ?
+
+[act1_library.laurence_find_someone]
+Je cherche quelqu'un.
+Mon père.
+
+[act1_library.bell_father]
+Votre père ?
+
+[act1_library.laurence_father_name]
+Il s'appelait Lindner. Un historien.
+
+[act1_library.bell_recognize]
+Lindner...
+Vous êtes son enfant ?
+
+[act1_library.laurence_yes]
+Oui.
+
+[act1_library.bell_sit]
+Alors asseyez-vous.
+
+[act1_library.bell_you_knew_father]
+Oui. Pas intimement, mais nous avons souvent discuté ici.
+
+[act1_library.laurence_he_came_often]
+Il venait souvent ?
+
+[act1_library.bell_he_came_often]
+Très souvent.
+Votre père pouvait passer des heures entre ces rayonnages.
+
+[act1_library.bell_passionate]
+Passionné.
+Curieux. Et terriblement obstiné.
+
+[act1_library.laurence_stubborn]
+Obstiné ?
+
+[act1_library.bell_stubborn]
+Lorsqu'une question lui venait à l'esprit, il ne pouvait pas la laisser tranquille.
+
+[act1_library.laurence_what_questions]
+Quel genre de questions ?
+
+[act1_library.bell_questions]
+L'histoire des peuples anciens. Leurs langues, leurs coutumes, leurs récits.
+Tout ce qui permet de comprendre comment une civilisation pense et se transforme.
+
+[act1_library.laurence_research]
+Il cherchait quelque chose en particulier ?
+
+[act1_library.bell_research]
+Rien d'unique, à ma connaissance. C'était un historien passionné par les civilisations anciennes.
+
+[act1_library.laurence_recurring]
+Des mythes ?
+
+[act1_library.bell_recurring]
+Il comparait les textes, les chronologies et les usages. C'était sa manière de travailler.
+
+[act1_library.laurence_symbols]
+Il avait découvert quelque chose d'inhabituel ?
+
+[act1_library.bell_symbols]
+Pas qu'il m'ait confié. Avant 1921, son travail était celui d'un érudit exigeant, mais parfaitement ordinaire.
+
+[act1_library.bell_symbols_more]
+C'est son comportement qui a changé, pas le sujet de ses recherches.
+
+[act1_library.bell_change]
+Oui.
+
+[act1_library.laurence_when_change]
+Quand ?
+
+[act1_library.bell_around_1921]
+Vers 1921.
+Je ne pourrais pas vous donner une date précise, mais c'est à cette époque que j'ai commencé à le trouver... différent.
+
+[act1_library.laurence_different]
+Différent comment ?
+
+[act1_library.bell_different]
+Il reconnaissait les gens et retrouvait ses livres sans aide.
+Au début, je me suis dit qu'il était simplement fatigué.
+
+[act1_library.laurence_explain_different]
+Je ne comprends pas.
+
+[act1_library.bell_explain_different]
+Il connaissait toujours ses livres. Ses auteurs. Ses théories.
+Mais il recommençait à étudier des choses qu'il connaissait déjà.
+
+[act1_library.laurence_forgot]
+Comme s'il les avait oubliées ?
+
+[act1_library.bell_not_forgot]
+Pas exactement.
+
+[act1_library.bell_verify]
+Comme s'il voulait vérifier qu'elles étaient toujours vraies.
+
+[act1_library.bell_behavior]
+Il était devenu plus silencieux.
+
+[act1_library.laurence_father_always_distant]
+Mon père a toujours été assez distant.
+
+[act1_library.bell_before_after]
+Je sais. Avant, il finissait tout de même par lever le nez de ses livres pour me répondre.
+
+[act1_library.bell_after]
+Ensuite, il me laissait attendre devant sa table.
+
+[act1_library.laurence_what_changed]
+Qu'est-ce qui avait changé ?
+
+[act1_library.bell_gaze]
+Son regard.
+
+[act1_library.laurence_gaze]
+Son regard ?
+
+[act1_library.bell_gaze_description]
+Il pouvait vous regarder longtemps sans avoir l'air de vraiment vous voir.
+
+[act1_library.bell_speech]
+Et sa façon de parler avait changé aussi.
+
+[act1_library.laurence_speech]
+Comment ça ?
+
+[act1_library.bell_speech_description]
+Il choisissait ses mots avec soin, même pour demander une chaise.
+Je n'osais plus plaisanter avec lui.
+
+[act1_library.bell_strange_question]
+Une fois.
+
+[act1_library.laurence_what_said]
+Quoi ?
+
+[act1_library.bell_what_said]
+Il m'a demandé si je pensais que l'esprit d'un homme pouvait appartenir à quelqu'un d'autre.
+
+[act1_library.laurence_answer]
+Et vous lui avez répondu quoi ?
+
+[act1_library.bell_answer]
+Que je ne comprenais pas sa question.
+
+[act1_library.bell_after_question]
+Il n'a rien répondu.
+Il s'est remis à écrire.
+
+[act1_library.bell_end]
+Après ça, je ne l'ai plus jamais revu ici.
+
+[act1_library.shelves_thought]
+Des tonnes de livres... Mon père a dû plonger son nez là-dedans tellement de fois.
+
+[act1_library.laurence_ask_relation]
+« Vous connaissiez mon père ? »
+
+[act1_library.laurence_ask_kind]
+« Quel genre d'homme était-il ? »
+
+[act1_library.laurence_ask_change]
+« Vous avez remarqué un changement chez lui ? »
+
+[act1_library.laurence_ask_behavior]
+« Comment se comportait-il ? »
+
+[act1_library.laurence_ask_strange]
+« Il vous a déjà dit quelque chose d'étrange ? »
+
+[act1_library.laurence_leave]
+— Le saluer et le laisser à sa lecture.
+
+==============================================================================
+7. J1 — MAGASIN ET COURRIER DE MISKATONIC
+==============================================================================
+
+Le magasin donne accès au Courrier du jour. Chaque discussion sur un article exige la lecture de cette édition ; les sujets traités disparaissent du menu. Alcool et tabac restent disponibles une fois par jour. Lire les deux titres archive une comparaison de leurs propos, sans bonus de jauge et sans valider une explication.
+
+[act1_store.stove_dialog]
+Un mastodonte de fonte noire qui diffuse une chaleur poussive, luttant difficilement contre le froid mordant d'Arkham. Autrefois, ce magasin ravitaillait les équipages du port avant que la rivière ne s'ensable.
+
+[act1_store.shelves_dialog]
+Des pots d'apothicaire remplis d'herbes séchées et de flacons d'épices exotiques aux étiquettes à demi effacées. Des reliques d'un commerce d'importation qui a périclité avec la mort du fleuve.
+
+[act1_store.dialog_ask_father]
+« Dites-moi... Vous connaissiez mon père, Monsieur Lindner ? »
+
+[act1_store.shopkeeper_unknown_father]
+« Un Lindner ? Non, ça ne me dit rien. Je viens tout juste de m'installer en ville, je ne connais pas encore grand monde dans ce bourg glacial. »
+
+[act1_store.dialog_shop_intent]
+« Je voudrais me ravitailler en alcool et en tabac. »
+
+[act1_store.shopkeeper_sell_success]
+« Voilà pour vous. Surveillez bien vos réserves, le temps ne va pas s'arranger. »
+
+[act1_store.shopkeeper_already_bought]
+« Vous avez déjà pris votre ration aujourd'hui. Il faut que j'en garde pour les autres. Repassez demain. »
+
+[press.articles.courrier.1.headline]
+UNE ÉCLIPSE SANS DANGER, ASSURE L'OBSERVATOIRE
+
+[press.articles.courrier.1.content]
+L'Observatoire de l'Université Miskatonic rappelle que l'éclipse du 24 janvier résulte du passage de la Lune devant le Soleil. Les calculs ne justifient aucune des prédictions de catastrophe qui circulent actuellement. L'observation du Soleil exige néanmoins les précautions habituelles.
+
+Des lecteurs signalent des animaux agités et des rassemblements d'oiseaux. Faute de relevés précis, il serait prématuré d'y voir un effet du phénomène céleste. Le froid, les déplacements de nourriture et les habitudes locales restent à examiner.
+
+[press.articles.courrier.1.summary]
+Le Courrier présente l'éclipse comme un phénomène astronomique prévisible. Il rapporte aussi des comportements animaux encore inexpliqués.
+
+[press.prompts.shop]
+Qu'est-ce qu'il vous faut ?
+
+[press.choices.read]
+Lire {{name}} — {{date}}.
+
+[press.choices.askPaper]
+Demander le journal du jour.
+
+[press.choices.askPapers]
+Demander les journaux du jour.
+
+[press.choices.discuss_gazette]
+Discuter de l'article de la Gazette.
+
+[press.choices.discuss_courrier]
+Discuter de l'article du Courrier.
+
+[press.choices.business]
+Demander comment se passent les affaires.
+
+[press.choices.leaveShop]
+Quitter le magasin.
+
+[press.choices.pressTopic]
+Parler des journaux du jour.
+
+[press.choices.back]
+Revenir à la conversation.
+
+[press.choices.continue_station]
+Prendre le train.
+
+[press.choices.continue_church]
+Entrer dans l'église.
+
+[press.choices.continue_store]
+Reposer les journaux.
+
+[press.dialogue.gazette1]
+Laurence Lindner : Vous avez entendu parler de ces rassemblements dans les bois ?
+Commerçante : Oh, la Gazette... Si un chat disparaît, ils en font une affaire de sorcellerie.
+Laurence Lindner : Vous pensez qu'ils inventent tout ?
+Commerçante : Pas forcément. Mais la peur fait vendre du papier.
+
+[press.dialogue.courrier1]
+Laurence Lindner : Vous croyez que les gens s'inquiètent pour rien ?
+Commerçante : Pour l'éclipse ? Certainement. Pour le reste, je ne sais pas.
+Laurence Lindner : Le reste ?
+Commerçante : Les gens sont étranges ici. Je ne saurais pas vous expliquer pourquoi.
+
+[press.dialogue.business1]
+Laurence Lindner : Les affaires vont bien ?
+Commerçante : Le froid garde les gens chez eux. Ils entrent surtout pour se réchauffer près du poêle. J'espère que cela ne durera pas.
+
+[press.comparison.title]
+CONSTAT — Deux lectures des mêmes événements
+
+[press.comparison.1]
+La Gazette insiste sur les rumeurs de culte ; le Courrier sur les calculs de l'éclipse. Les deux rapportent des informations encore incomplètes. Leurs articles donnent des pistes, pas la cause des événements.
+
+==============================================================================
+8. J1 — LOUISE ET VISITE À LA MÈRE
+==============================================================================
+
+Louise est inchangée : greeting → pushing → introduction. La mère demande les nouvelles de l’asile : mentir, minimiser ou dire la vérité, puis rassurer, reconnaître son ignorance ou se taire. Les réponses sont sauvegardées sans points. Trois sujets au maximum : sa santé, ses journées, un souvenir réellement attesté dans le prologue. Aucun souvenir de prologue n’est proposé si celui-ci a été passé. La visite reste limitée à J1.
+
+[arkhamFamily.speakers.girl]
+Petite fille
+
+[arkhamFamily.speakers.louise]
+Louise
+
+[arkhamFamily.speakers.mother]
+Maman
+
+[arkhamFamily.dialogue.greeting]
+Petite fille : Monsieur !
+Laurence Lindner : Oui ?
+Petite fille : Vous pouvez m'aider ?
+Laurence Lindner : Qu'est-ce que tu fais ?
+Petite fille : Un bonhomme de neige. Mais la boule est devenue trop grosse.
+Laurence Lindner : Pourquoi tu l'as faite aussi grosse ?
+Petite fille : Parce que je veux qu'il soit plus grand que moi.
+Laurence Lindner : Je vois.
+Petite fille : Allez, s'il vous plaît ! Juste un petit peu !
+
+[arkhamFamily.dialogue.pushing]
+Petite fille : Par là !
+Laurence Lindner : Attends, doucement...
+Petite fille : Encore un petit peu !
+Laurence Lindner : Comme ça ?
+Petite fille : Oui ! Voilà !
+
+[arkhamFamily.dialogue.introduction]
+Petite fille : Vous voyez ? Il va être énorme !
+Laurence Lindner : Il lui manque encore une tête.
+Petite fille : Je sais ! Mais je vais la faire après.
+Petite fille : Vous êtes vieux ou vous êtes juste grand ?
+Laurence Lindner : ...
+Laurence Lindner : Juste grand, j'espère.
+Petite fille : Ah.
+Petite fille : Moi, c'est Louise. Louise Ward.
+Laurence Lindner : Laurence Lindner.
+Louise : Louise et Laurence. Ça commence pareil !
+Laurence Lindner : C'est vrai.
+Louise : Vous habitez ici ?
+Laurence Lindner : Oui.
+Louise : Alors je vous montrerai mon bonhomme quand il sera fini !
+Laurence Lindner : D'accord. Mais n'oublie pas de lui faire une tête.
+Louise : Mais oui, je sais !
+Louise : Merci, monsieur Laurence !
+Laurence Lindner : De rien, Louise.
+
+[arkhamFamily.actions.square]
+Rejoindre la place d’Arkham
+
+[arkhamFamily.actions.residential]
+Prendre la rue résidentielle
+
+[arkhamFamily.actions.commercial]
+Rejoindre le quartier commerçant
+
+[arkhamFamily.actions.girl]
+Parler à la petite fille
+
+[arkhamFamily.actions.louise]
+Parler à Louise
+
+[arkhamFamily.actions.snowball]
+Aider à pousser la boule de neige
+
+[arkhamFamily.actions.motherHouse]
+Entrer chez maman
+
+[arkhamFamily.actions.mother]
+Parler à maman
+
+[arkhamFamily.actions.cup]
+Regarder sa tasse
+
+[arkhamFamily.actions.window]
+Regarder la fenêtre
+
+[arkhamFamily.houseThought]
+Je devrais aller voir maman. Cela fait quelques jours que je ne suis pas passé.
+
+[arkhamFamily.houseBlocked]
+Mieux vaut ne pas embêter maman avec ça pour le moment...
+
+[arkhamFamily.louiseReminder]
+Vous avez déjà oublié ? Il faut encore que je lui fasse une tête !
+
+[arkhamFamily.cup]
+Elle n’a presque pas touché à son thé.
+
+[arkhamFamily.window]
+La neige n’a pas cessé de tomber depuis ce matin.
+
+[familyVisit.prompts.news]
+Tu as eu des nouvelles de l'asile ?
+
+[familyVisit.prompts.hope]
+Tu crois qu'il redeviendra comme avant ?
+
+[familyVisit.prompts.topics]
+Tu peux rester encore un peu ?
+
+[familyVisit.choices.lie]
+Lui mentir pour la préserver.
+
+[familyVisit.choices.minimize]
+Minimiser la situation.
+
+[familyVisit.choices.truth]
+Lui dire la vérité.
+
+[familyVisit.choices.unknown]
+Je n'ai pas encore eu de nouvelles.
+
+[familyVisit.choices.reassure]
+La rassurer.
+
+[familyVisit.choices.uncertain]
+Reconnaître que je ne sais pas.
+
+[familyVisit.choices.silent]
+Garder le silence.
+
+[familyVisit.choices.health]
+Comment te sens-tu ?
+
+[familyVisit.choices.days]
+Comment occupes-tu tes journées ?
+
+[familyVisit.choices.memory]
+Évoquer un souvenir en famille.
+
+[familyVisit.choices.goodbye]
+Lui dire au revoir.
+
+[familyVisit.dialogue.arrival]
+Laurence Lindner : Bonjour, maman.
+Maman : Laurence ! Entre, tu dois être gelé.
+
+[familyVisit.dialogue.news_lie]
+Laurence Lindner : Non, rien de nouveau. Je pense qu'il va mieux.
+Maman : Dieu merci... J'avais peur qu'on nous annonce encore de mauvaises nouvelles.
+
+[familyVisit.dialogue.news_minimize]
+Laurence Lindner : Ils préfèrent le laisser se reposer quelque temps. Les visites sont suspendues.
+Maman : Mais je pourrai le revoir, n'est-ce pas ?
+Laurence Lindner : Je te tiendrai au courant.
+
+[familyVisit.dialogue.news_truth]
+Laurence Lindner : Son état s'est aggravé. Ils l'ont placé à l'isolement.
+Maman : À l'isolement ? Mais il n'a fait de mal à personne...
+
+[familyVisit.dialogue.news_unknown]
+Laurence Lindner : Je n'ai pas encore de nouvelles à te donner.
+Maman : Tu me diras quand ils t'auront répondu ?
+
+[familyVisit.dialogue.hope_reassure]
+Laurence Lindner : Je veux le croire, maman. Nous allons continuer à nous occuper de lui.
+Maman : Oui. Il ne faut pas qu'il se sente seul.
+
+[familyVisit.dialogue.hope_uncertain]
+Laurence Lindner : Je ne sais pas. J'aimerais pouvoir te dire oui.
+Maman : Je sais, mon cœur. Je sais.
+
+[familyVisit.dialogue.health]
+Laurence Lindner : Et toi, tu dors un peu ?
+Maman : Je me réveille tôt. Je reste au lit à écouter les voisins partir travailler.
+
+[familyVisit.dialogue.days]
+Laurence Lindner : Comment occupes-tu tes journées ?
+Maman : Je fais un peu de couture. Madame Miller vient parfois prendre le thé. Cela me fait du bien de parler avec elle.
+
+[familyVisit.dialogue.memory_constellation]
+Laurence Lindner : Tu te souviens du dessin que j'avais inventé dans les étoiles ?
+Maman : Tu lui avais donné un nom.
+Laurence Lindner : {{name}}.
+Maman : Oui... Nous étions restés dehors tous les trois.
+
+[familyVisit.dialogue.memory_moon]
+Laurence Lindner : Je repensais à la Lune dans le télescope de papa.
+Maman : Je me souviens. Tu avais tant de choses à nous raconter.
+
+[familyVisit.dialogue.memory_books]
+Laurence Lindner : Papa m'avait promis de m'apprendre à lire ses vieux livres.
+Maman : Tu lui posais tellement de questions. Il aimait cela.
+
+[familyVisit.dialogue.memory_faith]
+Laurence Lindner : Ce soir-là, dans le jardin, tu m'avais dit que Dieu avait créé les étoiles.
+Maman : Je le crois toujours, Laurence.
+
+[familyVisit.dialogue.memory_sky]
+Laurence Lindner : Je repensais à cette soirée avec le télescope.
+Maman : Nous avions fini par nous asseoir tous les trois dans l'herbe.
+
+[familyVisit.dialogue.goodbye]
+Laurence Lindner : Je dois y aller, maman.
+Maman : Couvre-toi bien. Et reviens me voir.
+
+==============================================================================
+9. J1 — ÉGLISE ET THOMAS : DIALOGUE ACTUEL INTÉGRAL
+==============================================================================
+
+Quatre questions peuvent être posées dans l’ordre choisi ou ignorées. La conclusion propose de prier pour le père, de prier aussi pour la mère ou de refuser poliment. Le Notre Père est récité dans les deux premières branches ; le chapelet est remis dans les trois cas. Les anciens blocs priest_dialog, long_discussion et les anciennes réponses church1 ne sont plus appelés.
+
+[act1_church.first_entry]
+La lourde porte en chêne s'est refermée derrière moi, coupant net le sifflement glacial du vent d'Arkham.
+Je viens parfois dans les églises quand je n'arrive plus à travailler.
+J'ai lu des livres de théologie jusqu'à m'en faire mal aux yeux, à chercher comment tout avait commencé.
+Aujourd'hui, je voudrais seulement pouvoir m'asseoir et prier pour mon père.
+
+[act1_church.first_statue_gaze]
+En avançant dans la nef, mon regard accroche la silhouette de la Vierge, drapée dans sa pierre froide.
+Mes épaules se relâchent un peu. Je connais ce visage depuis l'enfance.
+Je reste devant elle, les mains jointes, sans encore trouver les mots.
+
+[act1_church.statue_thought]
+Devrais-je m'agenouiller un instant et tenter de prier... pour apaiser ce tumulte ?
+
+[act1_church.choice_pray_yes]
+[ Prier et chercher l'apaisement ]
+
+[new_content.church.observeStatue]
+[ Prendre un moment pour contempler la statue ]
+
+[act1_church.cross_lore_part1]
+Jésus de Nazareth... Le Fils de Dieu, descendu parmi les hommes pour guider l'humanité égarée vers la lumière et le salut éternel.
+
+[act1_church.cross_lore_part2]
+On m'a enseigné qu'en acceptant de mourir sur la croix, il a pris sur lui le fardeau et le poids des péchés de tous les hommes. Une offrande ultime pour racheter notre nature fautive.
+
+[act1_church.cross_lore_part3]
+Au fond de moi, j'ai toujours voulu y croire. Mais en levant les yeux vers ce bois sculpté... Est-ce que c'était vraiment Lui ? Et si le poids de nos fautes était bien trop lourd pour un seul homme ?
+
+[act1_church.sepulchre_transition]
+Je quitte la nef principale et pousse une porte latérale dissimulée dans l'ombre.
+L'air y est plus lourd, empreint de cire froide et de poussière ancienne.
+Dans la pénombre de la chapelle du Saint-Sépulcre, une silhouette se tient immobile près du tombeau de pierre.
+
+[scene_choices.churchListen]
+— Ne rien dire de plus et écouter le prêtre.
+
+[story.church1.j1.opening]
+Père Thomas : Que Dieu vous bénisse, mon enfant. Vous désirez vous confesser ?
+Laurence Lindner : Non, mon Père. J'aurais simplement besoin de parler.
+Père Thomas : Venez donc vous asseoir auprès de moi. Qu'est-ce qui vous amène ?
+Laurence Lindner : C'est mon père. Il est interné à l'asile d'Arkham.
+Laurence Lindner : Depuis quatre ans, je ne reconnais plus l'homme qu'il était. Il a oublié jusqu'à mon prénom.
+Laurence Lindner : J'ai beau prier pour lui, son état ne fait qu'empirer.
+Père Thomas : Ne perdez pas courage, mon enfant. Notre-Seigneur entend chacune de vos prières.
+Père Thomas : Il nous appartient de garder la foi, même lorsque nos prières semblent demeurer sans réponse.
+Père Thomas : Souvenez-vous des paroles du Christ : « Venez à moi, vous tous qui êtes fatigués et chargés, et je vous donnerai du repos. »
+Laurence Lindner : J'aimerais trouver ce repos, mon Père. Mais tant de questions m'empêchent de dormir.
+Père Thomas : Lesquelles, mon enfant ?
+
+[story.church1.j1.prompt]
+Quelle question poser au père Thomas ?
+
+[story.church1.j1.questions.existence.label]
+Pourquoi existons-nous ?
+
+[story.church1.j1.questions.existence.dialogue]
+Laurence Lindner : Pourquoi existe-t-il quelque chose plutôt que rien ? Pourquoi cet univers, pourquoi la vie ?
+Père Thomas : Parce que Dieu, dans son infinie bonté, a voulu la Création.
+Père Thomas : Les premières paroles de la Genèse nous l'enseignent : « Au commencement, Dieu créa le ciel et la terre. »
+Père Thomas : Rien ne contraignait le Seigneur à nous donner l'existence. Dieu se suffit à Lui-même. C'est par amour qu'Il nous a créés.
+Laurence Lindner : Mais dans quel but ?
+Père Thomas : Pour Le connaître, L'aimer, Le servir en ce monde et jouir de Sa présence dans l'éternité.
+Père Thomas : Voilà la fin pour laquelle tout homme a été créé. Et aucune richesse, aucune connaissance terrestre ne saurait combler entièrement une âme qui demeure éloignée de Dieu.
+Père Thomas : Saint Augustin nous l'enseigne : notre cœur demeure sans repos tant qu'il ne repose en Lui.
+
+[story.church1.j1.questions.origin.label]
+Qui a créé Dieu ?
+
+[story.church1.j1.questions.origin.dialogue]
+Laurence Lindner : Mais si toute chose doit son existence à quelque chose d'autre, à qui Dieu doit-il la sienne ?
+Père Thomas : À personne, mon enfant. Dieu est éternel et incréé.
+Laurence Lindner : Comment peut-Il avoir toujours existé ? Il faut bien que tout ait commencé quelque part.
+Père Thomas : Vous confondez le Créateur avec Sa création.
+Père Thomas : Le temps lui-même est l'œuvre de Dieu. Il n'y eut jamais un instant où Dieu n'était pas.
+Père Thomas : Lorsque Moïse demanda au Seigneur de lui révéler Son nom, que lui répondit-Il ?
+Père Thomas : « Je suis Celui qui suis. »
+Père Thomas : Il ne dit pas qu'Il fut créé, ni qu'Il devint Dieu. Il est.
+Laurence Lindner : Je n'arrive pas à concevoir une telle existence.
+Père Thomas : Comment notre intelligence, si petite et si imparfaite, pourrait-elle embrasser l'infinité du Tout-Puissant ?
+Père Thomas : Ne renoncez pas à votre raison, Laurence. Elle est un don de Dieu. Mais sachez reconnaître humblement ses limites.
+
+[story.church1.j1.questions.chance.label]
+Dieu ou le hasard ?
+
+[story.church1.j1.questions.chance.dialogue]
+Laurence Lindner : Lorsque je contemple les étoiles, lorsque je considère la complexité de la vie... Comment croire que tout cela ne soit que le fruit du hasard ?
+Père Thomas : Regardez autour de vous, mon enfant.
+Père Thomas : La course des astres, le retour des saisons, la naissance d'un enfant. Toute la Création témoigne de la sagesse de son Auteur.
+Père Thomas : Le psalmiste nous le rappelle : « Les cieux racontent la gloire de Dieu. »
+Laurence Lindner : Vous pensez donc que notre existence a véritablement été voulue ?
+Père Thomas : Assurément.
+Père Thomas : Notre-Seigneur nous enseigne que pas même un passereau ne tombe à terre à l'insu de notre Père céleste.
+Père Thomas : Il connaît jusqu'au nombre des cheveux de votre tête. Croyez-vous donc qu'Il ignore vos souffrances, vos pensées ou vos prières ?
+Père Thomas : Vous n'êtes pas le fruit d'un accident, Laurence. Dieu vous connaissait avant même que vous ne veniez au monde.
+
+[story.church1.j1.questions.suffering.label]
+Pourquoi Dieu permet-il la souffrance ?
+
+[story.church1.j1.questions.suffering.dialogue]
+Laurence Lindner : Alors pourquoi souffrons-nous autant ? Si Dieu est tout-puissant et infiniment bon, pourquoi laisse-t-Il mon père dans cet état ?
+Père Thomas : Avez-vous lu le livre de Job ?
+Laurence Lindner : Oui, mon Père.
+Père Thomas : Job était un homme juste et fidèle. Il perdit pourtant ses enfants, ses biens et sa santé.
+Père Thomas : Ses souffrances n'étaient pas la preuve que Dieu l'avait abandonné.
+Laurence Lindner : Mais Dieu aurait pu les lui épargner.
+Père Thomas : Certes. Et Il aurait pu épargner à Son Fils les humiliations, la flagellation et la Croix.
+Père Thomas : Regardez le crucifix, Laurence. Voyez ce que Notre-Seigneur a enduré par amour pour nous.
+Père Thomas : Dieu n'est pas étranger à nos souffrances. Il a voulu les partager, jusqu'à connaître Lui-même la mort.
+Laurence Lindner : Alors comment accepter ce qui arrive à mon père ?
+Père Thomas : Priez pour lui. Aimez-le, même lorsqu'il ne vous reconnaît plus. Soutenez votre mère dans cette épreuve.
+Père Thomas : Et gardez l'espérance en la Résurrection. La maladie, la souffrance et la mort n'auront pas le dernier mot.
+
+[story.church1.j1.conclusion]
+Père Thomas : Vous avez beaucoup de questions, Laurence. Ce n'est pas une mauvaise chose.
+Père Thomas : Mais ne négligez pas le salut de votre âme en cherchant à pénétrer tous les mystères de la Création.
+Père Thomas : Allons, agenouillons-nous. Prions pour votre père.
+
+[story.church1.j1.conclusionChoicePrompt]
+Que lui répondre ?
+
+[story.church1.j1.choices.pray]
+S'agenouiller et prier.
+
+[story.church1.j1.choices.mother]
+Demander à Thomas de prier également pour sa mère.
+
+[story.church1.j1.choices.refuse]
+Refuser poliment.
+
+[story.church1.j1.responses.pray]
+Laurence Lindner : Oui, mon Père. Je vais prier avec vous.
+
+[story.church1.j1.responses.mother]
+Laurence Lindner : Prions aussi pour ma mère. Elle ne dit pas grand-chose, mais je sais qu'elle a peur.
+Père Thomas : Bien sûr, Laurence. Nous prierons pour elle aussi.
+
+[story.church1.j1.responses.refuse]
+Laurence Lindner : Merci, mon Père. Je préfère partir.
+Père Thomas : Je comprends. Vous pourrez revenir quand vous voudrez.
+
+[story.church1.j1.prayer]
+Père Thomas : Notre Père, qui êtes aux cieux,
+que Votre nom soit sanctifié,
+que Votre règne arrive,
+que Votre volonté soit faite sur la terre comme au ciel.
+
+Donnez-nous aujourd'hui notre pain quotidien.
+Pardonnez-nous nos offenses,
+comme nous pardonnons à ceux qui nous ont offensés.
+
+Et ne nous laissez pas succomber à la tentation,
+mais délivrez-nous du mal.
+
+Ainsi soit-il.
+
+[story.church1.j1.rosaryIntro]
+Père Thomas : Avant que vous ne partiez, prenez ceci.
+
+[story.church1.j1.rosary]
+Père Thomas : Lorsque l'angoisse vous saisira, confiez-vous à la Sainte Vierge. Elle connaît mieux que quiconque la douleur de voir souffrir ceux que l'on aime.
+Laurence Lindner : Merci, mon Père.
+Père Thomas : Allez en paix, mon enfant. Que le Seigneur vous garde.
+
+[story.church1.j1.rosaryAction]
+Thomas détache son chapelet.
+
+[story.church1.rosaryName]
+Chapelet du Père Thomas
+
+[story.church1.rosaryDescription]
+Un vieux chapelet sombre offert par le Père Thomas comme point d'ancrage.
+
+[story.church1.rosaryExamine]
+Les grains sont lisses et usés. Ils ont longtemps glissé entre des doigts patients.
+
+[act1_church.journal_note_title]
+L'ombre du Sépulcre
+
+[act1_church.journal_note_content]
+J'ai parlé de mon père au père Thomas. Il croit que Dieu entend nos prières et m'a invité à prier avec lui. Je suis reparti avec son chapelet.
+
+[scene_narration.churchStatueRevisited]
+La statue de pierre me regarde dans un silence de marbre. Inutile de m'attarder davantage ici.
+
+[scene_narration.churchPriestRevisited]
+Le père Thomas prie en silence près du tombeau. Il incline la tête vers vous avec douceur : « Reposez-vous, mon enfant. Le chemin est encore long. »
+
+==============================================================================
+10. J1 — NUIT : SOUVENIRS ET VISIONS
+==============================================================================
+
+Ordre des tableaux : lit → ruines → gare/train → mère seule → quatre ans → Vierge → culte → créature → mer → œil → éclipse. Les premières images sont des souvenirs ; les suivantes ne sont pas établies comme des souvenirs.
+
+[nightmare.intro_return]
+Laurence rentre chez lui, épuisé par le froid. Le sommeil l’emporte presque aussitôt.
+
+[nightmare.lit_0]
+Il faudrait que je dorme.
+
+[nightmare.lit_1]
+Mais chaque fois que je ferme les yeux, je reviens à toi.
+
+[nightmare.ruins_0]
+Tu ne riais jamais de mes questions.
+
+[nightmare.ruins_1]
+Tu m’écoutais comme si chaque idée méritait d’être suivie.
+
+[nightmare.ruins_2]
+Quand tu m'as amené dans les vieilles ruines, ce jour-là.
+
+[nightmare.ruins_3]
+J’ai cru que nous chercherions toujours ensemble.
+
+[nightmare.station_0]
+Puis il y a eu cette nuit-là.
+
+[nightmare.train_0]
+Personne ne savait pourquoi tu partais.
+
+[nightmare.train_1]
+Je t’ai appelé.
+
+[nightmare.train_2]
+Tu t’es retourné…
+
+[nightmare.train_3]
+Et tu m’as demandé qui j'étais.
+
+[nightmare.train_4]
+Tu ne reconnaissais même pas ton propre enfant.
+
+[nightmare.lonely_0]
+Mère a continué de dresser ta place.
+
+[nightmare.lonely_1]
+Au début, je crois qu’elle t’attendait vraiment.
+
+[nightmare.lonely_2]
+Moi aussi.
+
+[nightmare.crazy_0]
+Quatre ans…
+
+[nightmare.crazy_1]
+Je ne sais même plus quel visage je retrouverai.
+
+[nightmare.crazy_2]
+J’aimerais t’apporter un livre. Comme avant.
+
+[nightmare.crazy_3]
+Mais j’ai peur que tu ne saches vraiment plus qui je suis.
+
+[nightmare.cursed_0]
+Pourquoi est-ce que je ne trouve plus les mots pour prier ?
+
+[nightmare.cult_0]
+Ce ne sont plus mes souvenirs.
+
+[nightmare.cult_1]
+Qui me montre cela ?
+
+[nightmare.fish_0]
+Qu'est-ce que je suis en train de regarder ?
+
+[nightmare.sea_0]
+...
+
+[nightmare.eye_0]
+Regarde le ciel, Laurence.
+
+[nightmare.eye_1]
+Vas-y, lève les yeux.
+
+[nightmare.eclipse_0]
+Ton père a regardé le premier.
+
+[nightmare.eclipse_1]
+À ton tour.
+
+==============================================================================
+11. J1 — NUIT : CONVERSATION ACTUELLE ET CHOIX
+==============================================================================
+
+Le bloc historique nightmare.scene_2.step_1 à step_5 n’est pas appelé par la scène actuelle et n’est donc pas reproduit. Le refus de l’interprétation imposée exige une Lucidité supérieure à zéro. Le choix du vrai visage exige de l’avoir demandé pendant la première rencontre. Le tableau permet de rapprocher le souvenir du quai et les témoignages de Bell ; les textes du journal sont inclus.
+
+[new_content.nightmare.introTruth]
+Tu voulais savoir ce qui était arrivé à ton père.
+Tu as retrouvé une date et rapproché deux souvenirs.
+Qu'as-tu compris, Laurence ?
+
+[new_content.nightmare.introRest]
+Tu voulais enfin dormir, et je t'ai laissé le temps de reprendre ton souffle.
+Ton père t'a tout de même ramené jusqu'ici.
+Dis-moi ce que tu as compris.
+
+[new_content.nightmare.introResist]
+Tu as poursuivi seul, comme tu l'avais promis.
+Cela ne m'offense pas.
+Qu'as-tu compris, Laurence ?
+
+[new_content.nightmare.trapPrompt]
+Ton père a découvert quelque chose qui l'a laissé méconnaissable.
+Tu veux encore le rejoindre.
+Il faudra peut-être passer par le même endroit que lui.
+
+[new_content.nightmare.requestVision]
+« Montre-moi ce qu'il a vu. »
+
+[new_content.nightmare.requestRest]
+« Je veux que cela cesse pour cette nuit. »
+
+[new_content.nightmare.reject]
+« Vous ne savez pas ce qui lui est arrivé. Moi non plus. »
+
+[new_content.nightmare.reactionVision]
+Je savais que tu aurais le courage de le demander.
+Je te montrerai seulement ce que tu peux supporter.
+
+[new_content.nightmare.reactionRest]
+Repose-toi pour cette nuit.
+Je garderai le reste jusqu'à ton retour.
+
+[new_content.nightmare.reactionReject]
+Tu parlais comme cela sur le quai ?
+Quand il ne reconnaissait plus ton visage ?
+Tu aurais écouté le premier venu qui t'aurait promis de te le rendre.
+
+[new_content.nightmare.trueFaceReminder]
+Lors de notre première rencontre, tu m'as demandé mon vrai visage.
+Je m'en suis souvenu.
+Le veux-tu encore, maintenant que tu sais ce que peut coûter une question ?
+
+[new_content.nightmare.confirmTrueFace]
+« Oui. Montre-le-moi. »
+
+[new_content.nightmare.refuseTrueFace]
+« Non. Je ne te laisserai pas choisir ce que je dois voir. »
+
+[new_content.nightmare.reactionTrueFace]
+Je t'avais prévenu.
+Respire. Tu voulais voir, souviens-toi.
+Reprends ton souffle, Laurence.
+
+[new_content.nightmare.reactionRefuseTrueFace]
+Alors je garde ce visage. Tu le regardes plus volontiers.
+
+[nightmare.scene_2.outro]
+Demain, regarde le ciel.
+Essaie de te rappeler ce qu'il représentait avant cette nuit.
+
+[investigation.journal.fragments]
+Fragments
+
+[investigation.journal.conclusions]
+Conclusions
+
+[investigation.journal.noFragments]
+Aucun fragment consigné pour le moment.
+
+[investigation.journal.noConclusions]
+Aucune connexion établie pour le moment.
+
+[investigation.status.fact]
+Constat
+
+[investigation.status.hypothesis]
+Hypothèse
+
+[investigation.status.fragile]
+Hypothèse fragile
+
+[investigation.status.suggestion]
+Suggestion
+
+[investigation.status.rejected_suggestion]
+Suggestion rejetée
+
+[investigation.sources.asylum_letter]
+Source : lettre de l'asile
+
+[investigation.sources.dream]
+Source : rêve — fiabilité indéterminée
+
+[investigation.sources.memory]
+Source : souvenir personnel
+
+[investigation.sources.bell]
+Source : témoignage de Bell
+
+[investigation.sources.rumor]
+Source : rumeur — fiabilité faible
+
+[investigation.sources.observation]
+Source : observation matérielle
+
+[investigation.kinds.memory]
+Souvenir
+
+[investigation.kinds.observation]
+Observation
+
+[investigation.kinds.testimony]
+Témoignage
+
+[investigation.kinds.document]
+Document
+
+[investigation.kinds.vision]
+Vision
+
+[investigation.fragments.asylum_letter_decline.title]
+La lettre de l'asile
+
+[investigation.fragments.asylum_letter_decline.content]
+L'état du père s'est aggravé au cours des dernières quarante-huit heures.
+
+[investigation.fragments.dream1_unknown_entity.title]
+L'inconnu du rêve
+
+[investigation.fragments.dream1_unknown_entity.content]
+Une silhouette presque humaine connaissait mon besoin d'alcool. Elle a annoncé la venue prochaine de ceux qui n'ont pas de noms.
+
+[investigation.fragments.father_forgot_name_at_station.title]
+Le quai
+
+[investigation.fragments.father_forgot_name_at_station.content]
+Mon père s'est retourné et m'a demandé mon nom.
+
+[investigation.fragments.bell_change_1921.title]
+Le changement de 1921
+
+[investigation.fragments.bell_change_1921.content]
+Bell situe le changement de mon père autour de 1921.
+
+[investigation.fragments.bell_changed_behavior.title]
+Un comportement étranger
+
+[investigation.fragments.bell_changed_behavior.content]
+Son regard, sa voix et sa façon de vérifier ses propres connaissances avaient changé.
+
+[investigation.fragments.bell_mind_ownership_question.title]
+À qui appartient un esprit ?
+
+[investigation.fragments.bell_mind_ownership_question.content]
+Mon père a demandé à Bell si l'esprit d'un homme pouvait appartenir à quelqu'un d'autre.
+
+[investigation.fragments.bell_retained_scholarship.title]
+Une érudition intacte
+
+[investigation.fragments.bell_retained_scholarship.content]
+Après 1921, mon père connaissait toujours ses livres, ses auteurs et ses théories, mais vérifiait des connaissances qu'il maîtrisait déjà.
+
+[investigation.fragments.street_cult_rumor.title]
+Une secte derrière les prières
+
+[investigation.fragments.street_cult_rumor.content]
+Une dispute évoque des réunions, des prières et un homme qui prétend révéler ce que l'Église aurait caché — notamment qui se tient réellement derrière les prières.
+
+[investigation.fragments.dream_eclipse_vision.title]
+L'éclipse rêvée
+
+[investigation.fragments.dream_eclipse_vision.content]
+Dans le rêve, l'éclipse précédait directement l'apparition de l'inconnu.
+
+[investigation.connections.father_changed_around_1921.title]
+CONSTAT — Le changement autour de 1921
+
+[investigation.connections.father_changed_around_1921.content]
+Le comportement de mon père avait changé autour de 1921.
+
+[investigation.connections.scholarship_without_recognition.title]
+HYPOTHÈSE — Savoir sans reconnaître
+
+[investigation.connections.scholarship_without_recognition.content]
+Le changement ne ressemble pas à un simple déclin de mémoire : mon père conservait son érudition, mais ne reconnaissait plus son propre enfant. À vérifier à l'asile.
+
+[investigation.suggestions.suffering.title]
+L'interprétation de l'inconnu
+
+[investigation.suggestions.suffering.rejected]
+L'entité affirme que comprendre exige de subir ce que mon père a subi. Les faits ne permettent pas de l'établir.
+
+[investigation.suggestions.suffering.accepted]
+Pendant le rêve, l'idée que je devais suivre le chemin de mon père m'a paru inévitable. Je ne sais pas si elle venait de moi.
+
+[investigation.board.eyebrow]
+Mémoire recomposée
+
+[investigation.board.title]
+Connexions
+
+[investigation.board.question]
+Qu'ai-je réellement compris ?
+
+[investigation.board.instructions]
+Sélectionnez deux fragments et rapprochez-les.
+
+[investigation.board.selectTwo]
+Deux fragments sont nécessaires.
+
+[investigation.board.insufficient]
+Ces éléments partagent une impression, pas une preuve.
+
+[investigation.board.missingTitle]
+Témoignage manquant
+
+[investigation.board.missingText]
+Une partie du raisonnement reste inaccessible.
+
+[investigation.board.undo]
+Défaire
+
+[investigation.board.connect]
+Relier
+
+[investigation.board.finish]
+Conserver ces conclusions
+
+[investigation.board.admitMissing]
+Reconnaître ce qui manque
+
+[investigation.board.progress]
+Connexions établies : {{solved}} / {{total}}
+
+==============================================================================
+12. J2 — BUREAU ET TÉLÉGRAMME
+==============================================================================
+
+Lire le télégramme ; vérifier sa date (+5 Lucidité une fois) ; consulter l’article de 1919 ; regarder les corneilles, puis le toit vide ; partir vers l’asile.
+
+[story.office2.date]
+21 janvier 1925
+
+[story.office2.intro]
+21 janvier 1925.
+Je me suis réveillé dans le fauteuil. Sa voix était encore dans la pièce.
+Il connaissait le verre. Il connaissait l'envie avant même que je la formule.
+Sous la porte, un télégramme attendait depuis l'aube.
+
+[story.office2.telegramTitle]
+Télégramme de l'asile d'Arkham
+
+[story.office2.telegram]
+Monsieur Lindner,
+
+Votre père a disparu de sa chambre au cours de la nuit. Aucun transfert n'a été autorisé. Nous vous demandons de vous présenter afin de reconnaître et récupérer ses effets personnels.
+
+— Administration de l'asile d'Arkham
+
+[story.office2.telegramArchive]
+Votre père a disparu de sa chambre au cours de la nuit. Aucun transfert n'a été autorisé.
+
+[story.office2.afterTelegram]
+Je relis « disparu » trois fois.
+Je cherche une adresse, un nom, quelqu'un à qui demander où ils l'ont cherché.
+
+[story.office2.actions.telegram]
+Relire le télégramme et vérifier la date
+
+[story.office2.actions.books]
+Examiner les livres laissés ouverts
+
+[story.office2.actions.window]
+Regarder par la fenêtre
+
+[story.office2.anchorFirst]
+21 janvier. Remis à six heures vingt. Le bord du papier est encore humide.
+
+[story.office2.anchorRepeat]
+Le cachet indique bien le 21 janvier, à six heures vingt.
+
+[story.office2.articleTitle]
+Tiré à part — Société historique du Massachusetts, 1919
+
+[story.office2.article]
+LES PREMIÈRES ROUTES COMMERCIALES DE LA MÉDITERRANÉE ORIENTALE
+
+Dr Lindner
+
+« Les ressemblances entre deux rites éloignés ne prouvent pas une origine commune. L'historien doit résister aux parentés trop séduisantes. »
+
+Dans la marge : Ne jamais laisser une belle idée remplacer une preuve.
+
+[story.office2.articleArchiveTitle]
+Article du Dr Lindner — 1919
+
+[story.office2.articleArchive]
+Mon père mettait en garde contre les rapprochements séduisants que les preuves ne soutiennent pas.
+
+[story.office2.windowFirst]
+Une douzaine de corneilles attendent sous la neige. Toutes regardent le même clocher.
+
+[story.office2.windowSecond]
+Le toit est vide. Je n'ai pas vu les corneilles partir.
+
+==============================================================================
+13. J2 — ASILE : TOUS LES ÉCHANGES, OBSERVATIONS ET DOCUMENTS
+==============================================================================
+
+Examiner porte, lit et fenêtre pour confirmer la disparition. La chaise est facultative. La valise devient accessible après les trois observations de la chambre. Photo, dossier et note doivent tous être examinés pour quitter l’asile vers la ville. La photographie sert d’ancrage (+10 Lucidité une fois).
+
+[story.asylum.employee]
+Employé de l'asile
+
+[story.asylum.actions.enter]
+Entrer dans l'asile
+
+[story.asylum.actions.leaveTown]
+Reprendre la route vers Arkham
+
+[story.asylum.actions.talk]
+Parler au réceptionniste
+
+[story.asylum.actions.suitcase]
+Examiner la valise
+
+[story.asylum.actions.room]
+Rejoindre la chambre
+
+[story.asylum.actions.door]
+Examiner la porte
+
+[story.asylum.actions.bed]
+Examiner le lit
+
+[story.asylum.actions.window]
+Examiner la fenêtre
+
+[story.asylum.actions.chair]
+Regarder sous la chaise
+
+[story.asylum.actions.photo]
+Regarder la photographie
+
+[story.asylum.actions.file]
+Lire le dossier
+
+[story.asylum.actions.note]
+Déplier la note
+
+[story.asylum.actions.closeSuitcase]
+← Refermer
+
+[story.asylum.mustFinish]
+Je dois d'abord voir sa chambre et examiner ses affaires.
+
+[story.asylum.roomFirst]
+Je devrais d'abord aller voir la chambre de mon père.
+
+[story.asylum.briefing]
+Employé de l'asile : Monsieur Lindner ? Vous venez pour le télégramme ?
+Employé de l'asile : J'aurai besoin d'une signature pour les effets personnels.
+Laurence Lindner : Je signerai. Dites-moi d'abord ce qui est arrivé à mon père.
+Employé de l'asile : À quatre heures, il dormait encore. À cinq heures, sa chambre était vide.
+Employé de l'asile : Personne ne l'a fait sortir. La porte était encore verrouillée.
+
+[story.asylum.menuPrompt]
+Le réceptionniste garde un doigt entre les pages du registre.
+
+[story.asylum.menuDone]
+Je n'ai rien d'autre à ajouter.
+
+[story.asylum.choices.rounds]
+« Reprenez depuis la dernière ronde. »
+
+[story.asylum.choices.date]
+« Comment se comportait-il ces derniers jours ? »
+
+[story.asylum.choices.suitcase]
+« Il tenait à cette valise ? »
+
+[story.asylum.choices.sleep]
+« Est-ce qu'il dormait ? »
+
+[story.asylum.choices.leave]
+« Je vais voir sa chambre. »
+
+[story.asylum.rounds]
+Employé de l'asile : La porte était verrouillée à chaque ronde.
+Employé de l'asile : C'est moi qui ai tourné la clé. Je l'ai écrit dans mon rapport.
+
+[story.asylum.date]
+Employé de l'asile : Le premier matin, il a demandé la date complète. Jour, mois, année.
+Employé de l'asile : Puis il a demandé quel calendrier nous utilisions.
+Employé de l'asile : J'ai ri. Il a ri à son tour, avec un temps de retard, comme s'il cherchait à m'imiter.
+
+[story.asylum.suitcase]
+Employé de l'asile : Il la gardait sous son lit. Il vérifiait la serrure chaque soir.
+Employé de l'asile : Il y a trois jours, il a cessé de la réclamer.
+Employé de l'asile : Il a dit que son contenu avait déjà servi.
+
+[story.asylum.sleep]
+Employé de l'asile : Le jour, presque toujours. La nuit, il demandait qu'on laisse la lampe allumée.
+Employé de l'asile : Il disait travailler mieux quand la maison dormait.
+Employé de l'asile : Puis il se corrigeait : quand la ville dormait.
+
+[story.asylum.clues.door]
+La serrure accroche un peu. Ni rayure récente, ni bois fendu.
+
+[story.asylum.clues.bed]
+Le drap a gardé le creux d'un corps. Les chaussons attendent dessous.
+
+[story.asylum.clues.window]
+Les barreaux ne bougent pas. La neige est intacte jusqu'au mur d'enceinte.
+
+[story.asylum.chairFirst]
+Quatre années sont entaillées sous l'assise : 1921, 1936, 1968, 2014.
+
+[story.asylum.chairRepeat]
+Les quatre dates sont toujours là.
+
+[story.asylum.sealedRoom]
+La chambre n'a rien d'une scène de fuite.
+Ses chaussons sont encore sous le lit. Où serait-il allé pieds nus, par ce froid ?
+
+[story.asylum.alreadyExamined]
+J'ai déjà examiné cet élément.
+
+[story.asylum.effectsDone]
+J'ai vu ce que la valise pouvait m'apprendre.
+
+[story.asylum.photo]
+Mon père détestait être pris en photo.
+Juste avant celle-ci, il m'avait demandé de rester sérieux.
+J'avais souri exprès.
+Lui aussi, finalement.
+
+[story.asylum.fileTitle]
+Dossier du patient n° 402 — Dr Lindner
+
+[story.asylum.file]
+Date d'admission : 30 décembre 1924.
+
+Le fils situe en 1921 l'apparition d'une froideur inhabituelle et de brefs troubles de reconnaissance. Le patient conserve ses connaissances historiques, son vocabulaire et ses habitudes de travail. Il vérifie parfois des faits élémentaires, puis récite des textes rares avec une exactitude remarquable.
+
+Aucun délire mystique relevé.
+
+[story.asylum.noteTitle]
+Papier plié trouvé dans la valise
+
+[story.asylum.note]
+Derrière l'église, la porte des morts.
+
+Quatre chiffres : l'année de ton arrivée.
+
+[story.asylum.mustInspect]
+Je dois encore examiner la photographie, le dossier et le papier plié.
+
+[story.asylum.journal.chairTitle]
+Les nombres sous la chaise
+
+[story.asylum.journal.chairContent]
+Sous la chaise de mon père : 1921, 1936, 1968, 2014. Les deux dernières dates sont plus profondément gravées, comme s'il avait dû les repasser plusieurs fois.
+
+[story.asylum.journal.beforeTitle]
+Avant la disparition
+
+[story.asylum.journal.beforeContent]
+À son arrivée, mon père exigeait la date exacte. Il veillait la nuit et protégeait sa valise. Trois jours avant de disparaître, il a décidé que son contenu avait « déjà servi ».
+
+[story.asylum.journal.leadTitle]
+Une piste derrière l’église
+
+[story.asylum.journal.leadContent]
+Une note trouvée dans la valise désigne le vieux cimetière. L'« arrivée » désigne peut-être autre chose que son admission à l'asile.
+
+[story.asylum.journal.asylumTimestamp]
+21 janvier 1925 — Asile
+
+[story.asylum.journal.effectsTimestamp]
+21 janvier 1925 — Effets du père
+
+[story.asylum.archive.fileTitle]
+Dossier du patient n° 402
+
+[story.asylum.archive.fileSummary]
+Admis le 30 décembre 1924. Les premiers troubles rapportés remontent à 1921. Ses connaissances historiques sont restées intactes.
+
+[story.asylum.archive.noteTitle]
+La porte des morts
+
+[story.asylum.archive.noteSummary]
+Derrière l'église. Quatre chiffres : l'année de ton arrivée.
+
+==============================================================================
+14. J2 — VILLE, COMMERÇANTE, THOMAS, CIMETIÈRE ET CRYPTE
+==============================================================================
+
+Les questions à Thomas dépendent des découvertes. Deux détails obtenus auprès de la commerçante permettent d’insister après sa première esquive. Une pause à la chapelle rend +5 Lucidité une fois ; le sujet foi ou Vierge rend +10 via un même ancrage partagé. Première vision de la Vierge : -5 ; premier choc organique : -5 ; objet : -10 et +5 Conscience. Les crises Vierge/objet exigent une Lucidité à zéro ou moins. Cadenas : 1921 ; 1924 échoue. Intuition du cadenas : après échec, Conscience ≥10. Intuition d’archive : Conscience ≥35.
+
+[story.city2.actions.asylum]
+Route de l'asile
+
+[story.city2.actions.district]
+Vers le tabac et l'église
+
+[story.city2.actions.library]
+Rue de la bibliothèque
+
+[story.city2.actions.notes]
+Étaler mes notes
+
+[story.city2.actions.store]
+Entrer dans le magasin
+
+[story.city2.actions.churchWay]
+Continuer vers l'église
+
+[story.city2.actions.shopkeeper]
+Parler à la commerçante
+
+[story.city2.actions.stove]
+Examiner le poêle en fonte
+
+[story.city2.actions.shelves]
+Inspecter les étagères
+
+[story.city2.actions.church]
+Entrer dans l'église
+
+[story.city2.actions.alongChurch]
+Longer l'église
+
+[story.city2.actions.chapel]
+Chapelle de la Vierge
+
+[story.city2.actions.thomas]
+Parler au Père Thomas
+
+[story.city2.actions.virgin]
+Regarder la statue
+
+[story.city2.actions.rosaryVirgin]
+Tenir le chapelet face à la statue
+
+[story.city2.actions.sit]
+S'asseoir quelques minutes
+
+[story.city2.actions.plant]
+Examiner la plante
+
+[story.city2.actions.hoofprints]
+Suivre les traces de sabots
+
+[story.city2.actions.cemetery]
+Entrer dans le vieux cimetière
+
+[story.city2.actions.angel]
+Examiner l'ange funéraire
+
+[story.city2.actions.graves]
+Examiner les tombes affaissées
+
+[story.city2.actions.path]
+Examiner le chemin dans la neige
+
+[story.city2.actions.mausoleum]
+Approcher la grande sépulture
+
+[story.city2.actions.crypt]
+Entrer dans la crypte
+
+[story.city2.actions.altar]
+Examiner l'autel vide
+
+[story.city2.actions.niches]
+Examiner les niches de gauche
+
+[story.city2.actions.dust]
+Examiner la poussière au sol
+
+[story.city2.libraryDelay]
+Je dois d'abord retourner à l'église et suivre la note de mon père.
+
+[story.city2.stove]
+Le poêle tire mal. Une odeur de terre mouillée revient quand la flamme baisse.
+
+[story.city2.shelves]
+Deux bocaux sont fendus. Des pousses blanches se pressent contre le verre, sans terre ni lumière.
+
+[story.city2.shopkeeperOpening]
+Commerçante : Bonjour, monsieur Lindner ! Si c'est pour du tabac, je n'ai toujours pas reçu ma livraison.
+Laurence Lindner : Je peux attendre. Le froid vous laisse un peu de répit ?
+Commerçante : Le froid, oui. Les voisins, un peu moins.
+Commerçante : Il y a eu du bruit près de l'église cette nuit.
+Commerçante : Des pas, et comme des voix qu'on essayait de garder basses.
+
+[story.city2.shopkeeperPrompt]
+Elle garde les yeux sur la vitrine.
+
+[story.city2.shopkeeperDone]
+C'est tout ce que je sais.
+
+[story.city2.shopChoices.time]
+« À quelle heure ? »
+
+[story.city2.shopChoices.noise]
+« Quel genre de bruit ? »
+
+[story.city2.shopChoices.people]
+« Vous avez vu quelqu'un ? »
+
+[story.city2.shopChoices.leave]
+« Merci. Je ne vous retiens pas. »
+
+[story.city2.shopAnswers.time]
+Après minuit. La cloche venait de sonner trois coups.
+
+[story.city2.shopAnswers.noise]
+Des chaussures sur la pierre. Puis quelque temps après, quelque chose de lourd qu'on traînait.
+
+[story.city2.shopAnswers.people]
+Je n'ai vu que des ombres passer par la porte latérale.
+
+[story.city2.rosaryChapelFirst]
+Je laisse pendre le chapelet. Rien ne bouge.
+
+[story.city2.rosaryChapelRepeat]
+Le chapelet reste immobile dans ma main.
+
+[story.city2.rosaryChapelContrast]
+Dans la rue, les grains tiraient sur le fil. Ici, ils restent immobiles.
+
+[story.city2.benchRepeat]
+Je m'assieds de nouveau sur le banc froid.
+
+[story.city2.bench]
+Le bois craque sous mon poids. Personne ne me demande de comprendre quoi que ce soit.
+
+[story.city2.benchChoices.pray]
+[ PRIÈRE ] Réciter les mots appris enfant.
+
+[story.city2.benchChoices.breathe]
+[ ANCRAGE ] Compter mes respirations et garder les yeux ouverts.
+
+[story.city2.benchPrayer]
+Les mots reviennent sans effort. Je ne sais pas qui les écoute.
+
+[story.city2.benchBreath]
+Je compte dix respirations. Mon cœur ralentit.
+
+[story.city2.virginRepeat]
+La statue garde les yeux baissés.
+
+[story.city2.virginVision]
+Laurence Lindner : La pierre n'a pas bougé.
+Laurence Lindner : Pourtant, je revois l'eau noire autour de sa taille.
+Laurence Lindner : J'ai toujours vu en elle une mère. Pourquoi ce visage me menace-t-il maintenant ?
+
+[story.city2.thomasGreeting]
+Père Thomas : Vous voilà revenu, monsieur Lindner.
+Père Thomas : Prenez votre temps. Je vous écoute.
+
+[story.city2.thomasPrompt]
+Que voulez-vous me demander ?
+
+[story.city2.thomasDone]
+Thomas attend sans chercher à remplir le silence.
+
+[story.city2.thomasChoices.faith]
+« J'ai besoin de croire que le monde a été voulu. »
+
+[story.city2.thomasChoices.cause]
+« L'univers peut-il vraiment exister sans cause extérieure ? »
+
+[story.city2.thomasChoices.doubt]
+« Une cause à l'univers ne prouve pas que Dieu nous aime. »
+
+[story.city2.thomasChoices.virgin]
+« J'ai rêvé de la Sainte Vierge. Elle n'avait rien de bienveillant. »
+
+[story.city2.thomasChoices.plant]
+« J'ai vu une plante très étrange près de l'église. »
+
+[story.city2.thomasChoices.night]
+« Il y a eu du bruit ici cette nuit. Vous avez entendu quelque chose ? »
+
+[story.city2.thomasChoices.nightProof]
+« Elle a entendu des voix et vu la porte latérale s'ouvrir. »
+
+[story.city2.thomasChoices.rosary]
+« Le chapelet a bougé près de cette plante. »
+
+[story.city2.thomasChoices.leave]
+« Merci, mon Père. Je vais vous laisser. »
+
+[story.city2.faith.doubt]
+Pourquoi serait-il bon ? Regardez ce qui arrive à mon père.
+
+[story.city2.faith.believer]
+Quand je regarde le ciel, je refuse de croire que tout cela n'a été voulu par personne.
+
+[story.city2.faith.neutral]
+Pourquoi appeler Dieu ce qui a précédé l'univers ?
+
+[story.city2.faith.thomas1]
+Pour moi, tout commence avec lui. Je ne saurais pas prier un hasard ou une loi de la nature.
+
+[story.city2.faith.laurence]
+Et vous avez le sentiment qu'il vous entend ?
+
+[story.city2.faith.thomas2]
+Pas chaque jour. Il m'arrive de rester ici longtemps sans parvenir à dire une prière. Je reviens quand même.
+
+[story.city2.virginTalk]
+Laurence Lindner : Enfant, je venais prier devant elle quand j'avais peur. Je pensais qu'elle me protégerait.
+Laurence Lindner : Dans mon rêve, elle se tenait dans une eau noire. Son reflet me regardait.
+Père Thomas : Vous dormez mal depuis combien de temps ?
+Père Thomas : Venez vous asseoir. Vous pouvez rester près d'elle sans vous forcer à prier.
+
+[story.city2.plantTalk]
+Laurence Lindner : Elle fleurit dans la neige. Je ne reconnais ni ses feuilles ni ses fleurs.
+Père Thomas : Ne la touchez pas.
+Laurence Lindner : Je ne comptais pas le faire. Pourquoi ce ton ?
+Père Thomas : Vous êtes épuisé, et vous vous arrêtez devant tout ce qui pousse. Vous avez besoin de repos.
+Père Thomas : Laissez-la où elle est, monsieur Lindner.
+
+[story.city2.nightTalk]
+Laurence Lindner : La commerçante a entendu des pas et des voix près de l'église.
+Père Thomas : Les bruits portent loin, la nuit. Avec le gel, ces vieux murs craquent sans arrêt.
+Laurence Lindner : Elle sait faire la différence entre le gel et une voix humaine.
+Père Thomas : Alors elle vous en a déjà dit davantage que moi.
+
+[story.city2.nightPress]
+Laurence Lindner : Trois coups après minuit. Des silhouettes par la porte latérale.
+Laurence Lindner : Je vous demande ce qui s'est passé.
+Père Thomas : Quelques fidèles sont venus prier. Ils ne souhaitaient pas être vus.
+Laurence Lindner : Et vous les avez laissés entrer.
+Père Thomas : Nous n'avons rien fait qui...
+Père Thomas : Je leur ai seulement ouvert l'église.
+
+[story.city2.rosaryTalk]
+Laurence Lindner : Près de la plante, les grains de votre chapelet se sont mis à trembler contre ma peau.
+Père Thomas : Alors gardez-le sur vous.
+Laurence Lindner : Vous n'avez pas l'air surpris.
+Père Thomas : Vous me l'avez déjà fait remarquer. Gardez-le, je vous en prie.
+
+[story.city2.rosaryStreet]
+Sous ma chemise, les grains se heurtent. Le fil se tend contre ma peau.
+
+[story.city2.rosaryStreetContrast]
+Dans la chapelle, les grains ne bougeaient pas. Ici, ils se heurtent sous ma chemise.
+
+[story.city2.noCemeteryReason]
+Je n'ai aucune raison de fouiller ce cimetière au hasard.
+
+[story.city2.plantFirst]
+Des fleurs, en plein mois de janvier.
+Les corolles sont pâles et charnues. La neige a fondu autour du pied.
+Je n'ai jamais vu de plante de ce genre.
+
+[story.city2.plantRepeat]
+La plante est toujours là. Le froid ne semble rien lui faire.
+
+[story.city2.plantChurch]
+Je longe le mur de l'église pour regarder où elle prend racine.
+
+[story.city2.hoofFirst]
+Une empreinte de sabot. Puis une autre, plus loin.
+Plus loin, les empreintes se chevauchent. Aucun animal en vue.
+Toutes les traces s'arrêtent contre le mur de l'église.
+
+[story.city2.hoofRepeat]
+La neige retombe. Les empreintes restent nettes dessous.
+
+[story.city2.cemeteryFirstRosary]
+À l'entrée, le chapelet retombe contre ma poitrine. Plus un mouvement.
+
+[story.city2.cemeteryFirst]
+Le bruit de la rue s'éteint. Ici, rien ne pousse entre les tombes.
+
+[story.city2.angel]
+Le gel a mangé son visage. Sur le socle, un nom subsiste : Ward.
+
+[story.city2.graves]
+Les pierres penchent vers l'est. Trois générations portent les mêmes prénoms.
+
+[story.city2.pathFirst]
+Sous la neige, une bande sombre mène à la sépulture. Le sol a été tassé par des passages réguliers.
+
+[story.city2.pathRepeat]
+La neige recouvre le chemin, mais pas les anciennes ornières.
+
+[story.city2.lockOpen]
+1921. Les roues s'arrêtent.
+Le mot « arrivée » ne parlait pas de l'asile.
+
+[story.city2.lockAdmission]
+30 décembre 1924. Le cadenas ne bouge pas.
+
+[story.city2.lockWrong]
+Les roues reviennent en place avec un bruit sec.
+
+[story.city2.lockInsight]
+L'admission date de 1924. Pourtant, la rupture a commencé plus tôt. Le mot « arrivée » désigne peut-être autre chose.
+
+[story.city2.altar]
+Le rectangle laissé par l'objet est plus propre que la pierre autour.
+
+[story.city2.niches]
+Ces niches sont trop étroites pour des cercueils. Des cylindres y ont reposé.
+
+[story.city2.cryptInsight]
+Les niches suivent une logique de classement.
+Cette pièce a servi d'archive avant de devenir une sépulture.
+
+[story.city2.dust]
+La poussière ne porte aucune trace de pas récente. Je regarde de nouveau l'objet : pas une tache de rouille.
+
+[story.city2.object.name]
+Objet noir à contacts métalliques
+
+[story.city2.object.description]
+Un petit objet manufacturé dont la fonction m'échappe.
+
+[story.city2.object.examine]
+À la jonction du métal et de la matière noire, je distingue à peine un joint. Aucun mécanisme ne se met en marche.
+
+[story.city2.visionClear]
+Des galeries immenses. Des cylindres jusqu'à une distance que mon regard refusait de mesurer.
+
+[story.city2.visionLow]
+J'ai reconnu cet endroit avant de me souvenir que je n'y étais jamais allé.
+
+[story.city2.objectReaction]
+Qu'est-ce qui vient de m'arriver ?
+Et cet objet... Je n'ai jamais rien vu de semblable.
+Du métal, une matière noire, des contacts minuscules. À quoi cela peut-il servir ?
+
+[story.city2.crisis.virginPrompt]
+Le visage de pierre se défait dans mon regard. Une pensée cherche à prendre la place de mon souvenir.
+
+[story.city2.crisis.virginHallucination]
+Elle ne vous a jamais protégé.
+
+[story.city2.crisis.leaveChapel]
+[ QUITTER ] Sortir de la chapelle.
+
+[story.city2.crisis.yieldVirgin]
+[ CÉDER ] Laisser cette pensée entrer.
+
+[story.city2.crisis.virginSuggestionTitle]
+SUGGESTION — La mère mensongère
+
+[story.city2.crisis.virginSuggestionContent]
+Dans la crise, j'ai accepté l'idée que la figure maternelle avait toujours caché autre chose. Je n'en ai aucune preuve.
+
+[story.city2.crisis.objectPrompt]
+La crypte revient par fragments. Une idée étrangère insiste : mon père aurait voulu ce qui lui est arrivé.
+
+[story.city2.crisis.objectHallucination]
+Il est parti parce qu'il savait.
+
+[story.city2.crisis.leaveCrypt]
+[ QUITTER ] Remonter immédiatement.
+
+[story.city2.crisis.yieldObject]
+[ CÉDER ] Accepter cette explication pour l'instant.
+
+[story.city2.crisis.objectSuggestionTitle]
+SUGGESTION — Un abandon volontaire
+
+[story.city2.crisis.objectSuggestionContent]
+Dans la crise, j'ai admis que mon père avait peut-être choisi de perdre son identité. Je n'ai pourtant rien trouvé qui indique ce qu'il voulait.
+
+[story.city2.lock.clear]
+EFFACER
+
+[story.city2.lock.validate]
+[ VALIDER ]
+
+[story.city2.lock.insight]
+[ INTUITION ]
+
+[story.city2.journal.noiseTitle]
+Du bruit après minuit
+
+[story.city2.journal.noiseContent]
+La commerçante a entendu des pas et des voix près de l'église. Après trois coups de cloche, des silhouettes ont pris la porte latérale.
+
+[story.city2.journal.meetingTitle]
+Après la fermeture
+
+[story.city2.journal.meetingContent]
+Thomas reconnaît que quelques fidèles ont prié dans l'église après minuit. Il a commencé par dire « nous ». Puis il est revenu à « ils ».
+
+[story.city2.journal.visionTitle]
+Une archive qui n’était pas la mienne
+
+[story.city2.journal.visionContent]
+Au contact de l'objet, la crypte a disparu. J'ai vu des galeries immenses. Des tables trop hautes. Des rangées de cylindres métalliques. Puis la pierre est revenue sous ma main.
+
+[story.city2.journal.rosaryTitle]
+Le chapelet
+
+[story.city2.journal.rosaryContent]
+Le chapelet reste inerte devant la Vierge et s'agite dans la rue, près des pousses. Il semble réagir à autre chose que la statue.
+
+[story.city2.journal.cryptTitle]
+Une crypte qui n’en était pas une
+
+[story.city2.journal.cryptContent]
+Les niches ont contenu des cylindres. La table a été taillée pour des objets ronds. La poussière ne montre aucun passage récent. Ce lieu fut une archive avant de devenir une sépulture.
+
+[story.city2.journal.storeTimestamp]
+21 janvier 1925 — Tabac
+
+[story.city2.journal.churchTimestamp]
+21 janvier 1925 — Église
+
+[story.city2.journal.cryptTimestamp]
+21 janvier 1925 — Crypte
+
+[press.articles.gazette.2.headline]
+DES RASSEMBLEMENTS CLANDESTINS SIGNALÉS
+
+[press.articles.gazette.2.content]
+Plusieurs habitants disent avoir entendu des voix près de lieux de culte après la fermeture. Des groupes auraient également été aperçus sur les routes de l'ouest.
+
+Les témoignages recueillis par notre rédaction ne concordent ni sur leur nombre ni sur leur destination. La police n'a annoncé aucune arrestation.
+
+À trois jours de l'éclipse, le silence entourant ces veillées entretient les soupçons.
+
+[press.articles.gazette.2.summary]
+La Gazette évoque des veillées nocturnes à partir de témoignages imprécis. Elle ne donne ni noms ni preuve d'une infraction.
+
+[press.articles.courrier.2.headline]
+LE GEL NE SUFFIT PAS À EXPLIQUER TOUS LES SIGNALEMENTS
+
+[press.articles.courrier.2.content]
+Oiseaux immobiles sur les toits, animaux refusant certaines rues, pousses aperçues malgré la neige : les récits adressés à notre rédaction sont nombreux, mais rarement accompagnés de mesures ou d'échantillons.
+
+Les naturalistes consultés demandent de noter les lieux, les heures et les températures. Ils ne proposent pas encore d'explication commune.
+
+Rien dans les calculs de l'éclipse n'explique à lui seul ces signalements. Il reste à déterminer lesquels correspondent à des observations vérifiables.
+
+[press.articles.courrier.2.summary]
+Le Courrier demande des relevés sur les anomalies rapportées et reconnaît ne pas disposer d'une explication commune.
+
+[press.dialogue.gazette2]
+Laurence Lindner : La Gazette parle encore de réunions nocturnes.
+Commerçante : Ils auraient pu demander à ceux qui habitent ici avant d'imprimer tout cela. On entend des voix, oui. Le journal n'en sait pas beaucoup plus.
+
+[press.dialogue.courrier2]
+Laurence Lindner : Le Courrier reconnaît ne pas savoir ce qui arrive aux animaux.
+Commerçante : Au moins, ils le disent. Mais leurs relevés ne feront pas avancer mes livraisons.
+
+[press.dialogue.business2]
+Laurence Lindner : Toujours pas de livraison ?
+Commerçante : Les voitures passent mal. Pour le tabac, il faudra encore attendre. Je vends ce qui me reste.
+
+[press.comparison.2]
+La Gazette s'intéresse aux veillées et le Courrier aux signalements naturels. Aucun des deux ne démontre que ces faits sont liés, ni qu'ils sont indépendants.
+
+==============================================================================
+15. J2 — TABLEAU : FRAGMENTS ET CONCLUSIONS POSSIBLES
+==============================================================================
+
+Sélection de deux ou trois fragments. Pour terminer : objet récupéré et trois groupes remplis : (disparition sans fuite OU cache de 1921), (objet et archive), (rite et croissance OU implication de Thomas). Les cinq conclusions ne sont pas toutes obligatoires. Intuition du tableau : après tentative échouée, Conscience ≥20, une fois.
+
+[day2.sources.asylum]
+Source : asile d'Arkham
+
+[day2.sources.suitcase]
+Source : effets personnels du père
+
+[day2.sources.crypt]
+Source : crypte du vieux cimetière
+
+[day2.sources.vision]
+Source : vision imposée
+
+[day2.sources.thomas]
+Source : Père Thomas
+
+[day2.sources.street]
+Source : rue derrière l'église
+
+[day2.sources.shopkeeper]
+Source : commerçante du tabac
+
+[day2.fragments.sealedRoom.title]
+Une chambre sans issue
+
+[day2.fragments.sealedRoom.content]
+La porte était verrouillée et la neige intacte sous la fenêtre barrée.
+
+[day2.fragments.undisturbedRoom.title]
+Aucune lutte
+
+[day2.fragments.undisturbedRoom.content]
+Le lit est seulement froissé ; les chaussons sont rangés et rien dans la chambre n'a été renversé.
+
+[day2.fragments.noDeparture.title]
+Aucun départ enregistré
+
+[day2.fragments.noDeparture.content]
+Le registre ne mentionne ni sortie, ni visite, ni transfert après la dernière ronde.
+
+[day2.fragments.admission1924.title]
+Admis le 30 décembre 1924
+
+[day2.fragments.admission1924.content]
+Le père de Laurence est entré à l'asile moins d'un mois avant sa disparition.
+
+[day2.fragments.change1921.title]
+Rupture documentée en 1921
+
+[day2.fragments.change1921.content]
+Le dossier médical situe les premiers changements brusques de comportement en 1921.
+
+[day2.fragments.familyPhoto.title]
+Une photographie d'avant 1921
+
+[day2.fragments.familyPhoto.content]
+Sur une ancienne photographie, Laurence reconnaît sans hésiter le regard de son père.
+
+[day2.fragments.cacheNote.title]
+La porte des morts
+
+[day2.fragments.cacheNote.content]
+Une note cachée indique le cimetière derrière l'église et précise : « quatre chiffres, l'année de ton arrivée ».
+
+[day2.fragments.cacheFound.title]
+Une cache préparée
+
+[day2.fragments.cacheFound.content]
+Le code 1921 ouvre une crypte contenant un objet déposé à l'avance.
+
+[day2.fragments.futureObject.title]
+Objet noir à contacts métalliques
+
+[day2.fragments.futureObject.content]
+Sa matière et sa fabrication ne correspondent à rien que Laurence connaisse en 1925.
+
+[day2.fragments.yithLibrary.title]
+L'archive renversée
+
+[day2.fragments.yithLibrary.content]
+Le contact a imposé la vision d'une bibliothèque cyclopéenne remplie de cylindres métalliques.
+
+[day2.fragments.cultMeeting.title]
+Après la fermeture
+
+[day2.fragments.cultMeeting.content]
+Après avoir d'abord esquivé la question, Thomas reconnaît que quelques fidèles sont venus prier après minuit.
+
+[day2.fragments.nightBell.title]
+Trois coups après minuit
+
+[day2.fragments.nightBell.content]
+La commerçante a entendu des pas et des voix, puis aperçu des silhouettes près de la porte latérale de l'église.
+
+[day2.fragments.organicGrowth.title]
+Floraison dans la neige
+
+[day2.fragments.organicGrowth.content]
+Une plante inconnue aux fleurs pâles et charnues s'épanouit malgré le gel.
+
+[day2.fragments.hoofprints.title]
+La piste qui se multiplie
+
+[day2.fragments.hoofprints.content]
+Des empreintes de sabots se multiplient et se chevauchent dans la neige. Toutes s'arrêtent au mur de l'église.
+
+[day2.fragments.virginMemory.title]
+La Vierge du marais
+
+[day2.fragments.virginMemory.content]
+La statue de la chapelle est intacte, mais sa vue rappelle à Laurence la Vierge immergée de son rêve.
+
+[day2.fragments.rosaryReaction.title]
+Le chapelet en mouvement
+
+[day2.fragments.rosaryReaction.content]
+Le chapelet vibre près des excroissances de la rue, puis s'immobilise à l'entrée du cimetière.
+
+[day2.fragments.thomasSlip.title]
+« Nous n'avons rien fait... »
+
+[day2.fragments.thomasSlip.content]
+Thomas s'inclut dans la prière nocturne avant de prétendre avoir seulement ouvert l'église.
+
+[day2.connections.disappearance.title]
+CONSTAT — Il n'est pas sorti
+
+[day2.connections.disappearance.content]
+La chambre était fermée, intacte, et aucun départ n'a été consigné. Une fuite ordinaire n'explique pas sa disparition.
+
+[day2.connections.cache.title]
+HYPOTHÈSE — 1921 désigne une autre arrivée
+
+[day2.connections.cache.content]
+La rupture de 1921 fournit le code laissé dans les affaires du père et ouvre une cache préparée pour quelqu'un qui connaissait cette date.
+
+[day2.connections.object.title]
+HYPOTHÈSE — Un objet fait pour transmettre
+
+[day2.connections.object.content]
+L'objet anachronique, la cache et la vision d'archives semblent appartenir au même moyen de conserver ou déplacer un savoir.
+
+[day2.connections.growth.title]
+HYPOTHÈSE — Quelque chose a suivi la veillée
+
+[day2.connections.growth.content]
+Les prières nocturnes précèdent la floraison et les traces. Rien ne dit encore si elles les ont appelées ou contenues.
+
+[day2.connections.thomas.title]
+HYPOTHÈSE — Thomas a pris part à la veillée
+
+[day2.connections.thomas.content]
+La commerçante place plusieurs personnes à l'église après minuit ; le lapsus de Thomas l'inclut parmi elles. Cela ne révèle ni son rôle ni le but du rite.
+
+[day2.board.instructions]
+Choisissez deux ou trois fragments. Certains se répondent sans mener à une conclusion ; d'autres ne prennent sens qu'à trois.
+
+[day2.board.selectTwoOrThree]
+Il faut sélectionner deux ou trois fragments avant de tenter un rapprochement.
+
+[day2.board.resumeInvestigation]
+Reprendre l'enquête
+
+[day2.board.separateThreads]
+La proximité des lieux ne constitue pas une preuve de relation. Rien ne relie encore la secte à l'objet de la crypte.
+
+[day2.board.useInsight]
+Mobiliser une intuition
+
+[day2.board.insightShown]
+Un fragment compatible se détache du reste. Cela ne prouve pas encore la conclusion.
+
+[day2.board.insightUnavailable]
+Il me manque encore un fait observé, pas une interprétation supplémentaire.
+
+==============================================================================
+16. J2 — NUIT : PRÉSENTATION DE L’HOMME EN NOIR
+==============================================================================
+
+Ouverture variant selon la tendance narrative. Salutation curieuse à partir de huit découvertes facultatives J2. La tentation sur les prières apparaît si un lien concernant la veillée ou Thomas a été établi. Les trois derniers choix conduisent aux marais en J3, avec des réponses et des attitudes différentes.
+
+[story.dream2.opening.azathoth]
+Des voix prient dans des langues inconnues. Toutes cherchent une réponse au même endroit.
+
+[story.dream2.opening.cthulhu]
+Arkham repose sous une eau noire. Aux fenêtres, les dormeurs parlent sans se réveiller.
+
+[story.dream2.opening.uncertain]
+Derrière mes paupières, Arkham se partage en deux. Les cloches sonnent, puis s'arrêtent ensemble.
+
+[story.dream2.greetingCurious]
+Tu as fouillé chaque pièce et relu chaque mot. Ton père aurait reconnu cette obstination.
+
+[story.dream2.greeting]
+Tu as continué malgré la peur. Je savais que tu le ferais.
+
+[story.dream2.knowsFather]
+Je sais où se trouve ton père.
+
+[story.dream2.laurenceWhere]
+Alors dites-le-moi.
+
+[story.dream2.askIntroduce]
+Nous parlons depuis plusieurs nuits. Tu devrais enfin savoir qui te guide.
+
+[story.dream2.introductionPrompt]
+Il sait où trouver mon père. Je dois l'entendre, même si chaque mot peut être un piège.
+
+[story.dream2.introductionChoices.listen]
+« Je vous écoute. »
+
+[story.dream2.introductionChoices.father]
+« Mon père d'abord. Où est-il ? »
+
+[story.dream2.introductionChoices.refuse]
+« Je ne vous ai jamais invité ici. »
+
+[story.dream2.introductionAnswers.listen]
+Enfin. Reste près de moi, Laurence.
+
+[story.dream2.introductionAnswers.father]
+Je vais t'y conduire. Écoute encore un instant.
+
+[story.dream2.introductionAnswers.refuse]
+Tu pourrais te réveiller. Pourtant, tu es encore là.
+
+[story.dream2.thousandNames]
+Les hommes m'ont donné beaucoup de noms. Chacun décrivait une part de ma fonction.
+
+[story.dream2.manInBlack]
+L'Homme en noir
+
+[story.dream2.name]
+Tu peux m'appeler l'Homme en noir.
+
+[story.dream2.angelClaim]
+Certains m'ont appelé ange. D'autres ont compris ma fonction : je suis un messager.
+Je porte la parole de Dieu jusqu'à ceux qu'il ne visite plus en personne.
+
+[story.dream2.promiseFather]
+Je sais où commencer tes recherches. Elles peuvent encore te conduire jusqu'à ton père.
+
+[story.dream2.promiseKnowledge]
+Je répondrai aussi aux questions que tes livres évitent depuis toujours.
+
+[story.dream2.prayerTemptation]
+Tu as entendu parler de prières dites derrière des portes closes. Tu veux savoir qui leur répond.
+
+[story.dream2.desirePrompt]
+Dis-moi seulement ce que tu veux, Laurence.
+
+[story.dream2.hallucination]
+La pierre respirait. Non. Ce n'est pas arrivé.
+
+[story.dream2.choices.know]
+« Je veux savoir où il est. Et je veux savoir ce que vous savez. »
+
+[story.dream2.choices.father]
+« Je veux seulement retrouver mon père. »
+
+[story.dream2.choices.stop]
+« Vous n'êtes pas un ange. Je veux que tout cela cesse. »
+
+[story.dream2.answers.know]
+Alors écoute-moi.
+À l'ouest d'Arkham, une forêt borde les anciens marais.
+Des hommes y conservent des récits qu'ils ne montrent à personne.
+L'un d'eux te rappellera ton père.
+
+[story.dream2.answers.father]
+Alors commence par lui.
+À l'ouest d'Arkham, une forêt borde les anciens marais.
+Des hommes y conservent des récits qu'ils ne montrent à personne.
+L'un d'eux te rappellera ton père.
+
+[story.dream2.answers.stop]
+Tu veux que cela cesse ? Alors écoute bien.
+Il te faudra aller voir ce qui se passe là-bas.
+À l'ouest d'Arkham, cherche la forêt qui borde les anciens marais.

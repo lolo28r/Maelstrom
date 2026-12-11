@@ -1,8 +1,11 @@
 import Phaser from 'phaser';
 import { getMusicVolume } from '../../audio/audioMix';
 import i18n from '../../i18n';
+import { offerNewspapers } from '../helper/Newspapers';
 import { useGameStore, type ChoiceOption } from '../../store/useGameStore';
 import { localizedDialogue } from '../../utils/localizedDialogue';
+import { createSceneNavigationButton } from '../helper/SceneNavigationButton';
+import { day4ThomasGate } from '../helper/day4Progression';
 
 interface Day4Tableau {
     texture: string;
@@ -27,7 +30,8 @@ const TABLEAUX: Day4Tableau[] = [
 const QUESTION_TOPICS = {
     shub: ['nature', 'mary', 'growth'],
     messenger: ['chosen', 'trust'],
-    ritual: ['pit', 'eclipse', 'stop'],
+    father: ['father'],
+    ritual: ['eclipse', 'manifestation', 'pit', 'stop'],
 } as const;
 
 type QuestionTopic = keyof typeof QUESTION_TOPICS;
@@ -46,6 +50,7 @@ export class Day4ThomasScene extends Phaser.Scene {
     preload() {
         const baseUrl = import.meta.env.BASE_URL;
         this.load.image('day4Priest', `${baseUrl}assets/priest.jpg`);
+        this.load.image('day4ChurchExterior', `${baseUrl}assets/egliseExt.jpg`);
         TABLEAUX.forEach(({ texture, file }) => this.load.image(texture, `${baseUrl}assets/${file}`));
         if (!this.cache.audio.exists('ostEglise')) {
             this.load.audio('ostEglise', `${baseUrl}assets/ostEglise.mp3`);
@@ -54,13 +59,20 @@ export class Day4ThomasScene extends Phaser.Scene {
     }
 
     create() {
+        this.changingTableau=false;
         const store = useGameStore.getState();
+        const gate=day4ThomasGate();
+        if(gate){this.scene.start('Day4CityScene',{entry:gate==='day4.gates.churchFirst'?'EGLISE_EXT':'CARREFOUR'});return;}
+        if (store.day4WardProgress.thomasCompleted) {
+            this.scene.start('Day4CityScene',{entry:'EGLISE_INT'});
+            return;
+        }
         store.closeDialog();
         store.setScene('Day4ThomasScene');
         store.setCurrentDate(i18n.t('story.day4Thomas.date'));
 
         this.cameras.main.setBackgroundColor('#000000');
-        this.background = this.add.image(640, 360, 'day4Priest')
+        this.background = this.add.image(640, 360, 'day4ChurchExterior')
             .setDisplaySize(1280, 720);
 
         this.churchMusicVolume = getMusicVolume('ostEglise') * 0.68;
@@ -72,10 +84,7 @@ export class Day4ThomasScene extends Phaser.Scene {
 
         this.cameras.main.fadeIn(1300, 0, 0, 0);
         this.cameras.main.once(Phaser.Cameras.Scene2D.Events.FADE_IN_COMPLETE, () => {
-            this.time.delayedCall(350, () => this.playDialogueSequence(
-                localizedDialogue('story.day4Thomas.opening'),
-                () => this.beginCinematic(),
-            ));
+            offerNewspapers(4,()=>this.enterChurch(),'church');
         });
 
         this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
@@ -87,8 +96,19 @@ export class Day4ThomasScene extends Phaser.Scene {
         });
     }
 
+    private enterChurch() {
+        this.cameras.main.fadeOut(600,0,0,0);
+        this.cameras.main.once(Phaser.Cameras.Scene2D.Events.FADE_OUT_COMPLETE,()=>{
+            this.background.setTexture('day4Priest');
+            this.cameras.main.fadeIn(650,0,0,0);
+            this.cameras.main.once(Phaser.Cameras.Scene2D.Events.FADE_IN_COMPLETE,()=>{
+                this.playDialogueSequence(localizedDialogue('story.day4Thomas.opening'),()=>this.beginCinematic());
+            });
+        });
+    }
+
     private playDialogueSequence(
-        lines: Array<{ speaker: string; text: string }>,
+        lines: Array<{ speaker: string; text: string; pauseAfter?: number }>,
         onComplete: () => void,
         index = 0,
     ) {
@@ -102,7 +122,10 @@ export class Day4ThomasScene extends Phaser.Scene {
             textKey: line.text,
             speaker: line.speaker,
             type: 'bottom',
-            onComplete: () => this.playDialogueSequence(lines, onComplete, index + 1),
+            onComplete: () => {
+                if(line.pauseAfter)this.time.delayedCall(line.pauseAfter,()=>this.playDialogueSequence(lines,onComplete,index+1));
+                else this.playDialogueSequence(lines,onComplete,index+1);
+            },
         });
     }
 
@@ -210,6 +233,8 @@ export class Day4ThomasScene extends Phaser.Scene {
     private remainingQuestions(topic: QuestionTopic) {
         return QUESTION_TOPICS[topic].filter((question) => (
             !useGameStore.getState().hasMadeChoice(`day4_question_${question}`)
+            && (question!=='pit' || ['coveredStone','ritualRopes','emptyTrench'].every(id=>
+                useGameStore.getState().hasMadeChoice(`day3_observed_${id}`)))
         ));
     }
 
@@ -249,13 +274,17 @@ export class Day4ThomasScene extends Phaser.Scene {
     }
 
     private offerFinalChoice() {
+        this.playDialogueSequence(localizedDialogue('story.day4Thomas.invitation').slice(0,-1),()=>this.showFinalChoices());
+    }
+
+    private showFinalChoices() {
         const choices: ChoiceOption[] = [
             {
                 id: 'day4_thomas_stand_aside',
                 text: i18n.t('story.day4Thomas.choices.standAside'),
                 consequences: {
                     attitudeTag: 'faith',
-                    customPayload: 'thomas_non_interference',
+                    customPayload: 'trust_thomas',
                 },
             },
             {
@@ -271,7 +300,7 @@ export class Day4ThomasScene extends Phaser.Scene {
                 text: i18n.t('story.day4Thomas.choices.refuse'),
                 consequences: {
                     attitudeTag: 'resistance',
-                    customPayload: 'oppose_thomas',
+                    customPayload: 'thomas_reservations',
                 },
             },
         ];
@@ -286,13 +315,15 @@ export class Day4ThomasScene extends Phaser.Scene {
                     ? 'standAside'
                     : choiceId === 'day4_thomas_observe' ? 'observe' : 'refuse';
                 const responseKey = `story.day4Thomas.responses.${response}`;
-                this.playDialogueSequence(localizedDialogue(responseKey), () => this.showEndCard());
+                this.playDialogueSequence(localizedDialogue(responseKey), () =>
+                    this.playDialogueSequence(localizedDialogue('story.day4Thomas.conclusion'),()=>this.showEndCard()));
             },
         });
     }
 
     private showEndCard() {
         const store = useGameStore.getState();
+        store.updateDay4WardProgress({thomasCompleted:true,location:'street'});
         store.saveGame();
 
         this.tweens.addCounter({
@@ -315,7 +346,10 @@ export class Day4ThomasScene extends Phaser.Scene {
             targets: veil,
             fillAlpha: 1,
             duration: 1400,
-            onComplete: () => this.tweens.add({ targets: title, alpha: 1, duration: 1100 }),
+            onComplete: () => this.tweens.add({ targets: title, alpha: 1, duration: 1100,
+                onComplete: () => createSceneNavigationButton({scene:this,kind:'forward',
+                    label:i18n.t('ward.actions.returnCity'),
+                    onClick:()=>this.scene.start('Day4CityScene',{entry:'EGLISE_INT'})}) }),
         });
     }
 

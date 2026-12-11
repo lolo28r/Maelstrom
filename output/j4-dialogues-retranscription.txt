@@ -1,0 +1,1199 @@
+MAELSTRÖM — J4 : RETRANSCRIPTION DES DIALOGUES ACTUELS
+Version intégrant les corrections fournies le 10 décembre 2026.
+Répliques et documents reproduits depuis les fichiers de localisation, sans réécriture.
+Les indications de mise en scène et les titres ne sont pas prononcés.
+Les visites de Blackwater Road et de la maison Ward peuvent être effectuées dans les deux ordres après le café.
+
+==============================================================================
+1. Début de journée et premier passage à l’église
+==============================================================================
+
+[day4.intention]
+Laurence — pensée :
+Il faut que je voie le père Thomas. Après ce que j'ai découvert hier, je ne peux plus attendre.
+
+[day4.absence]
+Narration :
+Une jeune femme occupée à nettoyer l'église m'apprend que le père Thomas s'est absenté tôt ce matin. Il ne sera pas de retour avant cet après-midi.
+
+[day4.coffeeThought]
+Laurence — pensée :
+Bon... Je vais aller boire un café. Ça fait une éternité.
+
+Il y en a un dans l'avenue, à l'opposé du chemin de l'asile.
+
+
+==============================================================================
+2. Le café
+==============================================================================
+
+[day4.cafe.arrival]
+Laurence — pensée :
+Ça fait du bien.
+
+[day4.cafe.flowers]
+Une cliente : Vous connaissez la petite rue qui part de la place, derrière les maisons ?
+Un client : Celle qui ne mène nulle part ?
+Une cliente : Oui, celle-là. Vous devriez aller voir la dernière maison.
+Un client : Pourquoi donc ?
+Une cliente : Les rosiers sont en fleurs.
+Un client : En janvier ?
+Une cliente : Je suis passée devant hier. Il y avait même des fleurs sur les arbres.
+Un client : Avec le froid qu'il fait...
+Une cliente : Allez voir, puisque vous ne me croyez pas.
+
+[day4.cafe.miracles]
+Un homme âgé : Vous vous souvenez de Margaret ?
+Une cliente : La fille des Fletcher ?
+Un homme âgé : Je l'ai croisée hier, en sortant de chez le boulanger.
+Une cliente : Elle est sortie de chez elle ?
+Un homme âgé : Elle marchait toute seule.
+Une cliente : Mais elle ne pouvait même plus se tenir debout !
+Un homme âgé : Le père Thomas est venu la voir dimanche dernier.
+Une cliente : Dieu soit loué.
+Un homme âgé : Son père pleurait comme un enfant. Vous auriez dû le voir.
+
+[day4.cafe.other]
+Un homme : Ma femme tient absolument à ce que j'aille voir le père Thomas.
+Un autre homme : Pour votre jambe ?
+Un homme : Oui. Elle croit qu'il pourrait y faire quelque chose.
+Un autre homme : Et pourquoi n'y allez-vous pas ?
+Un homme : Oh, vous savez... J'ai cessé de croire à tout ça depuis longtemps.
+Un autre homme : J'étais comme vous.
+Un homme : Et qu'est-ce qui vous a fait changer d'avis ?
+Un autre homme : Mon fils.
+(Pause de mise en scène : 1.2 s.)
+Un autre homme : Cela faisait onze ans qu'il n'avait pas vu le visage de sa mère.
+Un homme : Vous voulez dire que...
+Un autre homme : Il a recouvré la vue.
+Un homme : Vous plaisantez ?
+Un autre homme : Venez dîner chez nous dimanche. Vous le constaterez vous-même.
+
+[day4.cafe.cupFirst]
+Laurence — tasse :
+Encore brûlant.
+
+[day4.cafe.cupSecond]
+Laurence — tasse :
+J'avais oublié à quel point j'aimais venir ici.
+
+[day4.cafe.cupEmpty]
+Laurence — tasse :
+Il est presque froid, maintenant.
+
+
+==============================================================================
+3. Le journal du café et la réaction de Laurence
+==============================================================================
+
+[day4.documents.article.title]
+La Gazette d'Arkham — 18 décembre 1924
+
+[day4.documents.article.content]
+Jeudi 18 décembre 1924 — Affaires locales
+
+UNE ÉTRANGE DEMEURE AU CŒUR DES MARAIS
+
+Les habitants sont invités à ne pas s'approcher de la propriété.
+
+Plusieurs plaintes ont été déposées ces dernières semaines au sujet d'une ancienne demeure située au 17 Blackwater Road, dans les marais à l'extérieur d'Arkham.
+
+L'occupant, un homme vivant seul et ne recevant pratiquement aucune visite, aurait chassé avec une grande violence plusieurs personnes venues frapper à sa porte.
+
+Un livreur rapporte avoir entendu des voix s'élevant de l'intérieur de la maison. Selon son témoignage, les paroles prononcées ne ressemblaient à aucune langue qu'il connaissait.
+
+Des chasseurs ayant séjourné dans les environs affirment également avoir entendu d'étranges bruits métalliques en pleine nuit.
+
+L'un des témoins croit avoir reconnu en l'occupant un historien autrefois rattaché à l'université de Miskatonic.
+
+Les autorités n'ont toutefois pas confirmé son identité.
+
+Dans l'attente de plus amples renseignements, il est recommandé aux habitants de ne pas s'aventurer aux abords de la demeure.
+
+[day4.cafe.articleReaction]
+Laurence Lindner : Un historien de Miskatonic...
+Laurence Lindner : Décembre dernier. Quelques jours avant l'internement de mon père.
+(Pause de mise en scène : 1.2 s.)
+Laurence Lindner : Il faut que j'aille voir cette maison.
+
+
+==============================================================================
+4. Le cocher — adresse, trajet et arrivée
+==============================================================================
+
+[day4.address.greeting]
+Le cocher :
+Bonjour, monsieur. Où souhaitez-vous aller ?
+
+[day4.address.wrong]
+Le cocher :
+Je ne connais pas cette adresse, monsieur.
+
+[day4.address.incomplete]
+Le cocher :
+Auriez-vous le numéro de la propriété ?
+
+[day4.address.conversation]
+Le cocher : Le 17 Blackwater Road ?
+Laurence Lindner : Oui.
+Le cocher : La vieille maison dans les marais ?
+Laurence Lindner : C'est bien cela.
+Le cocher : Je ne pensais pas qu'il y avait encore quelqu'un là-bas.
+Laurence Lindner : Vous connaissez son propriétaire ?
+Le cocher : Non, monsieur. Mais on m'a déjà demandé de conduire quelqu'un jusque-là.
+Laurence Lindner : Quand cela ?
+Le cocher : Il y a quelque temps. Avant Noël, il me semble.
+Le cocher : Enfin, montez. Nous en avons pour un moment.
+
+[day4.address.arrival]
+Le cocher : Nous y voilà.
+Laurence Lindner : Pourriez-vous m'attendre ?
+Le cocher : Bien sûr, monsieur.
+
+
+==============================================================================
+5. Blackwater Road — observations
+==============================================================================
+
+[day4.house.arrival]
+Laurence — pensée :
+C'est donc ici.
+
+[day4.house.windows]
+Laurence — pensée :
+On ne distingue rien derrière les vitres.
+
+[day4.house.swamp]
+Laurence — pensée :
+Il n'y a pas une autre maison à l'horizon.
+
+[day4.house.door]
+Laurence — pensée :
+Elle n'est pas fermée à clé.
+
+[day4.house.bed]
+Laurence — pensée :
+Quelqu'un a vécu ici.
+
+[day4.house.substance]
+Laurence — pensée :
+Une sorte de dépôt noirâtre...
+
+Je ferais mieux de ne pas y toucher.
+
+[day4.house.bedroomWindow]
+Laurence — pensée :
+Des marais à perte de vue.
+
+[day4.house.globe]
+Laurence — pensée :
+Certaines régions ont été marquées à l'encre.
+
+[day4.house.clock]
+Laurence — pensée :
+Elle s'est arrêtée.
+
+[day4.house.fireplace]
+Laurence — pensée :
+Le foyer est froid.
+
+[day4.house.engraving]
+Laurence — pensée :
+Quelle étrange gravure...
+
+[day4.house.shelves]
+Laurence — pensée :
+Des ouvrages d'astronomie, de mécanique, d'histoire ancienne...
+
+Je reconnais certains livres que mon père possédait autrefois.
+
+[day4.house.locked]
+Laurence — pensée :
+Elle est fermée.
+
+Il n'y a pourtant aucune serrure apparente.
+
+[day4.house.telescope]
+Laurence — pensée :
+Un télescope ?
+
+Pourquoi l'avoir orienté vers le tableau ?
+
+[day4.house.firstClick]
+Laurence — pensée :
+Attendez...
+
+J'entends quelque chose lorsque je l'oriente à certains endroits.
+
+[day4.house.unlocked]
+Laurence — pensée :
+L'armoire...
+
+
+==============================================================================
+6. Blackwater Road — documents et réactions
+==============================================================================
+
+[day4.documents.notebook.title]
+Carnet de recherches
+
+[day4.documents.notebook.content]
+17 octobre 1924
+
+Les conditions sont loin d'être idéales. Il m'est difficile de poursuivre mes travaux sans attirer l'attention. Les visites impromptues deviennent de plus en plus fréquentes.
+
+29 octobre 1924
+
+Le correspondant n'a toujours pas répondu. Il est possible que le dépôt ait été découvert avant son arrivée.
+
+8 novembre 1924
+
+Une nouvelle occultation est prévue pour janvier. Les observations antérieures laissent présager des conditions plus favorables.
+
+2 décembre 1924
+
+J'ai reçu une réponse. Les méthodes employées en 1936 semblent avoir donné de meilleurs résultats.
+
+Il nous faudra néanmoins attendre le 24 janvier.
+
+[day4.house.notebookReaction]
+Laurence Lindner : Cette écriture...
+(Pause de mise en scène : 1.2 s.)
+Laurence Lindner : C'est celle de mon père.
+
+[day4.documents.wall.title]
+Feuillets astronomiques
+
+[day4.documents.wall.content]
+Plusieurs tableaux comparent les positions du Soleil et de la Lune à différentes dates.
+
+Une annotation manuscrite figure sous un dessin représentant un disque noir :
+
+« L'obscurité ne provoque pas le passage. Elle en facilite seulement l'accomplissement. »
+
+Sur un autre feuillet, quelques lignes ont été recopiées :
+
+« Lorsque l'astre s'éteint, le voyageur peut enfin saisir ce qui lui ouvrira le chemin. »
+
+[day4.documents.papers.title]
+Coupures de presse annotées
+
+[day4.documents.papers.content]
+Plusieurs articles traitent des progrès de l'aviation, de la médecine, des communications et des transports.
+
+Dans la marge d'un article consacré à un appareil radiophonique :
+
+« Moyen de communication rudimentaire, mais exploitable. »
+
+Dans la marge d'un article médical :
+
+« Cette théorie est encore communément admise. »
+
+Dans la marge d'un article traitant d'un accident ferroviaire :
+
+« Vérifier auprès d'un témoin direct. Les comptes rendus divergent. »
+
+[day4.house.papersReaction]
+Laurence — pensée :
+Moyen de communication rudimentaire, mais exploitable.
+
+[day4.documents.map.title]
+Carte annotée
+
+[day4.documents.map.content]
+Plusieurs emplacements ont été entourés à l'encre.
+
+Certains se trouvent en Nouvelle-Angleterre, d'autres en Europe et en Asie.
+
+Une annotation figure au bas de la carte :
+
+« Les lieux demeurent parfois accessibles longtemps après la disparition des édifices. Privilégier les structures souterraines. »
+
+Une seconde annotation :
+
+« Le dépôt doit pouvoir être retrouvé indépendamment de l'état des connaissances locales. »
+
+[day4.documents.book.title]
+DE PORTA ET CLAVI
+
+[day4.documents.book.content]
+De la Porte et de la Clef
+
+Un ouvrage ancien dont l'auteur et la date de publication ne sont pas identifiables.
+
+Passage traduit à la main :
+
+« Avant de franchir le seuil, contemple les demeures de ceux qui ne sont plus, puis celles de ceux qui ne sont pas encore venus au monde.
+
+Car ce qui fut et ce qui sera ne sont séparés que pour celui dont l'existence est prisonnière des heures. »
+
+Plus loin, un second passage :
+
+« Et lorsque tu auras franchi la Porte, lève les yeux vers Celui à qui nul instant ne saurait être dissimulé. »
+
+[day4.documents.desk.title]
+Croquis du mécanisme
+
+[day4.documents.desk.content]
+Un dessin représente le télescope, son support et plusieurs pièces métalliques reliées au mur.
+
+Au-dessous :
+
+« Six positions successives. Le ressort revient à sa position initiale si la course est interrompue au mauvais endroit. »
+
+Une autre note, écrite dans la marge :
+
+« Celui qui détient la clef peut franchir le seuil. »
+
+[day4.documents.hidden.title]
+Feuille manuscrite non datée
+
+[day4.documents.hidden.content]
+L'objet est arrivé intact. Je l'ai déposé à l'endroit convenu, sous l'église.
+
+Les résultats communiqués en 1936 sont conformes à nos observations.
+
+Les conditions du 24 janvier devraient permettre un nouveau passage. Je ne peux toutefois garantir la stabilité de la transition.
+
+Si je ne suis plus ici à votre arrivée, poursuivez les recherches.
+
+Ne déplacez pas l'objet avant d'en avoir relevé le contenu.
+
+[day4.house.hiddenReaction]
+Laurence Lindner : Sous l'église...
+(Pause de mise en scène : 1.2 s.)
+Laurence Lindner : Cet objet noir.
+(Pause de mise en scène : 1.2 s.)
+Laurence Lindner : Mais à qui écrivait-il ?
+
+
+==============================================================================
+7. Le retour en calèche
+==============================================================================
+
+[day4.address.returnQuestion]
+Le cocher :
+Vous avez trouvé ce que vous cherchiez, monsieur ?
+
+[day4.address.returnChoices.0]
+Choix affiché :
+Oui, merci.
+
+[day4.address.returnChoices.1]
+Choix affiché :
+Pas exactement.
+
+[day4.address.returnChoices.2]
+Choix affiché :
+Ramenons-nous à Arkham, je vous prie.
+
+[day4.address.returnReply]
+Le cocher :
+Très bien. Montez.
+
+
+==============================================================================
+8. Maison Ward — observations
+==============================================================================
+
+[ward.observations.roses]
+Laurence — pensée :
+Des roses... En janvier.
+
+[ward.observations.tree]
+Laurence — pensée :
+Ils disaient vrai, au café.
+
+[ward.observations.grass]
+Laurence — pensée :
+Même l'herbe est encore verte.
+
+[ward.observations.tea]
+Laurence — pensée :
+Excellent.
+
+[ward.observations.toys]
+Laurence — pensée :
+Des jouets d'enfant.
+
+[ward.observations.photos]
+Laurence — pensée :
+Quelques portraits de famille.
+
+[ward.observations.window]
+Laurence — pensée :
+Le jardin est encore plus fleuri que l'entrée.
+
+[ward.observations.gardenRoses]
+Laurence — pensée :
+Elles sont magnifiques.
+
+[ward.observations.gardenTree]
+Laurence — pensée :
+On se croirait au printemps.
+
+[ward.observations.fence]
+Laurence — pensée :
+Tout est encore vert.
+
+
+==============================================================================
+9. Maison Ward — accueil et visite
+==============================================================================
+
+[ward.dialogue.threshold]
+Femme inconnue : Bonjour ?
+Laurence Lindner : Bonjour, madame. Excusez-moi de vous déranger.
+Femme inconnue : Je vous en prie.
+Laurence Lindner : J'ai entendu parler de vos fleurs. Je voulais les voir de mes propres yeux.
+Femme inconnue : Ah ! Encore un curieux !
+Laurence Lindner : Je dois avouer que je ne comprends pas comment elles peuvent pousser avec un froid pareil.
+Femme inconnue : Moi non plus, vous savez.
+Femme inconnue : Vous aimez les fleurs ?
+
+[ward.choices.flowersMother]
+Choix affiché — branches exclusives :
+Ma mère en cultivait lorsque j'étais enfant.
+
+[ward.dialogue.flowersMother]
+Femme inconnue : Alors vous savez combien il est difficile de s'en occuper.
+
+[ward.choices.flowersBeautiful]
+Choix affiché — branches exclusives :
+Oui, beaucoup.
+
+[ward.dialogue.flowersBeautiful]
+Femme inconnue : Vous devriez voir mes rosiers derrière la maison.
+
+[ward.choices.flowersWinter]
+Choix affiché — branches exclusives :
+C'est surtout leur floraison qui m'intrigue.
+
+[ward.dialogue.flowersWinter]
+Femme inconnue : Attendez de voir le jardin !
+
+[ward.dialogue.welcome]
+Femme inconnue : Entrez donc. Il fait bien trop froid pour discuter sur le pas de la porte.
+
+[ward.dialogue.arrival]
+Femme inconnue : Vous prendrez bien une tasse de thé ?
+Laurence Lindner : Avec plaisir.
+Femme inconnue : Je vous en prie, asseyez-vous.
+(Pause de mise en scène : 1.2 s.)
+Femme inconnue : Comment vous appelez-vous ?
+Laurence Lindner : Laurence Lindner.
+Femme inconnue : Enchantée, monsieur Lindner.
+
+[ward.choices.since]
+Choix affiché :
+Depuis quand les fleurs poussent-elles ?
+
+[ward.dialogue.since]
+Laurence Lindner : Depuis combien de temps votre jardin est-il ainsi ?
+Femme inconnue : Depuis la fin du mois de décembre.
+Laurence Lindner : Il était encore en fleurs à l'automne ?
+Femme inconnue : Non, non. Tout avait gelé.
+Femme inconnue : Je pensais même devoir arracher certains de mes rosiers au printemps.
+Femme inconnue : Regardez-les maintenant !
+
+[ward.choices.children]
+Choix affiché :
+Vous avez des enfants ?
+
+[ward.dialogue.children]
+Laurence Lindner : Vous avez des enfants ?
+Femme inconnue : Une petite fille. Elle est à l'étage.
+Femme inconnue : Elle a reçu des crayons pour Noël. Il devient difficile de lui faire quitter sa chambre.
+
+[ward.choices.permission]
+Choix affiché :
+Puis-je visiter le jardin ?
+
+[ward.dialogue.permission]
+Laurence Lindner : Puis-je aller voir votre jardin ?
+Femme inconnue : Bien sûr. La porte est ouverte.
+Femme inconnue : Je vous attends ici.
+
+
+==============================================================================
+10. La tombe et le souvenir
+==============================================================================
+
+[Day4WardScene.addInscription]
+IN LOVING MEMORY OF
+LOUISE WARD
+1917 — 1924
+Our beloved daughter
+
+[arkhamFamily.dialogue.introduction.9.text]
+Louise :
+Louise et Laurence. Ça commence pareil !
+
+
+==============================================================================
+11. Madame Ward — la mort et la résurrection de Louise
+==============================================================================
+
+[ward.dialogue.reveal]
+Laurence Lindner : Madame...
+Femme inconnue : Vous avez aimé le jardin ?
+Laurence Lindner : Votre fille s'appelle Louise ?
+Madame Ward : Oui. Vous la connaissez ?
+Laurence Lindner : Je l'ai rencontrée sur la place, mardi dernier.
+Madame Ward : Ah ! C'était vous !
+Laurence Lindner : Pardon ?
+Madame Ward : Le bonhomme de neige ! Elle m'en a parlé toute la soirée.
+Laurence Lindner : Oui, c'était moi.
+Madame Ward : Vous l'avez beaucoup aidée, apparemment.
+(Pause de mise en scène : 1.2 s.)
+Laurence Lindner : La tombe, dans votre jardin...
+(Pause de mise en scène : 2.4 s.)
+Laurence Lindner : C'est celle de votre fille ?
+Madame Ward : Oui.
+Laurence Lindner : Je ne comprends pas.
+Madame Ward : Louise est morte le 12 décembre.
+(Pause de mise en scène : 1.2 s.)
+Laurence Lindner : Comment ?
+Madame Ward : Elle jouait avec d'autres enfants sur l'étang. La glace a cédé sous ses pieds.
+Madame Ward : Un garçon est venu me chercher. Il n'arrivait même pas à m'expliquer ce qui s'était passé.
+Madame Ward : Quand je suis arrivée, on l'avait sortie de l'eau.
+Madame Ward : Elle était allongée sur la berge.
+Madame Ward : Je l'ai reconnue tout de suite à son manteau.
+(Pause de mise en scène : 1.2 s.)
+Madame Ward : Je l'ai prise dans mes bras. Elle était glacée.
+Madame Ward : J'ai essayé de la réchauffer.
+Madame Ward : Le médecin m'a dit qu'elle était morte.
+(Pause de mise en scène : 2.4 s.)
+Madame Ward : Elle avait sept ans.
+Laurence Lindner : Mais je l'ai vue... Il y a trois jours.
+Madame Ward : Je sais.
+Laurence Lindner : Alors comment est-ce possible ?
+Madame Ward : Le père Thomas venait me voir depuis l'enterrement. Je ne sortais plus de chez moi.
+Madame Ward : Un soir, il m'a demandé si je voulais retrouver ma fille.
+Laurence Lindner : Il vous a dit cela ?
+Madame Ward : Oui. Je l'ai mis dehors.
+Madame Ward : Il est revenu le lendemain. Il m'a parlé de Lazare. Il m'a dit que la mort de Louise n'était pas irrévocable.
+Laurence Lindner : Vous l'avez cru ?
+Madame Ward : Non.
+(Pause de mise en scène : 1.2 s.)
+Madame Ward : Mais je n'avais plus rien à perdre.
+Madame Ward : Nous sommes allés dans le jardin. Il m'a demandé de rentrer dans la maison et de prier.
+Madame Ward : Je suis restée à genoux pendant des heures.
+Madame Ward : Puis quelqu'un a frappé à la porte.
+(Pause de mise en scène : 1.2 s.)
+Madame Ward : C'était le père Thomas.
+Madame Ward : Il tenait Louise par la main.
+(Pause de mise en scène : 1.2 s.)
+Madame Ward : Elle portait la même robe que le jour où nous l'avions enterrée.
+Laurence Lindner : ...
+Madame Ward : Elle m'a demandé pourquoi je pleurais.
+
+
+==============================================================================
+12. Madame Ward — questions facultatives
+==============================================================================
+
+[ward.choices.memory]
+Choix affiché :
+Se souvient-elle de sa mort ?
+
+[ward.dialogue.memory]
+Laurence Lindner : Se souvient-elle de ce qui s'est passé ?
+Madame Ward : Elle se souvient de l'étang. Elle dit être tombée dans l'eau.
+Madame Ward : Ensuite, plus rien jusqu'à ce qu'elle ouvre les yeux avec le père Thomas.
+Laurence Lindner : Elle ne sait pas qu'elle est morte ?
+Madame Ward : Non. Je ne vois pas pourquoi je lui imposerais cela.
+
+[ward.choices.same]
+Choix affiché :
+Avez-vous remarqué quelque chose de différent ?
+
+[ward.dialogue.same]
+Laurence Lindner : Vous n'avez remarqué aucun changement chez elle ?
+Madame Ward : Aucun.
+Madame Ward : Elle me raconte les mêmes histoires. Elle rit des mêmes sottises. Elle se rappelle des choses que nous seules connaissions.
+Madame Ward : C'est ma Louise, monsieur Lindner.
+
+[ward.choices.secret]
+Choix affiché :
+Pourquoi personne n'en parle ?
+
+[ward.dialogue.secret]
+Laurence Lindner : Mais il doit y avoir des gens qui savent qu'elle est morte.
+Madame Ward : Quelques voisins, oui. Le médecin aussi, mais il n'est pas revenu depuis.
+Madame Ward : Le père Thomas m'a demandé de ne pas en parler. Il craignait que les autorités ne cherchent à s'en mêler.
+Laurence Lindner : Et les voisins ?
+Madame Ward : Ceux à qui je l'ai dit ont accepté de garder le silence. Certains connaissent déjà les œuvres du père Thomas.
+Madame Ward : Les autres pensent simplement que Louise est restée malade quelque temps.
+(Pause de mise en scène : 1.2 s.)
+Madame Ward : Je ne veux pas que ma fille passe le reste de sa vie entre les mains des médecins.
+Madame Ward : Elle a déjà assez souffert.
+
+[ward.choices.stone]
+Choix affiché :
+Pourquoi garder sa pierre tombale ?
+
+[ward.dialogue.stone]
+Laurence Lindner : Pourquoi ne pas avoir retiré la pierre ?
+Madame Ward : Je le ferai.
+(Pause de mise en scène : 1.2 s.)
+Madame Ward : Pendant plusieurs semaines, c'était tout ce qui me restait d'elle.
+Madame Ward : Je crois que j'ai encore du mal à m'en approcher.
+
+[ward.choices.flowers]
+Choix affiché :
+Et les fleurs ?
+
+[ward.dialogue.flowers]
+Laurence Lindner : Les fleurs sont apparues après son retour ?
+Madame Ward : Oui. Quelques jours plus tard.
+Madame Ward : Les premiers bourgeons sont apparus près de sa tombe. Puis les rosiers ont fleuri.
+Madame Ward : C'est étrange, n'est-ce pas ?
+
+[ward.choices.thomas]
+Choix affiché :
+Comment Thomas a-t-il fait ?
+
+[ward.dialogue.thomas]
+Laurence Lindner : Le père Thomas vous a expliqué ce qu'il avait fait ?
+Madame Ward : Non.
+Laurence Lindner : Vous ne lui avez jamais demandé ?
+Madame Ward : Monsieur Lindner... Si l'on vous rendait la personne que vous aimez le plus au monde, quelle serait votre première question ?
+(Pause de mise en scène : 1.2 s.)
+Madame Ward : Moi, je n'en ai posé aucune.
+
+[ward.choices.finish]
+Choix affiché :
+Prendre congé
+
+
+==============================================================================
+13. Madame Ward — réactions finales et départ
+==============================================================================
+
+[ward.choices.happy]
+Choix affiché — branches exclusives :
+Je suis heureux pour vous.
+
+[ward.dialogue.happy]
+Laurence Lindner : Je suis sincèrement heureux pour vous, madame.
+Madame Ward : Merci, Laurence.
+
+[ward.choices.doubt]
+Choix affiché — branches exclusives :
+J'ai du mal à comprendre.
+
+[ward.dialogue.doubt]
+Laurence Lindner : Pardonnez-moi. J'ai encore beaucoup de mal à comprendre tout cela.
+Madame Ward : Je comprends.
+Madame Ward : Il m'arrive encore de monter dans sa chambre pendant la nuit, simplement pour m'assurer qu'elle est toujours là.
+
+[ward.choices.father]
+Choix affiché — branches exclusives :
+Mon père a disparu.
+
+[ward.dialogue.father]
+Laurence Lindner : Mon père a disparu il y a quelques jours.
+Madame Ward : Oh... Je suis désolée.
+Laurence Lindner : Pensez-vous que Thomas pourrait m'aider ?
+Madame Ward : Allez le voir.
+Madame Ward : Il a fait pour moi ce que je croyais impossible.
+
+[ward.dialogue.goodbye]
+Madame Ward : Revenez nous voir quand vous voudrez.
+Madame Ward : Louise sera contente de vous revoir.
+Laurence Lindner : Merci pour votre accueil, madame.
+
+[day4.gates.wardReturn]
+Laurence — si les deux enquêtes sont terminées :
+Le père Thomas doit être rentré, maintenant.
+
+
+==============================================================================
+14. Thomas — retrouvailles
+==============================================================================
+
+[story.day4Thomas.opening]
+Père Thomas : Laurence ! Que le Seigneur vous garde. Je suis heureux de vous revoir.
+Laurence Lindner : Mon père... Il faut que nous parlions.
+Père Thomas : Venez, mon enfant.
+Laurence Lindner : Je suis allé dans les marais, hier.
+(Pause de mise en scène : 1.2 s.)
+Père Thomas : Je vois.
+Laurence Lindner : J'ai trouvé le camp. Et je suis descendu sous la chapelle.
+Père Thomas : Vous avez vu la statue ?
+Laurence Lindner : Oui.
+Laurence Lindner : C'est vous qui avez installé tout cela ?
+Père Thomas : C'est moi qui ai consacré ce lieu.
+Laurence Lindner : Mais à qui ? Cette statue n'avait rien de la Sainte Vierge.
+(Pause de mise en scène : 1.2 s.)
+Laurence Lindner : Et aujourd'hui, j'ai rencontré Madame Ward.
+Père Thomas : La mère de Louise ?
+Laurence Lindner : Elle m'a raconté ce que vous aviez fait.
+Père Thomas : Ah...
+Laurence Lindner : Cette enfant était vraiment morte ?
+Père Thomas : Oui, Laurence.
+Laurence Lindner : Comment avez-vous fait ?
+Père Thomas : « Je suis la résurrection et la vie. Celui qui croit en moi vivra, quand même il serait mort. »
+Père Thomas : J'ai récité ces paroles de Notre Seigneur à tant de mères endeuillées...
+Père Thomas : Jamais je n'aurais cru pouvoir rendre à l'une d'elles son enfant.
+Laurence Lindner : Alors c'est Dieu qui vous a permis de faire cela ?
+(Pause de mise en scène : 2.4 s.)
+Père Thomas : Asseyez-vous, mon enfant.
+Père Thomas : Ce que je vais vous raconter, je ne l'ai confié qu'à peu de personnes.
+
+
+==============================================================================
+15. Thomas — les onze tableaux
+==============================================================================
+
+[story.day4Thomas.cinematic.village]
+Père Thomas : Il y a près de deux mille ans, dans une petite ville de Galilée, vivait une jeune femme du nom de Marie.
+Père Thomas : Vous connaissez son histoire.
+
+[story.day4Thomas.cinematic.mary]
+Père Thomas : De toutes les femmes de son temps, c'est elle que le Seigneur aurait choisie pour porter son Fils.
+Père Thomas : Pendant des siècles, les hommes ont cherché à comprendre pourquoi.
+
+[story.day4Thomas.cinematic.annunciation]
+Père Thomas : Les Écritures nous enseignent que l'ange Gabriel fut envoyé auprès d'elle.
+Père Thomas : Il y a quelques mois, un homme est venu me trouver. Il prétendait avoir été ce messager.
+
+[story.day4Thomas.cinematic.chosenMary]
+Le Messager : Sois sans crainte, Marie, car tu as trouvé grâce auprès de Dieu.
+
+[story.day4Thomas.cinematic.cradle]
+Le Messager : Voici que tu concevras et enfanteras un fils, et tu lui donneras le nom de Jésus.
+Le Messager : Son règne n'aura pas de fin.
+
+[story.day4Thomas.cinematic.houseShadow]
+Le Messager : L'Esprit Saint viendra sur toi, et la puissance du Très-Haut te prendra sous son ombre.
+Père Thomas : J'ai médité ces paroles toute ma vie.
+Père Thomas : Mais qu'était réellement cette puissance ?
+
+[story.day4Thomas.cinematic.birth]
+Père Thomas : Le Messager m'a affirmé que Marie était une femme comme les autres. Une femme pieuse, innocente, qui avait placé toute sa confiance en Dieu.
+Père Thomas : Et que l'enfant qu'elle mit au monde était bien un enfant des hommes.
+
+[story.day4Thomas.cinematic.miracle]
+Père Thomas : Les aveugles recouvraient la vue. Les infirmes se relevaient. Les lépreux étaient purifiés.
+Père Thomas : Et les morts revenaient parmi les vivants.
+Père Thomas : Il m'a affirmé que cette puissance n'avait jamais quitté notre monde.
+
+[story.day4Thomas.cinematic.crucifixion]
+Père Thomas : Pourtant, les hommes l'ont condamné.
+Père Thomas : Ils ont crucifié celui qui était venu les secourir.
+Père Thomas : Et Marie dut assister à la mort de son propre enfant.
+
+[story.day4Thomas.cinematic.scribe]
+Père Thomas : J'ai longtemps refusé d'écouter le Messager. Tout ce qu'il me disait heurtait ce que l'Église m'avait enseigné.
+Père Thomas : Puis il m'a appris à invoquer cette puissance.
+Père Thomas : Et mes prières ont commencé à recevoir une réponse.
+
+[story.day4Thomas.cinematic.shubMary]
+Père Thomas : Il existe, Laurence, une puissance dont nous ignorons presque tout.
+Père Thomas : Une puissance à laquelle il serait possible que nous devions jusqu'à notre propre existence.
+Père Thomas : Le Messager lui donne un nom.
+(Pause de mise en scène : 1.2 s.)
+Père Thomas : Shub-Niggurath.
+
+
+==============================================================================
+16. Thomas — retour à la conversation et éclipse
+==============================================================================
+
+[story.day4Thomas.returnToThomas]
+Laurence Lindner : Ce n'est donc pas à Dieu que vous adressez vos prières ?
+Père Thomas : Je les adresse toujours au Créateur.
+Laurence Lindner : Mais vous venez de me dire que...
+Père Thomas : Et si nous nous étions trompés sur sa nature ?
+Père Thomas : Si les hommes avaient donné, au fil des siècles, un visage et un nom à une puissance qu'ils étaient incapables de comprendre ?
+Laurence Lindner : Vous croyez que cette chose a rendu Louise à sa mère ?
+Père Thomas : Je l'ai vue sortir vivante de cette terre.
+(Pause de mise en scène : 1.2 s.)
+Père Thomas : Et je ne saurais renier ce que mes yeux ont vu.
+Laurence Lindner : Qui est cet homme qui vous a appris tout cela ?
+Père Thomas : Je l'appelle le Messager.
+Laurence Lindner : À quoi ressemble-t-il ?
+Père Thomas : Un homme vêtu de noir. Il m'est apparu pour la première fois alors que je priais, seul dans cette église.
+(Pause de mise en scène : 1.2 s.)
+Laurence Lindner : Je crois savoir de qui vous parlez.
+Père Thomas : Vous l'avez rencontré ?
+Laurence Lindner : Oui.
+Père Thomas : Alors peut-être comprendrez-vous mieux pourquoi je ne peux ignorer ses avertissements.
+Père Thomas : Demain aura lieu l'éclipse.
+Laurence Lindner : Quel rapport avec tout cela ?
+Père Thomas : Le Messager m'a averti que quelque chose se produirait pendant l'occultation.
+Père Thomas : Il m'a enseigné un rite qui devrait nous permettre de préserver cette ville.
+Laurence Lindner : Préserver Arkham de quoi ?
+Père Thomas : Je l'ignore, mon enfant.
+Père Thomas : Mais si les malades peuvent être guéris et les morts rendus à leurs familles, pourquoi cette même puissance ne pourrait-elle pas nous protéger ?
+
+
+==============================================================================
+17. Thomas — questions facultatives
+==============================================================================
+
+[story.day4Thomas.questions.prompt]
+Je vous écoute. Vous vouliez parler de quoi ?
+
+[story.day4Thomas.questions.topicPrompt]
+Qu'est-ce qui vous inquiète ?
+
+[story.day4Thomas.questions.topics.shub]
+Choix de thème :
+Cette créature que vous appelez Shub-Niggurath.
+
+[story.day4Thomas.questions.entries.nature.label]
+Choix affiché :
+Qu'est-ce que Shub-Niggurath ?
+
+[story.day4Thomas.questions.entries.nature.dialogue]
+Laurence Lindner : Savez-vous réellement ce qu'est cette puissance ?
+Père Thomas : Pas davantage que je ne saurais vous expliquer la nature de Dieu.
+Père Thomas : Mais « c'est à leurs fruits que vous les reconnaîtrez ».
+Père Thomas : J'ai vu des hommes recouvrer la vue. J'ai vu des malades se relever. Et vous-même avez rencontré Louise.
+Père Thomas : Que suis-je censé faire de ces miracles, Laurence ? Prétendre qu'ils n'ont jamais eu lieu ?
+
+[story.day4Thomas.questions.entries.mary.label]
+Choix affiché :
+Marie et la statue
+
+[story.day4Thomas.questions.entries.mary.dialogue]
+Laurence Lindner : Pourquoi votre statue porte-t-elle le visage de la Vierge ?
+Père Thomas : Parce que c'est auprès d'elle que ces gens ont toujours cherché du réconfort.
+Père Thomas : Lorsque j'ai commencé à leur parler de cette puissance, ils ont continué à prier avec les mots qu'ils connaissaient.
+Laurence Lindner : Mais Marie n'était pas cette puissance.
+Père Thomas : Non. Marie était une mère.
+Père Thomas : Et je continuerai de l'aimer comme telle.
+
+[story.day4Thomas.questions.entries.growth.label]
+Choix affiché :
+Les fleurs et les racines
+
+[story.day4Thomas.questions.entries.growth.dialogue]
+Laurence Lindner : Les plantes qui poussent dans la neige... Cela vient d'elle ?
+Père Thomas : Oui, je le crois.
+Père Thomas : Elles sont apparues après les premières guérisons.
+Laurence Lindner : J'ai vu d'étranges racines sous la chapelle.
+Père Thomas : La vie semble se répandre partout où nous l'invoquons.
+Père Thomas : J'ignore encore pourquoi certaines de ses manifestations diffèrent tant des autres.
+
+[story.day4Thomas.questions.topics.messenger]
+Choix de thème :
+Le Messager et ce qu'il attend de vous.
+
+[story.day4Thomas.questions.entries.chosen.label]
+Choix affiché :
+Pourquoi vous a-t-il choisi ?
+
+[story.day4Thomas.questions.entries.chosen.dialogue]
+Laurence Lindner : Pourquoi s'est-il adressé à vous ?
+Père Thomas : J'ai passé ma vie à prier pour ceux que je ne pouvais secourir.
+Père Thomas : À demander au Seigneur pourquoi il permettait à tant d'innocents de souffrir.
+Père Thomas : Peut-être ai-je enfin reçu une réponse.
+
+[story.day4Thomas.questions.entries.trust.label]
+Choix affiché :
+Et s'il vous mentait ?
+
+[story.day4Thomas.questions.entries.trust.dialogue]
+Laurence Lindner : Et si cet homme vous mentait ?
+Père Thomas : J'y ai songé. Croyez-moi, j'y ai songé.
+Laurence Lindner : Vous ne savez pourtant rien de ses intentions.
+Père Thomas : C'est vrai.
+Père Thomas : Mais que diriez-vous à Madame Ward ? Que j'aurais dû laisser sa fille dans la tombe ?
+Laurence Lindner : Ce n'est pas ce que je dis.
+Père Thomas : Je sais, mon enfant.
+Père Thomas : Pardonnez-moi. Il m'est difficile de douter après avoir vu de telles choses.
+
+[story.day4Thomas.questions.topics.father]
+Choix de thème :
+Le père de Laurence.
+
+[story.day4Thomas.questions.entries.father.label]
+Choix affiché :
+Pourriez-vous m'aider à retrouver mon père ?
+
+[story.day4Thomas.questions.entries.father.dialogue]
+Laurence Lindner : Mon père a disparu.
+Père Thomas : J'en ai été informé. Je prie pour lui depuis plusieurs jours.
+Laurence Lindner : Vous avez réussi à rendre Louise à sa mère. Pourriez-vous faire quelque chose pour lui ?
+Père Thomas : Je ne saurais vous le promettre.
+Laurence Lindner : Mais c'est possible ?
+(Pause de mise en scène : 1.2 s.)
+Père Thomas : Il y a un mois encore, je vous aurais répondu que certaines choses n'appartenaient qu'à Dieu.
+Père Thomas : Aujourd'hui, Laurence, je ne sais plus où se trouvent les limites de ce qui nous est permis.
+Père Thomas : Venez au camp demain. Nous prierons pour votre père.
+
+[story.day4Thomas.questions.topics.ritual]
+Choix de thème :
+Le camp et les préparatifs de l'éclipse.
+
+[story.day4Thomas.questions.entries.eclipse.label]
+Choix affiché :
+Pourquoi l'éclipse ?
+
+[story.day4Thomas.questions.entries.eclipse.dialogue]
+Laurence Lindner : Pourquoi faut-il attendre l'éclipse ?
+Père Thomas : Le Messager affirme que cette puissance pourra agir plus librement durant l'occultation.
+Père Thomas : Il nous faudra être réunis avant que le soleil disparaisse entièrement.
+
+[story.day4Thomas.questions.entries.manifestation.label]
+Choix affiché :
+Que cherchez-vous à faire ?
+
+[story.day4Thomas.questions.entries.manifestation.dialogue]
+Laurence Lindner : Vous cherchez à faire venir cette chose jusqu'à nous ?
+Père Thomas : Non. D'après lui, sa présence se manifestera quoi que nous fassions.
+Père Thomas : Nous cherchons à lui offrir un lieu où cette manifestation pourra s'accomplir, loin des habitants d'Arkham.
+Laurence Lindner : Et ceux qui seront présents au camp ?
+Père Thomas : Le Messager m'a assuré qu'ils seraient reconnus comme ses fidèles.
+Père Thomas : Je resterai auprès d'eux.
+
+Question proposée si la fosse, la pierre et les cordes ont été examinées en J3.
+
+[story.day4Thomas.questions.entries.pit.label]
+Choix affiché :
+La fosse et les cordes
+
+[story.day4Thomas.questions.entries.pit.dialogue]
+Laurence Lindner : J'ai vu les préparatifs derrière la chapelle. La fosse, la pierre, les cordes...
+Père Thomas : Certains de nos fidèles ont été pris de convulsions durant les premières cérémonies.
+Père Thomas : Nous avons pris des dispositions pour qu'ils ne se blessent pas.
+Laurence Lindner : Et la fosse ?
+Père Thomas : Le Messager nous a demandé de laisser la terre à découvert.
+Laurence Lindner : Vous savez ce qui doit en sortir ?
+(Pause de mise en scène : 1.2 s.)
+Père Thomas : Non.
+
+[story.day4Thomas.questions.entries.stop.label]
+Choix affiché :
+Pourquoi ne pas tout arrêter ?
+
+[story.day4Thomas.questions.entries.stop.dialogue]
+Laurence Lindner : Vous pourriez encore renoncer à cette cérémonie.
+Père Thomas : J'ai déjà essayé.
+Laurence Lindner : Quand ?
+Père Thomas : Lorsque les premières racines sont apparues sous la chapelle.
+Père Thomas : J'ai interrompu nos prières. Mais elles ont continué de pousser.
+Père Thomas : Je ne crois plus que notre silence suffira à nous préserver.
+
+[story.day4Thomas.questions.back]
+Choix affiché :
+Je veux revenir sur autre chose.
+
+[story.day4Thomas.questions.done]
+Choix affiché :
+J'en ai assez entendu. Parlons de demain.
+
+
+==============================================================================
+18. Thomas — invitation, choix final et conclusion
+==============================================================================
+
+[story.day4Thomas.invitation]
+Père Thomas : Nous partirons demain matin.
+Père Thomas : Vous serez le bienvenu parmi nous, Laurence.
+Père Thomas : Peut-être trouverez-vous enfin les réponses que vous cherchez.
+
+[story.day4Thomas.choices.standAside]
+Choix affiché — branches exclusives :
+J'ai envie de vous croire.
+
+[story.day4Thomas.responses.standAside]
+Laurence Lindner : Après ce que j'ai vu chez Madame Ward... J'ai envie de vous croire.
+Père Thomas : Je comprends, mon enfant.
+Père Thomas : Que le Seigneur vous accompagne.
+
+[story.day4Thomas.choices.observe]
+Choix affiché — branches exclusives :
+Je viendrai voir de mes propres yeux.
+
+[story.day4Thomas.responses.observe]
+Laurence Lindner : Je viendrai demain. Je veux voir de mes propres yeux ce qui se produira.
+Père Thomas : Bien sûr.
+Père Thomas : Vous n'êtes pas tenu de partager notre foi pour vous tenir auprès de nous.
+
+[story.day4Thomas.choices.refuse]
+Choix affiché — branches exclusives :
+J'ai encore des réserves.
+
+[story.day4Thomas.responses.refuse]
+Laurence Lindner : Je ne sais pas si vous faites bien, mon père.
+Père Thomas : Moi-même, je ne possède pas toutes les réponses.
+Père Thomas : Mais je ne puis abandonner ceux qui ont placé leur confiance en moi.
+Laurence Lindner : Je viendrai quand même.
+Père Thomas : Alors je vous attendrai.
+
+[story.day4Thomas.conclusion]
+Père Thomas : Rentrez chez vous, Laurence. Reposez-vous.
+Père Thomas : Demain sera une longue journée.
+
+[story.day4Thomas.endCard]
+Carton :
+LA VEILLE DE L'ÉCLIPSE
+
+
+==============================================================================
+19. Textes de progression
+==============================================================================
+
+[day4.gates.churchFirst]
+Laurence — pensée :
+Je dois d'abord parler à Thomas.
+
+[day4.gates.enterCafe]
+Laurence — pensée :
+Je vais prendre ce café. J'ai encore toute la matinée devant moi.
+
+[day4.gates.cafeFirst]
+Laurence — pensée :
+Je vais prendre ce café. J'ai encore toute la matinée devant moi.
+
+[day4.gates.cafeRead]
+Laurence — pensée :
+Je vais jeter un œil à ce journal avant de partir.
+
+[day4.gates.cafeListen]
+Laurence — pensée :
+Les gens près de la fenêtre parlent d'une maison en fleurs...
+
+[day4.gates.exitUnread]
+Laurence — pensée :
+Tiens, un journal. Je vais y jeter un œil avant de partir.
+
+[day4.gates.exitUnheard]
+Laurence — pensée :
+Qu'est-ce qu'ils racontent, à côté de la fenêtre ?
+
+[day4.gates.thomasAbsent]
+Laurence — pensée :
+Thomas ne sera pas rentré avant cet après-midi.
+
+[day4.gates.blackwaterFirst]
+Laurence — pensée :
+Il faut encore que je tire cette histoire au clair.
+
+[day4.gates.wardFirst]
+Laurence — pensée :
+J'aimerais voir cette maison dont parlaient les gens au café.
+
+[day4.gates.addressUnknown]
+Laurence — pensée :
+Je ne saurais pas encore où lui demander de me conduire.
+
+
+==============================================================================
+20. Autres interactions accessibles en ville
+==============================================================================
+
+[act1_library.librarian_annoyed]
+Bibliothécaire — sonner quatre fois :
+Je suis juste là, jeune homme. Pas besoin de réduire cette cloche en miettes.
+
+[ward.city.bell]
+Description :
+Bell est plongé dans sa lecture.
+
+[ward.city.thomas]
+Description :
+Le père Thomas est toujours près du tombeau.
+
+[act1_library.shelves_thought]
+Laurence :
+Des tonnes de livres... Mon père a dû plonger son nez là-dedans tellement de fois.
+
+[act1_store.stove_dialog]
+Laurence :
+Un mastodonte de fonte noire qui diffuse une chaleur poussive, luttant difficilement contre le froid mordant d'Arkham. Autrefois, ce magasin ravitaillait les équipages du port avant que la rivière ne s'ensable.
+
+[act1_store.shelves_dialog]
+Laurence :
+Des pots d'apothicaire remplis d'herbes séchées et de flacons d'épices exotiques aux étiquettes à demi effacées. Des reliques d'un commerce d'importation qui a périclité avec la mort du fleuve.
+
+[act1_church.cross_lore_part1]
+Laurence :
+Jésus de Nazareth... Le Fils de Dieu, descendu parmi les hommes pour guider l'humanité égarée vers la lumière et le salut éternel.
+
+[act1_church.cross_lore_part2]
+Laurence :
+On m'a enseigné qu'en acceptant de mourir sur la croix, il a pris sur lui le fardeau et le poids des péchés de tous les hommes. Une offrande ultime pour racheter notre nature fautive.
+
+[act1_church.cross_lore_part3]
+Laurence :
+Au fond de moi, j'ai toujours voulu y croire. Mais en levant les yeux vers ce bois sculpté... Est-ce que c'était vraiment Lui ? Et si le poids de nos fautes était bien trop lourd pour un seul homme ?
+
+[CityExplorerScene.enterChapel]
+Laurence :
+La statue de pierre me regarde dans un silence de marbre. Inutile de m'attarder davantage ici.
+
+[arkhamFamily.houseBlocked]
+Laurence :
+Mieux vaut ne pas embêter maman avec ça pour le moment...
+
+
+==============================================================================
+21. Presse du 23 janvier
+==============================================================================
+
+[press.prompts.store]
+Les deux éditions du jour sont au comptoir.
+
+[press.choices.read.gazette]
+Choix affiché :
+Lire La Gazette d'Arkham — 23 janvier 1925.
+
+[press.choices.read.courrier]
+Choix affiché :
+Lire Le Courrier de Miskatonic — 23 janvier 1925.
+
+[press.choices.continue_store]
+Choix affiché :
+Reposer les journaux.
+
+[press.prompts.church]
+Un vendeur propose les journaux du matin devant l'église.
+
+[press.choices.read.gazette]
+Choix affiché :
+Lire La Gazette d'Arkham — 23 janvier 1925.
+
+[press.choices.read.courrier]
+Choix affiché :
+Lire Le Courrier de Miskatonic — 23 janvier 1925.
+
+[press.choices.continue_church]
+Choix affiché :
+Entrer dans l'église.
+
+[press.articles.gazette.4.headline]
+ARKHAM À LA VEILLE DE L'ÉCLIPSE
+
+[press.articles.gazette.4.content]
+À quelques heures de l'éclipse solaire annoncée pour demain matin, l'inquiétude demeure palpable dans plusieurs quartiers de la ville.
+
+Certains commerçants rapportent avoir vendu davantage de provisions qu'à l'ordinaire. Plusieurs familles auraient également décidé de quitter Arkham avant la nuit.
+
+D'autres habitants se réjouissent de pouvoir assister à un phénomène astronomique exceptionnel.
+
+Les autorités rappellent qu'aucune mesure particulière n'a été ordonnée et invitent la population à ne pas céder aux rumeurs.
+
+[press.articles.courrier.4.headline]
+LES ASTRONOMES SE PRÉPARENT À L'OCCULTATION
+
+[press.articles.courrier.4.content]
+Les équipes de l'observatoire de Miskatonic procéderont demain à plusieurs relevés scientifiques durant l'éclipse.
+
+Les chercheurs espèrent notamment étudier les variations de température et de luminosité accompagnant l'occultation solaire.
+
+Malgré les nombreuses rumeurs circulant actuellement dans la région, les responsables de l'observatoire rappellent que les éclipses constituent des phénomènes astronomiques naturels et prévisibles.
+
+Les résultats des observations seront publiés dans notre prochaine édition.
+
+---
+
+[press.comparison.4]
+Journal — après lecture des deux éditions :
+La Gazette décrit la peur des habitants ; le Courrier les préparatifs de l'Observatoire. Les calculs du ciel n'expliquent pas à eux seuls ce qui se passe en ville, et la peur ne permet pas davantage d'en connaître la cause.
+

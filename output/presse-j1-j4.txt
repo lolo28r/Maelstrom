@@ -1,0 +1,120 @@
+﻿MAELSTRÖM — PRESSE DE J1 À J4
+
+Accès : J1, Gazette dans la rue et Courrier au magasin ; J2, deux éditions au magasin ; J3, guichet de la gare ; J4, vendeur devant l’église.
+Une édition devient lue à la fermeture de sa dernière page. Les éditions déjà lues sont conservées dans les documents du journal. Les sujets du magasin sont liés au titre ET au jour ; un article de J1 ne débloque pas la discussion de J2.
+Les articles sont enregistrés comme documents attribués à leurs rédactions. La comparaison porte sur ce que les sources affirment ; elle ne tranche pas la cause des événements et ne donne aucun point.
+Aucune édition de J5 n’est définie. Les articles et le nom du Courrier sont regroupés dans src/locales/city-life.fr.json pour pouvoir être révisés.
+
+======================================================================
+J1 — 20 janvier 1925
+======================================================================
+
+La Gazette d'Arkham
+L'ÉCLIPSE ALIMENTE LES CRAINTES DE LA POPULATION
+
+L'éclipse totale annoncée pour le 24 janvier ne laisse pas Arkham indifférente. Malgré les appels au calme de l'Observatoire de Miskatonic, les rumeurs se multiplient.
+
+Des habitants signalent des rassemblements nocturnes en lisière des bois. Un prédicateur, que ses fidèles appelleraient le Guide, attirerait de nouveaux adeptes à l'approche du phénomène. La police invite les témoins à se faire connaître.
+
+Aucun lien entre ces réunions et l'éclipse n'est établi. Mais cette réserve suffira-t-elle à rassurer les familles ?
+
+Fragment de source : La Gazette rapporte des rumeurs de rassemblements autour d'un prédicateur et les rapproche de l'éclipse, sans établir de lien.
+
+Le Courrier de Miskatonic
+UNE ÉCLIPSE SANS DANGER, ASSURE L'OBSERVATOIRE
+
+L'Observatoire de l'Université Miskatonic rappelle que l'éclipse du 24 janvier résulte du passage de la Lune devant le Soleil. Les calculs ne justifient aucune des prédictions de catastrophe qui circulent actuellement. L'observation du Soleil exige néanmoins les précautions habituelles.
+
+Des lecteurs signalent des animaux agités et des rassemblements d'oiseaux. Faute de relevés précis, il serait prématuré d'y voir un effet du phénomène céleste. Le froid, les déplacements de nourriture et les habitudes locales restent à examiner.
+
+Fragment de source : Le Courrier présente l'éclipse comme un phénomène astronomique prévisible. Il rapporte aussi des comportements animaux encore inexpliqués.
+
+Comparaison archivée après lecture des deux titres :
+La Gazette insiste sur les rumeurs de culte ; le Courrier sur les calculs de l'éclipse. Les deux rapportent des informations encore incomplètes. Leurs articles donnent des pistes, pas la cause des événements.
+
+======================================================================
+J2 — 21 janvier 1925
+======================================================================
+
+La Gazette d'Arkham
+DES RASSEMBLEMENTS CLANDESTINS SIGNALÉS
+
+Plusieurs habitants disent avoir entendu des voix près de lieux de culte après la fermeture. Des groupes auraient également été aperçus sur les routes de l'ouest.
+
+Les témoignages recueillis par notre rédaction ne concordent ni sur leur nombre ni sur leur destination. La police n'a annoncé aucune arrestation.
+
+À trois jours de l'éclipse, le silence entourant ces veillées entretient les soupçons.
+
+Fragment de source : La Gazette évoque des veillées nocturnes à partir de témoignages imprécis. Elle ne donne ni noms ni preuve d'une infraction.
+
+Le Courrier de Miskatonic
+LE GEL NE SUFFIT PAS À EXPLIQUER TOUS LES SIGNALEMENTS
+
+Oiseaux immobiles sur les toits, animaux refusant certaines rues, pousses aperçues malgré la neige : les récits adressés à notre rédaction sont nombreux, mais rarement accompagnés de mesures ou d'échantillons.
+
+Les naturalistes consultés demandent de noter les lieux, les heures et les températures. Ils ne proposent pas encore d'explication commune.
+
+Rien dans les calculs de l'éclipse n'explique à lui seul ces signalements. Il reste à déterminer lesquels correspondent à des observations vérifiables.
+
+Fragment de source : Le Courrier demande des relevés sur les anomalies rapportées et reconnaît ne pas disposer d'une explication commune.
+
+Comparaison archivée après lecture des deux titres :
+La Gazette s'intéresse aux veillées et le Courrier aux signalements naturels. Aucun des deux ne démontre que ces faits sont liés, ni qu'ils sont indépendants.
+
+======================================================================
+J3 — 22 janvier 1925
+======================================================================
+
+La Gazette d'Arkham
+DES FAMILLES DISENT ÊTRE SANS NOUVELLES
+
+Deux familles ont indiqué à notre rédaction qu'un proche ne leur avait pas donné de nouvelles depuis plusieurs jours. L'une évoque un départ volontaire, l'autre affirme ne connaître aucune destination.
+
+Ces récits alimentent les inquiétudes autour des réunions dans les bois. Aucun élément communiqué à ce jour ne permet toutefois de les relier.
+
+Nous invitons les personnes concernées à contacter leurs familles plutôt qu'à laisser prospérer les rumeurs.
+
+Fragment de source : La Gazette rapproche des absences signalées et des réunions dans les bois, tout en reconnaissant ne disposer d'aucun lien établi.
+
+Le Courrier de Miskatonic
+LES ACTIVITÉS FORESTIÈRES PERTURBÉES
+
+Des livraisons de bois ont été retardées sur les routes de l'ouest. Le gel rend plusieurs pistes difficiles, et certains chantiers auraient suspendu leurs coupes.
+
+Des ouvriers auraient aussi signalé des arbres malades et des animaux retrouvés morts. Aucune inspection complète n'a encore permis d'en déterminer la cause.
+
+L'état des chemins explique une partie des retards ; il ne suffit pas à trancher les autres récits. Notre rédaction attend les observations des équipes sur place.
+
+Fragment de source : Le Courrier rapporte une interruption partielle des travaux forestiers. Il distingue les difficultés d'accès des causes encore inconnues des autres signalements.
+
+Comparaison archivée après lecture des deux titres :
+La Gazette rapproche des absences et des réunions ; le Courrier décrit des chantiers perturbés. Ces articles ne prouvent pas que les mêmes événements expliquent tout.
+
+======================================================================
+J4 — 23 janvier 1925
+======================================================================
+
+La Gazette d'Arkham
+ARKHAM RETIENT SON SOUFFLE À LA VEILLE DE L'ÉCLIPSE
+
+Rideaux fermés, trajets annulés, provisions achetées en avance : plusieurs commerçants décrivent une clientèle inquiète. D'autres habitants préparent au contraire une sortie pour observer le ciel.
+
+Les autorités demandent de ne pas suivre les mots d'ordre anonymes qui circulent en ville. Aucun danger particulier lié aux rassemblements n'a été officiellement confirmé.
+
+Demain, le Soleil disparaîtra quelques instants. À Arkham, les craintes ont déjà gagné du terrain.
+
+Fragment de source : La Gazette décrit les inquiétudes des habitants avant l'éclipse. Son article ne confirme aucun danger précis.
+
+Le Courrier de Miskatonic
+L'OBSERVATOIRE ACHÈVE SES PRÉPARATIFS
+
+Les équipes de Miskatonic vérifient leurs instruments avant l'éclipse de demain. Des relevés de température et de luminosité accompagneront les observations astronomiques, sous réserve d'un ciel suffisamment dégagé.
+
+Les responsables maintiennent que le phénomène céleste est prévisible. Ils reconnaissent en revanche que les signalements inhabituels reçus cette semaine ne constituent pas encore une série de données exploitable.
+
+Le Courrier publiera les résultats des mesures lorsqu'ils seront disponibles. En attendant, aucune conclusion générale ne peut être tirée de ces seuls témoignages.
+
+Fragment de source : Le Courrier décrit les préparatifs de l'Observatoire. Ses prévisions astronomiques ne résolvent pas les autres événements rapportés en ville.
+
+Comparaison archivée après lecture des deux titres :
+La Gazette décrit la peur des habitants ; le Courrier les préparatifs de l'Observatoire. Les calculs du ciel n'expliquent pas à eux seuls ce qui se passe en ville, et la peur ne permet pas davantage d'en connaître la cause.

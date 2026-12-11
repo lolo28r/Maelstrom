@@ -52,6 +52,7 @@ export interface ChoiceOption {
 
 export interface NarrativeDialogState {
     textKey: string;
+    titleKey?: string;
     type?: 'bottom' | 'center';
     speaker?: string;
     choices?: ChoiceOption[];
@@ -64,6 +65,7 @@ export interface NarrativeDialogState {
 export interface ActiveDocumentState {
     title: string;
     content: string;
+    onRead?: () => void;
     onClose?: () => void;
 }
 

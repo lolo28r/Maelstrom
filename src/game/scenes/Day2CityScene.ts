@@ -4,6 +4,7 @@ import { getMusicVolume } from '../../audio/audioMix';
 import { useGameStore, type ChoiceOption } from '../../store/useGameStore';
 import { HotspotZone } from '../helper/HotSpotZone';
 import i18n from '../../i18n';
+import { pressShopChoices, handlePressShopChoice } from '../helper/Newspapers';
 import { localizedDialogue } from '../../utils/localizedDialogue';
 import { createSceneNavigationButton } from '../helper/SceneNavigationButton';
 
@@ -23,6 +24,7 @@ export class Day2CityScene extends Phaser.Scene {
     private graveyardMusic?: Phaser.Sound.BaseSound;
 
     private outdoorAudio?: CityOutdoorAudio;
+    private familyTransitioning = false;
 
     constructor() {
         super({ key: 'Day2CityScene' });
@@ -51,7 +53,8 @@ export class Day2CityScene extends Phaser.Scene {
         this.load.audio('day2GraveyardMusic', `${base}assets/graveYardOst.mp3`);
     }
 
-    create() {
+    create(data: {entry?: 'TABAC' | 'CARREFOUR'} = {}) {
+        this.familyTransitioning = false;
         this.outdoorAudio = new CityOutdoorAudio(this);
         this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
             this.outdoorAudio?.destroy();
@@ -73,7 +76,19 @@ export class Day2CityScene extends Phaser.Scene {
             this.churchMusic = undefined;
             this.graveyardMusic = undefined;
         });
-        this.enterCarrefour();
+        if (data.entry === 'TABAC') this.enterTobacco();
+        else this.enterCarrefour();
+    }
+
+    private enterFamilySquare() {
+        if (this.familyTransitioning) return;
+        this.familyTransitioning = true;
+        this.clearInteractive();
+        this.sound.getAllPlaying().forEach(sound => this.tweens.add({targets:sound,volume:0,duration:600}));
+        this.cameras.main.once(Phaser.Cameras.Scene2D.Events.FADE_OUT_COMPLETE, () => {
+            this.scene.start('ArkhamFamilyScene', {day:2});
+        });
+        this.cameras.main.fadeOut(650,0,0,0);
     }
 
     private showBackground(key: string) {
@@ -176,7 +191,7 @@ export class Day2CityScene extends Phaser.Scene {
             store.setScene('AsylumScene');
             this.scene.start('AsylumScene');
         } });
-        this.addHotspot({ scene: this, x: 1040, y: 370, width: 260, height: 420, type: 'path', actionLabel: i18n.t('story.city2.actions.district'), onClick: () => this.enterTobacco() });
+        this.addHotspot({ scene: this, x: 1040, y: 370, width: 260, height: 420, type: 'path', actionLabel: i18n.t('arkhamFamily.actions.square'), onClick: () => this.enterFamilySquare() });
         this.addHotspot({ scene: this, x: 150, y: 390, width: 240, height: 410, type: 'path', actionLabel: i18n.t('story.city2.actions.library'), onClick: () => {
             store.startDialogue({ text: i18n.t('story.city2.libraryDelay') });
         } });
@@ -190,7 +205,7 @@ export class Day2CityScene extends Phaser.Scene {
         this.showBackground('day2Tabac');
         this.addHotspot({ scene: this, x: 320, y: 430, width: 340, height: 450, type: 'path', actionLabel: i18n.t('story.city2.actions.store'), onClick: () => this.enterGeneralStore() });
         this.addHotspot({ scene: this, x: 1040, y: 340, width: 230, height: 360, type: 'path', actionLabel: i18n.t('story.city2.actions.churchWay'), onClick: () => this.enterChurchExterior() });
-        this.addBack(() => this.enterCarrefour());
+        this.addBack(() => this.enterFamilySquare());
     }
 
     private enterGeneralStore() {
@@ -226,6 +241,7 @@ export class Day2CityScene extends Phaser.Scene {
             ...(!asked.includes('shopkeeper_time') ? [{ id: 'day2_shop_time', text: i18n.t('story.city2.shopChoices.time'), consequences: {} }] : []),
             ...(!asked.includes('shopkeeper_noise') ? [{ id: 'day2_shop_noise', text: i18n.t('story.city2.shopChoices.noise'), consequences: {} }] : []),
             ...(!asked.includes('shopkeeper_people') ? [{ id: 'day2_shop_people', text: i18n.t('story.city2.shopChoices.people'), consequences: {} }] : []),
+            { id: 'day2_shop_press', text: i18n.t('press.choices.pressTopic'), consequences: {} },
             { id: 'day2_shop_leave', text: i18n.t('story.city2.shopChoices.leave'), consequences: {} },
         ];
         store.setDialog({
@@ -236,6 +252,7 @@ export class Day2CityScene extends Phaser.Scene {
             choices: choices,
             onComplete: (choiceId) => {
                 if (!choiceId || choiceId === 'day2_shop_leave') return;
+                if (choiceId === 'day2_shop_press') { this.offerShopPress(); return; }
                 const discoveryId = choiceId === 'day2_shop_time'
                     ? 'shopkeeper_time'
                     : choiceId === 'day2_shop_noise'
@@ -263,6 +280,14 @@ export class Day2CityScene extends Phaser.Scene {
                 } });
             },
         });
+    }
+
+    private offerShopPress() {
+        useGameStore.getState().setDialog({textKey:'press.prompts.shop',speaker:i18n.t('characters.shopkeeper'),type:'bottom',
+            choices:[...pressShopChoices(2),{id:'day2_press_back',text:i18n.t('press.choices.back'),consequences:{}}],
+            onComplete:id=>{
+                if(!handlePressShopChoice(id,2,()=>this.offerShopPress()))this.showShopkeeperMenu();
+            }});
     }
 
     private enterChurchExterior() {
@@ -397,7 +422,7 @@ export class Day2CityScene extends Phaser.Scene {
         if (!asked.includes('faith')) {
             const strongDoubt = ['theme_2_creation_souffrance', 'theme_3_origine_dieu', 'act1_church_critical']
                 .some((id) => store.hasMadeChoice(id));
-            const faithful = ['act1_church_pray_yes', 'act1_church_accept_faith']
+            const faithful = ['act1_church_pray_yes', 'act1_church_accept_faith', 'act1_church_remain_uncertain']
                 .some((id) => store.hasMadeChoice(id));
             choices.push({
                 id: 'day2_thomas_faith',
@@ -457,7 +482,7 @@ export class Day2CityScene extends Phaser.Scene {
         this.markThomasTopic('faith');
         const strongDoubt = ['theme_2_creation_souffrance', 'theme_3_origine_dieu', 'act1_church_critical']
             .some((id) => store.hasMadeChoice(id));
-        const faithful = ['act1_church_pray_yes', 'act1_church_accept_faith']
+        const faithful = ['act1_church_pray_yes', 'act1_church_accept_faith', 'act1_church_remain_uncertain']
             .some((id) => store.hasMadeChoice(id));
         const laurenceLine = strongDoubt
             ? i18n.t('story.city2.faith.doubt')

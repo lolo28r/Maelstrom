@@ -1,0 +1,491 @@
+﻿MAELSTRÖM — PROLOGUE ALLÉGÉ : PARCOURS ET TEXTES ACTUELS
+Relevé du 8 décembre 2026 après allègement des dialogues et retrait des boutons ajoutés. Lecture du code et des fichiers de langue, sans documentation narrative.
+Dialogues reproduits sans réécriture. Les branches sont des possibilités : elles ne sont pas toutes jouées dans une seule partie.
+
+PARCOURS
+Jardin → salon → mère / père (exploration libre) → lavage des mains → prévenir le père → retour à la mère → repas dialogué → télescope libre → mère → famille / main / ciel (exploration libre) → coucher → introduction cosmique.
+Le repas reste dialogué conformément à la demande : la partie « repas interactif » n’a pas été ajoutée.
+
+SOUVENIRS ET SAUVEGARDE
+Sont enregistrés : observations du jardin, grenouille observée ou poursuivie, lavage des mains, sujets du père, demande d’apprendre, réponse concernant le dîner, régions du ciel, questions choisies, nom de constellation, échanges familiaux et dernier choix. Les anciens champs de sauvegarde sont conservés pour compatibilité, même si les interactions correspondantes ont été retirées.
+Aucun point, orientation morale ou profil n’est affiché. Les jauges ne sont pas révélées ni modifiées. Les choix ne sont pas encore réutilisés en J1–J4. Les anciennes sauvegardes reçoivent des valeurs neutres pour les nouveaux champs. Passer le prologue laisse des souvenirs neutres.
+
+AMBIANCE
+Visuels conservés, About Town.mp3 continu et ambiances existantes conservées. Pas de nouvel asset, présage ou effet horrifique. Aucun enregistrement adapté à l’eau courante n’est disponible : le lavage utilise un bref fondu et une pause sans nouveau bruitage.
+
+SOMMAIRE
+1. Ouverture et jardin
+2. Salon
+3. Mère : journée et lavage des mains
+4. Bureau du père
+5. Retour auprès de la mère
+6. Repas dialogué conservé
+7. Télescope : présentation et conversations facultatives
+8. Télescope : cinq observations et constellation
+9. La mère rejoint la famille
+10. Famille sous les étoiles
+11. La main de la mère
+12. Le ciel avec papa
+13. Coucher et transition
+14. Libellés et options communes
+
+==============================================================================
+1. OUVERTURE ET JARDIN
+==============================================================================
+
+La mère appelle Laurence depuis le noir, puis le jardin apparaît progressivement. Aucun menu de réponse à cet appel. Les fleurs et l’arbre donnent une observation courte, sans choix. La grenouille conserve deux actions : essayer de l’attraper ou la regarder sauter.
+
+[prologue.dialogue.opening]
+Maman : Laurence !
+
+[prologue.prompts.opening]
+Il est temps de rentrer !
+
+[prologue.choices.catch]
+Essayer de l'attraper.
+
+[prologue.choices.watch]
+La regarder sauter.
+
+[prologue.observations.flowers]
+Maman les a plantées au printemps.
+
+[prologue.observations.tree]
+La première branche est encore trop haute pour moi.
+
+[prologue.observations.frog]
+Une petite grenouille !
+
+[prologue.observations.frog_catch]
+Ah ! Elle s'est sauvée !
+
+[prologue.observations.frog_watch]
+Elle arrive à sauter drôlement loin.
+
+==============================================================================
+2. SALON
+==============================================================================
+
+Navigation habituelle entre jardin, mère et père. Horloge, fauteuil et commode : une seule phrase par observation. L’action de s’asseoir et son bouton ont été supprimés.
+
+[prologue.observations.clock]
+Elle fait beaucoup de bruit.
+
+[prologue.observations.chair]
+Papa s'endort parfois ici.
+
+[prologue.observations.drawers]
+Maman garde plein de choses dans ces tiroirs.
+
+==============================================================================
+3. MÈRE : JOURNÉE ET LAVAGE DES MAINS
+==============================================================================
+
+Si Laurence a rencontré la grenouille, un court échange en tient compte. La mère lui demande de se laver les mains, puis le fondu de lavage se lance directement. Aucun menu de réponses sur ses mains ni bouton de lavage ou d’aide. La demande de prévenir le père suit.
+
+[prologue.dialogue.day_frog_catch]
+Laurence : J'ai vu une grenouille !
+Maman : Tu l'as laissée dehors, j'espère ?
+Laurence : Elle s'est sauvée !
+
+[prologue.dialogue.day_frog_watch]
+Laurence : J'ai vu une grenouille !
+Maman : Tu l'as laissée dehors, j'espère ?
+Laurence : Oui, je l'ai juste regardée.
+
+[prologue.dialogue.motherRequest]
+Maman : Il est dans son bureau. Le dîner est presque prêt.
+
+[prologue.prompts.wash]
+Va te laver les mains, puis va chercher ton père.
+
+==============================================================================
+4. BUREAU DU PÈRE
+==============================================================================
+
+Avant la demande du dîner : « Tu fais quoi ? » et la sortie seulement. Le métier du père débloque la question sur ses sources, qui débloque ensuite la demande d’apprendre. Les suites sont proposées directement sous la dernière réponse du père, sans répéter la réplique. Prévenir le père reste accessible dès la demande de la mère, sans exiger les sujets facultatifs.
+
+[prologue.dialogue.notify_joke]
+Papa : Elle commence à bien me connaître.
+
+[prologue.dialogue.father_work]
+Papa : J'étudie des gens qui ont vécu il y a très longtemps.
+Laurence : Avant grand-père ?
+Papa : Bien avant grand-père.
+
+[prologue.dialogue.father_sources]
+Papa : Ils nous ont laissé des livres, des lettres et des objets.
+Papa : Il faut apprendre à les lire.
+
+[prologue.dialogue.sources_learn]
+Papa : Bien sûr. Quand tu voudras.
+
+[prologue.prompts.father]
+Papa ?
+
+[prologue.prompts.notifyFather]
+Très bien. Une petite minute.
+
+[prologue.choices.notifyFather]
+Papa, le dîner est prêt.
+
+[prologue.choices.notify_joke]
+Maman dit que ça veut dire une demi-heure.
+
+[prologue.choices.father_work]
+Tu fais quoi ?
+
+[prologue.choices.father_sources]
+Comment tu sais ce qu'ils faisaient ?
+
+[prologue.choices.returnMother]
+Retourner voir maman.
+
+[prologue.choices.learn]
+Tu m'apprendras ?
+
+[prologue.observations.fatherBooks]
+Il y a des mots que je ne connais pas.
+
+[prologue.observations.papers]
+Papa écrit vraiment tout petit.
+
+[prologue.observations.globe]
+Il y a tellement de pays...
+
+[prologue.fatherEarly]
+Bonjour, Laurence.
+
+==============================================================================
+5. RETOUR AUPRÈS DE LA MÈRE
+==============================================================================
+
+Si le père n’est pas prévenu : rappel. Sinon : invitation à s’asseoir et passage au repas. Les trois réponses équivalentes sur son arrivée ont été supprimées.
+
+[prologue.motherReminder]
+Tu as oublié ton père ?
+
+[prologue.motherReady]
+Allez, viens t'asseoir.
+
+==============================================================================
+6. REPAS DIALOGUÉ CONSERVÉ
+==============================================================================
+
+Repas linéaire de six répliques consacré à la surprise du père. Le récit du jardin n’est plus répété à table. Aucun repas interactif.
+
+[prologue.dialogue.dinner]
+Papa : Tu te souviens de ta question sur les étoiles ?
+Laurence : Si on pouvait les voir de plus près ?
+Papa : Oui. J'ai une surprise pour toi dehors.
+Laurence : On peut y aller maintenant ?
+Maman : Termine ton assiette.
+Papa : Je t'attendrai dehors.
+
+==============================================================================
+7. TÉLESCOPE : PRÉSENTATION ET CONVERSATIONS FACULTATIVES
+==============================================================================
+
+Présentation de trois répliques. Une seule question facultative au père : à qui appartient le télescope. Les questions redondantes sur sa portée et son usage ont été supprimées. L’instrument et le père se sélectionnent directement dans l’image ; un passage en bas du décor permet de rejoindre maman. Aucun bouton ajouté à droite.
+
+[prologue.dialogue.telescope]
+Papa : Ah, te voilà !
+Laurence : C'est quoi ?
+Papa : Un télescope. Viens voir.
+
+[prologue.dialogue.scope_owner]
+Papa : Un collègue me l'a prêté pour quelques jours.
+
+[prologue.choices.scope_owner]
+Il est à toi ?
+
+[prologue.telescopeReminder]
+Tu veux me demander quelque chose ?
+
+[prologue.controls]
+Glisse pour regarder autour de toi. Molette ou boutons + / − pour rapprocher. Sur écran tactile, écarte deux doigts. Échap pour quitter.
+
+==============================================================================
+8. TÉLESCOPE : CINQ OBSERVATIONS ET CONSTELLATION
+==============================================================================
+
+Cinq régions conservées, mêmes commandes et temps d’observation. Lune : cratères, puis possibilité d’y aller. Étoile brillante : distance, puis lumière du passé. Groupe : donner un nom, Grenouille ou Grand Bateau. Région dense : réponse courte sans menu. Région sombre : limites de la vue, puis recherche. Aucun départ automatique ; on peut partir sans observation.
+
+[prologue.dialogue.moon_craters]
+Papa : Ce sont des cratères. Des rochers sont venus s'écraser dessus.
+
+[prologue.dialogue.moon_visit]
+Papa : Peut-être. Qui sait ?
+Laurence : Moi, j'aimerais bien.
+Papa : Tu me raconteras tout.
+
+[prologue.dialogue.bright_far]
+Papa : Très loin. Sa lumière a peut-être voyagé pendant des années jusqu'à nous.
+
+[prologue.dialogue.bright_past]
+Papa : En quelque sorte, oui.
+
+[prologue.dialogue.name_frog]
+Papa : Une grenouille dans les étoiles ? Pourquoi pas !
+
+[prologue.dialogue.name_boat]
+Papa : Il a de la place pour naviguer, là-haut.
+
+[prologue.dialogue.dense_all]
+Papa : Non. Seulement une toute petite partie.
+
+[prologue.dialogue.dark_hidden]
+Papa : Peut-être. Nos yeux ne peuvent pas tout voir.
+
+[prologue.dialogue.dark_find]
+Papa : On continue de chercher.
+
+[prologue.prompts.constellation]
+Bien sûr. Comment veux-tu l'appeler ?
+
+[prologue.choices.keepLooking]
+Continuer à regarder.
+
+[prologue.choices.moon_craters]
+Pourquoi elle a des trous ?
+
+[prologue.choices.moon_visit]
+On pourra aller dessus un jour ?
+
+[prologue.choices.bright_far]
+Elle est loin ?
+
+[prologue.choices.bright_past]
+Alors je regarde le passé ?
+
+[prologue.choices.group_name]
+Je peux lui donner un nom ?
+
+[prologue.choices.dark_hidden]
+Il y a peut-être des étoiles cachées ?
+
+[prologue.choices.dark_find]
+Comment on fait pour savoir ce qu'il y a ?
+
+[prologue.observations.moon]
+Papa ! Je vois la Lune !
+
+[prologue.observations.bright]
+Celle-là brille beaucoup !
+
+[prologue.observations.group]
+On dirait un dessin.
+
+[prologue.observations.dense]
+Il y en a tellement...
+
+[prologue.observations.dark]
+Là, il n'y a rien.
+
+[prologue.constellations.frog]
+La Grenouille
+
+[prologue.constellations.boat]
+Le Grand Bateau
+
+[prologue.constellations.house]
+La Maison
+
+==============================================================================
+9. LA MÈRE REJOINT LA FAMILLE
+==============================================================================
+
+Court échange automatique sur l’image du ciel. Il reprend le nom de constellation ou la Lune si ces observations ont été vécues ; sinon la mère demande simplement à s’asseoir. Le grand menu d’arrivée a été supprimé.
+
+[prologue.dialogue.arrival_moon]
+Laurence : Maman, j'ai vu la Lune !
+Maman : Tu me montreras. Je peux m'asseoir avec vous ?
+
+[prologue.dialogue.arrival_constellation]
+Laurence : J'ai inventé une constellation !
+Maman : Comment elle s'appelle ?
+
+[prologue.dialogue.arrival_join]
+Maman : Je peux m'asseoir avec vous ?
+Laurence : Oui, maman !
+
+[prologue.dialogue.arrival_show]
+Maman : Tu me la montreras.
+
+==============================================================================
+10. FAMILLE SOUS LES ÉTOILES
+==============================================================================
+
+Cliquer sur le père : Soleil, puis seulement après sa réponse la question de la vie ailleurs. Cliquer sur la mère : plan de sa main. Cliquer sur le ciel : questions sur l’origine. Le passage au bas de l’image permet de rentrer. Aucun bouton de conversation, de silence ou de retour à la maison superposé au décor.
+
+[prologue.dialogue.family_sun]
+Papa : Oui. C'est simplement celle qui est la plus proche de nous.
+Laurence : Alors les autres sont aussi grosses ?
+Papa : Certaines sont encore plus grandes.
+
+[prologue.dialogue.family_others]
+Papa : Nous ne le savons pas encore.
+Maman : Il y a peut-être des enfants qui regardent leurs étoiles, eux aussi.
+
+[prologue.prompts.family]
+Je pourrais rester ici encore longtemps.
+
+[prologue.choices.family_sun]
+Le Soleil, c'est une étoile aussi ?
+
+[prologue.choices.family_others]
+Il y a des gens ailleurs ?
+
+==============================================================================
+11. LA MAIN DE LA MÈRE
+==============================================================================
+
+Cliquer sur la main permet de demander si Dieu a créé les étoiles. Sa réponse débloque la question de leur nombre. Les choix affectueux et de silence ajoutés ont été retirés. Seul le retour habituel reste affiché.
+
+[prologue.dialogue.hand_god]
+Maman : C'est ce que je crois, oui.
+Laurence : Même celles qu'on ne peut pas voir ?
+Maman : Même celles-là.
+
+[prologue.dialogue.hand_many]
+Maman : Je ne sais pas, mon cœur.
+Maman : Peut-être qu'on n'est pas obligés de tout comprendre pour trouver ça beau.
+
+[prologue.prompts.hand]
+La main de maman est chaude.
+
+[prologue.choices.hand_god]
+Maman, tu crois que Dieu a fait les étoiles ?
+
+[prologue.choices.hand_many]
+Pourquoi il y en a autant ?
+
+==============================================================================
+12. LE CIEL AVEC PAPA
+==============================================================================
+
+Cliquer sur le ciel permet de demander si les étoiles ont toujours existé. Cette réponse mène à ce qui les précédait, puis à « Même toi ? ». Les questions annexes et les choix de contemplation ont été retirés. Retour habituel vers la famille.
+
+[prologue.dialogue.sky_always]
+Papa : Non, je ne pense pas. Elles doivent bien naître un jour.
+
+[prologue.dialogue.sky_before]
+Papa : Je ne sais pas.
+
+[prologue.dialogue.before_evenYou]
+Papa : Même moi.
+
+[prologue.prompts.sky]
+Je regarde le ciel avec papa.
+
+[prologue.choices.sky_always]
+Les étoiles ont toujours été là ?
+
+[prologue.choices.sky_before]
+Et avant les étoiles, il y avait quoi ?
+
+[prologue.choices.before_evenYou]
+Même toi ?
+
+==============================================================================
+13. COUCHER ET TRANSITION
+==============================================================================
+
+Deux dernières réponses possibles : demander à rester ou demander à revenir demain. Les deux répliques finales du père sont conservées. Puis dernier plan 5 secondes, fondu au noir 4,5 secondes, extinction audio 6 secondes et maintien au noir. Introduction cosmique inchangée.
+
+[prologue.dialogue.ending_more]
+Maman : Tu vas t'endormir dans l'herbe.
+
+[prologue.dialogue.ending_tomorrow]
+Maman : Bien sûr, mon cœur.
+
+[prologue.dialogue.ending]
+Papa : Ne t'en fais pas, Laurence.
+Papa : Les étoiles seront encore là demain.
+
+[prologue.prompts.ending]
+Allez, Laurence. Il est temps d'aller dormir.
+
+[prologue.choices.ending_more]
+Encore un peu...
+
+[prologue.choices.ending_tomorrow]
+On reviendra demain ?
+
+==============================================================================
+14. LIBELLÉS ET OPTIONS COMMUNES
+==============================================================================
+
+Libellés des zones cliquables et noms des personnages. Les commandes de retour et de télescope déjà présentes sont conservées ; les nouvelles piles de boutons ont été supprimées.
+
+[prologue.speakers.mother]
+Maman
+
+[prologue.speakers.father]
+Papa
+
+[prologue.speakers.laurence]
+Laurence
+
+[prologue.choices.leave]
+En rester là.
+
+[prologue.actions.enter]
+Rentrer à la maison
+
+[prologue.actions.mother]
+Rejoindre maman
+
+[prologue.actions.father]
+Rejoindre papa
+
+[prologue.actions.talkMother]
+Parler à maman
+
+[prologue.actions.talkFather]
+Parler à papa
+
+[prologue.actions.flowers]
+Regarder les fleurs
+
+[prologue.actions.tree]
+Regarder l’arbre
+
+[prologue.actions.frog]
+Regarder dans l’herbe
+
+[prologue.actions.clock]
+Regarder l’horloge
+
+[prologue.actions.chair]
+Regarder le fauteuil
+
+[prologue.actions.drawers]
+Regarder la commode
+
+[prologue.actions.books]
+Regarder les livres
+
+[prologue.actions.globe]
+Regarder le globe
+
+[prologue.actions.papers]
+Regarder les papiers
+
+[prologue.actions.telescope]
+Regarder dans le télescope
+
+[prologue.actions.finishObservation]
+Rejoindre maman
+
+[prologue.actions.skip]
+Passer le prologue
+
+[prologue.actions.takeHand]
+Prendre la main de maman
+
+[prologue.actions.skyQuestions]
+Poser une question à papa
+
+[prologue.actions.goHome]
+Rentrer à la maison

@@ -4,7 +4,10 @@ import { getMusicVolume, getSfxVolume } from '../../audio/audioMix';
 import { useGameStore, ChoiceOption } from '../../store/useGameStore';
 import { HotspotZone } from '../helper/HotSpotZone';
 import i18n from '../../i18n';
+import { openNewspaper, offerNewspapers, pressShopChoices, handlePressShopChoice } from '../helper/Newspapers';
 import { createSceneNavigationButton } from '../helper/SceneNavigationButton';
+import { localizedDialogue } from '../../utils/localizedDialogue';
+import { day4ThomasGate } from '../helper/day4Progression';
 
 type CityLocation = 'CARREFOUR' | 'JOURNAL_STREET' | 'PORTE_LIB' | 'ENTREE_LIB' | 'SALON' | 'TABAC' | 'TABAC_INT' | 'EGLISE_EXT' | 'EGLISE_INT' | 'CHAPELLE' | 'SEPULCRE';
 
@@ -25,10 +28,14 @@ export class CityExplorerScene extends Phaser.Scene {
     private currentLocation: CityLocation = 'CARREFOUR';
 
     private outdoorAudio?: CityOutdoorAudio;
+    private familyTransitioning = false;
+    private day4AbsenceInProgress = false;
 
-    constructor() {
-        super({ key: 'CityExplorerScene' });
+    constructor(key = 'CityExplorerScene') {
+        super({ key });
     }
+
+    private get isDay4() { return this.scene.key === 'Day4CityScene'; }
 
     preload() {
         CityOutdoorAudio.preload(this);
@@ -53,13 +60,21 @@ export class CityExplorerScene extends Phaser.Scene {
         this.load.audio('ostStore', `${baseUrl}assets/ostStore.mp3`);
     }
 
-    create() {
+    create(data: {entry?: CityLocation} = {}) {
+        this.familyTransitioning = false;
+        this.day4AbsenceInProgress = false;
         this.outdoorAudio = new CityOutdoorAudio(this);
         this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
             this.outdoorAudio?.destroy();
             this.outdoorAudio = undefined;
         });
-        useGameStore.getState().setScene('CityExplorerScene');
+        const store = useGameStore.getState();
+        store.setScene(this.scene.key);
+        if (this.isDay4) {
+            store.setCurrentDate(i18n.t('story.day4Thomas.date'));
+            this.hasVisitedChurch = true;
+            this.hasSeenStatue = true;
+        }
         this.cameras.main.setBackgroundColor('#000000');
         this.cameras.main.fadeIn(1000, 0, 0, 0);
 
@@ -71,7 +86,31 @@ export class CityExplorerScene extends Phaser.Scene {
             this.clearSceneElements();
         });
 
-        this.enterCarrefour();
+        const entry = data.entry ?? (this.isDay4 ? store.day4WardProgress.cityLocation : undefined);
+        if (this.isDay4) {
+            const entries: Record<CityLocation, () => void> = {
+                CARREFOUR: () => this.enterCarrefour(), JOURNAL_STREET: () => this.enterJournalStreet(),
+                PORTE_LIB: () => this.enterLibraryDoor(), ENTREE_LIB: () => this.enterLibraryInterior(),
+                SALON: () => this.enterLibrarySalon(), TABAC: () => this.enterTobacco(),
+                TABAC_INT: () => this.enterGeneralStore(), EGLISE_EXT: () => this.enterChurchExterior(),
+                EGLISE_INT: () => this.enterChurchInterior(), CHAPELLE: () => this.enterChapel(),
+                SEPULCRE: () => this.enterChurchInterior(),
+            };
+            (entries[entry as CityLocation] ?? entries.CARREFOUR)();
+        }
+        else if (entry === 'TABAC') this.enterTobacco();
+        else this.enterCarrefour();
+    }
+
+    private enterFamilySquare() {
+        if (this.familyTransitioning) return;
+        this.familyTransitioning = true;
+        this.clearSceneElements();
+        this.sound.getAllPlaying().forEach(sound => this.tweens.add({targets:sound,volume:0,duration:600}));
+        this.cameras.main.once(Phaser.Cameras.Scene2D.Events.FADE_OUT_COMPLETE, () => {
+            this.scene.start('ArkhamFamilyScene', {day:this.isDay4 ? 4 : 1});
+        });
+        this.cameras.main.fadeOut(650,0,0,0);
     }
 
     private clearSceneElements() {
@@ -130,6 +169,11 @@ export class CityExplorerScene extends Phaser.Scene {
     }
 
     private addHotspot(config: ConstructorParameters<typeof HotspotZone>[0]) {
+        if (this.isDay4) {
+            const store = useGameStore.getState();
+            store.updateDay4WardProgress({cityLocation:this.currentLocation});
+            store.saveGame();
+        }
         const hotspot = new HotspotZone(config);
         this.activeHotspots.push(hotspot);
         return hotspot;
@@ -155,7 +199,7 @@ export class CityExplorerScene extends Phaser.Scene {
         const progress = useGameStore.getState().act1Progress;
         const completedLeads = [progress?.priestEncountered, progress?.listenedToDispute, progress?.metMrBell]
             .filter(Boolean).length;
-        const isCityComplete = completedLeads >= 2;
+        const isCityComplete = !this.isDay4 && completedLeads >= 2;
 
         // Hotspot : Route de l'Asile
         this.addHotspot({
@@ -168,7 +212,7 @@ export class CityExplorerScene extends Phaser.Scene {
         this.addHotspot({
             scene: this, x: width * 0.82, y: height * 0.5, width: 220, height: 380,
             type: 'path', actionLabel: "S'engager dans la rue à droite",
-            onClick: () => this.enterTobacco()
+            onClick: () => this.enterFamilySquare()
         });
 
         // Hotspot : Rue à gauche (Journal / Bibliothèque)
@@ -177,6 +221,18 @@ export class CityExplorerScene extends Phaser.Scene {
             type: 'path', actionLabel: "S'engager dans la rue à gauche",
             onClick: () => this.enterJournalStreet()
         });
+
+        if(this.isDay4)this.addHotspot({scene:this,x:width*.5,y:height*.84,width:260,height:100,
+            type:'path',actionLabel:i18n.t('day4.actions.cafe'),onClick:()=>{
+                const state=useGameStore.getState();
+                if(!state.day4Progress.day4LearnedThomasAbsent){
+                    state.setDialog({textKey:'day4.gates.churchFirst',type:'bottom'});return;
+                }
+                this.clearSceneElements();
+                this.cameras.main.fadeOut(650,0,0,0);
+                this.cameras.main.once(Phaser.Cameras.Scene2D.Events.FADE_OUT_COMPLETE,
+                    ()=>this.scene.start('Day4CafeScene'));
+            }});
 
         // SI LES 3 TÂCHES SONT FAITES : Ajout de la condition de retour vers NightmareScene
         if (isCityComplete) {
@@ -233,6 +289,9 @@ export class CityExplorerScene extends Phaser.Scene {
     // 2. BRANCHE GAUCHE : RUE & LIBRAIRIE
     // ==========================================
     private enterJournalStreet() {
+        if(this.isDay4&&!useGameStore.getState().day4Progress.day4CanPursueLeads){
+            useGameStore.getState().setDialog({textKey:useGameStore.getState().day4Progress.day4LearnedThomasAbsent?'day4.gates.cafeFirst':'day4.gates.churchFirst',type:'bottom'});return;
+        }
         this.stopChurchMusic();
         this.stopStoreMusic();
         this.stopSalonMusic();
@@ -244,33 +303,15 @@ export class CityExplorerScene extends Phaser.Scene {
         if (this.currentBg) this.currentBg.destroy();
         this.currentBg = this.add.image(width / 2, height / 2, 'journal').setDisplaySize(width, height);
 
-        const journalHotspot = this.addHotspot({
+        this.addHotspot({
             scene: this, x: width * 0.42, y: height * 0.92, width: 180, height: 90,
             type: 'inspect', actionLabel: "Examiner le journal",
             onClick: () => {
-                const store = useGameStore.getState();
-
-                const title = i18n.t('act1_city.newspaper_eclipse.title');
-                const content = i18n.t('act1_city.newspaper_eclipse.content');
-                const timestamp = i18n.t('act1_city.newspaper_eclipse.timestamp');
-                const noteTitle = i18n.t('act1_city.newspaper_eclipse.note_title');
-                const noteContent = i18n.t('act1_city.newspaper_eclipse.note_content');
-
-                store.addArchivedDocument('gazette_eclipse_1925', title, content, timestamp);
-                store.addJournalNote(noteTitle, noteContent, timestamp);
-
-                store.openDocument({
-                    title: title,
-                    content: content
-                });
-
-                journalHotspot.destroy();
-                this.clearSceneElements();
-                this.enterJournalStreet();
+                openNewspaper('gazette', this.isDay4 ? 4 : 1);
             }
         });
 
-        this.addHotspot({
+        if (!this.isDay4) this.addHotspot({
             scene: this, x: 462, y: 459, width: 40, height: 250,
             type: 'inspect', actionLabel: "Écouter aux portes",
             onClick: () => {
@@ -436,6 +477,7 @@ export class CityExplorerScene extends Phaser.Scene {
             type: 'inspect',
             actionLabel: "Parler au bibliothécaire",
             onClick: () => {
+                if (this.isDay4) { this.enterLibrarySalon(); return; }
                 const store = useGameStore.getState();
 
                 // Dès qu'on lui parle, on remet le compteur de spam à zéro
@@ -545,6 +587,10 @@ export class CityExplorerScene extends Phaser.Scene {
             scene: this, x: 365, y: 352, width: 500, height: 400,
             type: 'inspect', actionLabel: "Parler à Monsieur Bell",
             onClick: () => {
+                if (this.isDay4) {
+                    useGameStore.getState().setDialog({textKey:'ward.city.bell',type:'bottom'});
+                    return;
+                }
                 const store = useGameStore.getState();
 
                 store.setDialog({
@@ -922,10 +968,13 @@ export class CityExplorerScene extends Phaser.Scene {
             onClick: () => this.enterChurchExterior()
         });
 
-        this.createBackButton(() => this.enterCarrefour());
+        this.createBackButton(() => this.enterFamilySquare());
     }
 
     private enterGeneralStore() {
+        if(this.isDay4&&!useGameStore.getState().day4Progress.day4CanPursueLeads){
+            useGameStore.getState().setDialog({textKey:useGameStore.getState().day4Progress.day4LearnedThomasAbsent?'day4.gates.cafeFirst':'day4.gates.churchFirst',type:'bottom'});return;
+        }
         this.stopStreetMusic();
         this.stopChurchMusic();
         this.stopSalonMusic();
@@ -945,43 +994,7 @@ export class CityExplorerScene extends Phaser.Scene {
         this.addHotspot({
             scene: this, x: 701, y: 306, width: 670, height: 450,
             type: 'inspect', actionLabel: "Parler à la commerçante",
-            onClick: () => {
-                const store = useGameStore.getState();
-
-                store.setDialog({
-                    textKey: 'act1_store.shopkeeper_dialog',
-                    type: 'bottom',
-                    speaker: 'Commerçante',
-                    choices: [
-                        { id: 'ask_father', text: i18n.t('act1_store.dialog_ask_father'), consequences: {} },
-                        { id: 'buy_supplies', text: i18n.t('act1_store.dialog_shop_intent'), consequences: {} }
-                    ],
-                    onComplete: (selectedChoiceId?: string) => {
-                        if (selectedChoiceId === 'ask_father') {
-                            store.setDialog({
-                                textKey: 'act1_store.shopkeeper_unknown_father',
-                                type: 'bottom',
-                                speaker: 'Commerçante',
-                                onComplete: () => {
-                                    store.setDialog({
-                                        textKey: 'act1_store.shopkeeper_dialog',
-                                        type: 'bottom',
-                                        speaker: 'Commerçante',
-                                        choices: [
-                                            { id: 'buy_supplies', text: i18n.t('act1_store.dialog_shop_intent'), consequences: {} },
-                                        ],
-                                        onComplete: (nextChoiceId?: string) => {
-                                            if (nextChoiceId === 'buy_supplies') this.triggerShopTransaction();
-                                        },
-                                    });
-                                }
-                            });
-                        } else if (selectedChoiceId === 'buy_supplies') {
-                            this.triggerShopTransaction();
-                        }
-                    }
-                });
-            }
+            onClick: () => this.showShopkeeperMenu(),
         });
 
         this.addHotspot({
@@ -1010,6 +1023,29 @@ export class CityExplorerScene extends Phaser.Scene {
             this.stopStoreMusic();
             this.enterTobacco();
         });
+    }
+
+    private showShopkeeperMenu() {
+        if (this.isDay4) {
+            offerNewspapers(4, () => this.enterTobacco(), 'store');
+            return;
+        }
+        const store = useGameStore.getState();
+        store.setDialog({textKey:'press.prompts.shop',speaker:i18n.t('characters.shopkeeper'),type:'bottom',
+            choices:[
+                {id:'buy_supplies',text:i18n.t('act1_store.dialog_shop_intent'),consequences:{}},
+                ...pressShopChoices(1),
+                ...(!store.pressProgress.discussedTopics.includes('1:father')
+                    ?[{id:'ask_father',text:i18n.t('act1_store.dialog_ask_father'),consequences:{}}]:[]),
+                {id:'store_leave',text:i18n.t('press.choices.leaveShop'),consequences:{}},
+            ],onComplete:id=>{
+                if(handlePressShopChoice(id,1,()=>this.showShopkeeperMenu()))return;
+                if(id==='buy_supplies'){this.triggerShopTransaction();return;}
+                if(id==='ask_father'){
+                    store.setDialog({textKey:'act1_store.shopkeeper_unknown_father',speaker:i18n.t('characters.shopkeeper'),type:'bottom',
+                        onComplete:()=>{store.markPressTopicDiscussed('1:father');this.showShopkeeperMenu();}});
+                }else if(id==='store_leave')this.enterTobacco();
+            }});
     }
 
     private triggerShopTransaction() {
@@ -1076,9 +1112,34 @@ export class CityExplorerScene extends Phaser.Scene {
         });
 
         this.createBackButton(() => this.enterTobacco());
+        if(this.isDay4&&!useGameStore.getState().day4Progress.day4LearnedThomasAbsent)this.day4Absence();
+    }
+
+    private day4Absence() {
+        if(this.day4AbsenceInProgress)return;
+        this.day4AbsenceInProgress=true;this.clearSceneElements();
+        const state=useGameStore.getState();
+        state.updateDay4Progress({day4WentToChurchFirst:true});state.saveGame();
+        this.time.delayedCall(1100,()=>{
+            this.cameras.main.fadeOut(650,0,0,0);
+            this.cameras.main.once(Phaser.Cameras.Scene2D.Events.FADE_OUT_COMPLETE,()=>{
+                this.stopStreetMusic();this.outdoorAudio?.enter('DAY4_ABSENCE',false);
+                state.setDialog({textKey:'day4.absence',titleKey:'day4.absenceTitle',type:'center',onComplete:()=>{
+                    state.updateDay4Progress({day4LearnedThomasAbsent:true});state.saveGame();
+                    this.day4AbsenceInProgress=false;this.enterChurchExterior();
+                    this.cameras.main.fadeIn(800,0,0,0);
+                    this.cameras.main.once(Phaser.Cameras.Scene2D.Events.FADE_IN_COMPLETE,()=>
+                        state.setDialog({textKey:'day4.coffeeThought',type:'bottom',speaker:i18n.t('characters.laurence')}));
+                }});
+            });
+        });
     }
 
     private enterChurchInterior() {
+        if(this.isDay4&&!useGameStore.getState().day4Progress.day4LearnedThomasAbsent){this.enterChurchExterior();return;}
+        if(this.isDay4&&!useGameStore.getState().day4Progress.day4CanPursueLeads){
+            useGameStore.getState().setDialog({textKey:'day4.gates.cafeFirst',type:'bottom'});return;
+        }
         this.stopStreetMusic();
         this.stopStoreMusic();
         this.stopSalonMusic();
@@ -1189,6 +1250,20 @@ export class CityExplorerScene extends Phaser.Scene {
     }
 
     private enterSepulchreSequence() {
+        if (this.isDay4) {
+            const store = useGameStore.getState();
+            if (store.day4WardProgress.thomasCompleted) {
+                store.setDialog({textKey:'ward.city.thomas',type:'bottom'});
+                return;
+            }
+            const gate=day4ThomasGate();
+            if(gate){store.setDialog({textKey:gate==='day4.gates.blackwaterFirst'&&!store.day4Progress.day4VisitedSwampHouse?'day4.gates.thomasAbsent':gate,type:'bottom',speaker:i18n.t('characters.laurence')});return;}
+            this.clearSceneElements();
+            this.cameras.main.fadeOut(650,0,0,0);
+            this.cameras.main.once(Phaser.Cameras.Scene2D.Events.FADE_OUT_COMPLETE,
+                () => this.scene.start('Day4ThomasScene'));
+            return;
+        }
         this.clearSceneElements();
         const store = useGameStore.getState();
 
@@ -1239,55 +1314,45 @@ export class CityExplorerScene extends Phaser.Scene {
 
         this.cameras.main.fadeIn(1000, 0, 0, 0);
 
-        useGameStore.getState().setDialog({
-            textKey: 'act1_church.priest_dialog', type: 'bottom', speaker: 'Père Thomas',
-            onComplete: () => {
-                this.startPriestDialogueFlow();
-            }
-        });
+        this.playThomasJ1Dialogue('opening', () => this.showPhilosophicalMenu(new Set()));
 
         this.createBackButton(() => this.enterChurchInterior());
     }
 
-    private startPriestDialogueFlow() {
-        const store = useGameStore.getState();
-
-        store.setDialog({
-            textKey: 'act1_church.long_discussion.introduction', type: 'bottom', speaker: 'Père Thomas',
-            onComplete: () => {
-                store.setDialog({
-                    textKey: 'act1_church.long_discussion.laurence_contexte', type: 'bottom', speaker: 'Laurence Lindner',
-                    onComplete: () => {
-                        store.setDialog({
-                            textKey: 'act1_church.long_discussion.pere_thomas_ecoute', type: 'bottom', speaker: 'Père Thomas',
-                            onComplete: () => {
-                                this.showPhilosophicalMenu(new Set());
-                            }
-                        });
-                    }
-                });
-            }
+    private playThomasJ1Dialogue(key: string, onComplete: () => void, index = 0) {
+        const lines = localizedDialogue(`story.church1.j1.${key}`);
+        const line = lines[index];
+        if (!line) { onComplete(); return; }
+        useGameStore.getState().setDialog({
+            textKey: line.text, speaker: line.speaker, type: 'bottom',
+            onComplete: () => this.playThomasJ1Dialogue(key, onComplete, index + 1),
         });
     }
 
     private showPhilosophicalMenu(askedThemes: Set<string>) {
-        const choices: ChoiceOption[] = [];
-
-        if (!askedThemes.has('theme_1_horloger')) {
-            choices.push({ id: 'theme_1_horloger', text: "1. Est-ce que c'est vraiment le hasard ou Dieu nous a créés, avec tout ce que ça implique ?", consequences: { attitudeTags: ['faith', 'knowledge'] } });
-        }
-        if (!askedThemes.has('theme_2_creation_souffrance')) {
-            choices.push({ id: 'theme_2_creation_souffrance', text: "2. Si Dieu est bon, pourquoi nous avoir créés pour souffrir ainsi ?", consequences: { attitudeTag: 'skepticism' } });
-        }
-        if (!askedThemes.has('theme_3_origine_dieu')) {
-            choices.push({ id: 'theme_3_origine_dieu', text: "3. Et si tout doit avoir une cause... qui a créé Dieu ?", consequences: { attitudeTags: ['skepticism', 'knowledge'] } });
-        }
-
-        choices.push({ id: 'conclure_discussion', text: "— Ne rien dire de plus et écouter le prêtre.", consequences: {} });
+        const questions = [
+            { id: 'theme_1_horloger', key: 'existence', attitudeTags: ['faith', 'knowledge'] as const },
+            { id: 'theme_3_origine_dieu', key: 'origin', attitudeTags: ['skepticism', 'knowledge'] as const },
+            { id: 'theme_4_dieu_hasard', key: 'chance', attitudeTags: ['faith', 'knowledge'] as const },
+            { id: 'theme_2_creation_souffrance', key: 'suffering', attitudeTags: ['skepticism'] as const },
+        ];
+        const choices: ChoiceOption[] = questions
+            .filter(({ id }) => !askedThemes.has(id))
+            .map(({ id, key, attitudeTags }) => ({
+                id, text: i18n.t(`story.church1.j1.questions.${key}.label`),
+                consequences: { attitudeTags: [...attitudeTags] },
+            }));
+        choices.push({
+            id: 'conclure_discussion',
+            text: i18n.t('scene_choices.churchListen'),
+            consequences: {},
+        });
 
         useGameStore.getState().setDialog({
-            textKey: 'act1_church.long_discussion.invite_reflexion', type: 'bottom', speaker: 'Laurence Lindner',
-            choices: choices,
+            textKey: 'story.church1.j1.prompt',
+            type: 'bottom',
+            speaker: i18n.t('characters.laurence'),
+            choices,
             onComplete: (selectedChoiceId?: string) => {
                 if (!selectedChoiceId || selectedChoiceId === 'conclure_discussion') {
                     this.triggerDilemmaSequence();
@@ -1295,73 +1360,68 @@ export class CityExplorerScene extends Phaser.Scene {
                     askedThemes.add(selectedChoiceId);
                     this.playThemeExchange(selectedChoiceId, askedThemes);
                 }
-            }
+            },
         });
     }
 
     private playThemeExchange(themeKey: string, askedThemes: Set<string>) {
-        const store = useGameStore.getState();
-
-        store.setDialog({
-            textKey: `act1_church.long_discussion.themes_philosophiques.${themeKey}.laurence`, type: 'bottom', speaker: 'Laurence Lindner',
-            onComplete: () => {
-                store.setDialog({
-                    textKey: `act1_church.long_discussion.themes_philosophiques.${themeKey}.pere_thomas`, type: 'bottom', speaker: 'Père Thomas',
-                    onComplete: () => {
-                        this.showPhilosophicalMenu(askedThemes);
-                    }
-                });
-            }
-        });
+        const question: Record<string, string> = {
+            theme_1_horloger: 'existence',
+            theme_3_origine_dieu: 'origin',
+            theme_4_dieu_hasard: 'chance',
+            theme_2_creation_souffrance: 'suffering',
+        };
+        const key = question[themeKey];
+        if (!key) { this.showPhilosophicalMenu(askedThemes); return; }
+        this.playThomasJ1Dialogue(`questions.${key}.dialogue`, () => this.showPhilosophicalMenu(askedThemes));
     }
 
     private triggerDilemmaSequence() {
-        const store = useGameStore.getState();
+        this.playThomasJ1Dialogue('conclusion', () => {
+            useGameStore.getState().setDialog({
+                textKey: 'story.church1.j1.conclusionChoicePrompt',
+                type: 'bottom',
+                speaker: i18n.t('characters.fatherThomas'),
+                choices: [
+                    { id: 'act1_church_accept_faith', text: i18n.t('story.church1.j1.choices.pray'), consequences: { attitudeTag: 'faith', routeSignal: 'azathoth' } },
+                    { id: 'act1_church_remain_uncertain', text: i18n.t('story.church1.j1.choices.mother'), consequences: { attitudeTag: 'faith' } },
+                    { id: 'act1_church_critical', text: i18n.t('story.church1.j1.choices.refuse'), consequences: { attitudeTags: ['skepticism', 'resistance'], routeSignal: 'cthulhu' } },
+                ],
+                onComplete: (choiceId?: string) => this.finishThomasJ1Dialogue(choiceId),
+            });
+        });
+    }
 
-        store.setDialog({
-            textKey: 'act1_church.long_discussion.conclusion_dilemme', type: 'bottom', speaker: i18n.t('characters.fatherThomas'),
-            choices: [
-                { id: 'act1_church_accept_faith', text: i18n.t('story.church1.choices.faith'), consequences: { attitudeTag: 'faith', routeSignal: 'azathoth' } },
-                { id: 'act1_church_remain_uncertain', text: i18n.t('story.church1.choices.doubt'), consequences: { attitudeTag: 'knowledge' } },
-                { id: 'act1_church_critical', text: i18n.t('story.church1.choices.critical'), consequences: { attitudeTags: ['skepticism', 'resistance'], routeSignal: 'cthulhu' } },
-            ],
-            onComplete: (selectedChoiceId?: string) => {
-                const responseKey = selectedChoiceId === 'act1_church_accept_faith'
-                    ? 'story.church1.answers.faith'
-                    : selectedChoiceId === 'act1_church_critical'
-                        ? 'story.church1.answers.critical'
-                        : 'story.church1.answers.doubt';
-                if (selectedChoiceId === 'act1_church_accept_faith') store.useAnchor('act1_city', 'church_prayer_for_father', 10);
-
-                store.setDialog({
-                    textKey: responseKey, type: 'bottom', speaker: i18n.t('characters.fatherThomas'),
-                    onComplete: () => {
-                        store.setDialog({
-                            textKey: 'story.church1.rosaryOffer1', type: 'bottom', speaker: i18n.t('characters.fatherThomas'),
-                            onComplete: () => {
-                                store.setDialog({
-                                    textKey: 'story.church1.rosaryOffer2', type: 'bottom', speaker: i18n.t('characters.fatherThomas'),
-                                    onComplete: () => {
-                                        store.addItem({
-                                            id: 'chapelet',
-                                            name: i18n.t('story.church1.rosaryName'),
-                                            icon: `${import.meta.env.BASE_URL}assets/chapelet.png`,
-                                            description: i18n.t('story.church1.rosaryDescription'),
-                                            examineText: i18n.t('story.church1.rosaryExamine'),
-                                        });
-                                        store.addJournalNote(
-                                            i18n.t('act1_church.journal_note_title'),
-                                            i18n.t('act1_church.journal_note_content'),
-                                            i18n.t('act1_church.journal_timestamp')
-                                        );
-                                        store.updateAct1Progress({ priestEncountered: true });
-                                    },
-                                });
-                            },
-                        });
-                    }
-                });
-            }
+    private finishThomasJ1Dialogue(choiceId?: string) {
+        const response = choiceId === 'act1_church_accept_faith' ? 'pray'
+            : choiceId === 'act1_church_remain_uncertain' ? 'mother' : 'refuse';
+        const giveRosary = () => this.playThomasJ1Dialogue('rosaryIntro', () => {
+            useGameStore.getState().setDialog({
+                textKey: 'story.church1.j1.rosaryAction',
+                type: 'bottom',
+                speaker: i18n.t('characters.laurence'),
+                onComplete: () => this.playThomasJ1Dialogue('rosary', () => {
+                    const store = useGameStore.getState();
+                    store.addItem({
+                        id: 'chapelet',
+                        name: i18n.t('story.church1.rosaryName'),
+                        icon: `${import.meta.env.BASE_URL}assets/chapelet.png`,
+                        description: i18n.t('story.church1.rosaryDescription'),
+                        examineText: i18n.t('story.church1.rosaryExamine'),
+                    });
+                    store.addJournalNote(
+                        i18n.t('act1_church.journal_note_title'),
+                        i18n.t('act1_church.journal_note_content'),
+                        i18n.t('act1_church.journal_timestamp'),
+                    );
+                    store.updateAct1Progress({ priestEncountered: true });
+                }),
+            });
+        });
+        this.playThomasJ1Dialogue(`responses.${response}`, () => {
+            if (response === 'refuse') { giveRosary(); return; }
+            if (response === 'pray') useGameStore.getState().useAnchor('act1_city', 'church_prayer_for_father', 10);
+            this.playThomasJ1Dialogue('prayer', giveRosary);
         });
     }
 

@@ -1,0 +1,689 @@
+{
+  "ward": {
+    "city": {
+      "devDay4": "Jour IV — Arkham",
+      "bell": "Bell est plongé dans sa lecture.",
+      "thomas": "Le père Thomas est toujours près du tombeau."
+    },
+    "unknown": "Femme inconnue",
+    "madame": "Madame Ward",
+    "actions": {
+      "residential": "Prendre la rue résidentielle",
+      "church": "Retourner vers l'église",
+      "returnCity": "Retourner en ville",
+      "ward": "Continuer tout droit",
+      "thomas": "Entrer dans l'église",
+      "roses": "Regarder les rosiers",
+      "tree": "Regarder l'arbre",
+      "grass": "Regarder l'herbe",
+      "door": "Toquer à la porte",
+      "woman": "Parler à la femme",
+      "tea": "Regarder les tasses de thé",
+      "toys": "Regarder les jouets",
+      "photos": "Regarder les photographies",
+      "window": "Regarder la fenêtre",
+      "garden": "Aller au jardin",
+      "grave": "Regarder la pierre tombale",
+      "fence": "Regarder les clôtures",
+      "leave": "Quitter la maison"
+    },
+    "observations": {
+      "roses": "Des roses... En janvier.",
+      "tree": "Ils disaient vrai, au café.",
+      "grass": "Même l'herbe est encore verte.",
+      "tea": "Excellent.",
+      "toys": "Des jouets d'enfant.",
+      "photos": "Quelques portraits de famille.",
+      "window": "Le jardin est encore plus fleuri que l'entrée.",
+      "gardenRoses": "Elles sont magnifiques.",
+      "gardenTree": "On se croirait au printemps.",
+      "fence": "Tout est encore vert."
+    },
+    "choices": {
+      "flowersMother": "Ma mère en cultivait lorsque j'étais enfant.",
+      "flowersWinter": "C'est surtout leur floraison qui m'intrigue.",
+      "flowersBeautiful": "Oui, beaucoup.",
+      "since": "Depuis quand les fleurs poussent-elles ?",
+      "children": "Vous avez des enfants ?",
+      "permission": "Puis-je visiter le jardin ?",
+      "reveal": "Votre fille s'appelle Louise ?",
+      "memory": "Se souvient-elle de sa mort ?",
+      "same": "Avez-vous remarqué quelque chose de différent ?",
+      "secret": "Pourquoi personne n'en parle ?",
+      "stone": "Pourquoi garder sa pierre tombale ?",
+      "flowers": "Et les fleurs ?",
+      "thomas": "Comment Thomas a-t-il fait ?",
+      "finish": "Prendre congé",
+      "happy": "Je suis heureux pour vous.",
+      "doubt": "J'ai du mal à comprendre.",
+      "father": "Mon père a disparu."
+    },
+    "dialogue": {
+      "threshold": [
+        [
+          "F",
+          "Bonjour ?",
+          0
+        ],
+        [
+          "L",
+          "Bonjour, madame. Excusez-moi de vous déranger.",
+          0
+        ],
+        [
+          "F",
+          "Je vous en prie.",
+          0
+        ],
+        [
+          "L",
+          "J'ai entendu parler de vos fleurs. Je voulais les voir de mes propres yeux.",
+          0
+        ],
+        [
+          "F",
+          "Ah ! Encore un curieux !",
+          0
+        ],
+        [
+          "L",
+          "Je dois avouer que je ne comprends pas comment elles peuvent pousser avec un froid pareil.",
+          0
+        ],
+        [
+          "F",
+          "Moi non plus, vous savez.",
+          0
+        ],
+        [
+          "F",
+          "Vous aimez les fleurs ?",
+          0
+        ]
+      ],
+      "welcome": [
+        [
+          "F",
+          "Entrez donc. Il fait bien trop froid pour discuter sur le pas de la porte.",
+          0
+        ]
+      ],
+      "arrival": [
+        [
+          "F",
+          "Vous prendrez bien une tasse de thé ?",
+          0
+        ],
+        [
+          "L",
+          "Avec plaisir.",
+          0
+        ],
+        [
+          "F",
+          "Je vous en prie, asseyez-vous.",
+          1200
+        ],
+        [
+          "F",
+          "Comment vous appelez-vous ?",
+          0
+        ],
+        [
+          "L",
+          "Laurence Lindner.",
+          0
+        ],
+        [
+          "F",
+          "Enchantée, monsieur Lindner.",
+          0
+        ]
+      ],
+      "since": [
+        [
+          "L",
+          "Depuis combien de temps votre jardin est-il ainsi ?",
+          0
+        ],
+        [
+          "F",
+          "Depuis la fin du mois de décembre.",
+          0
+        ],
+        [
+          "L",
+          "Il était encore en fleurs à l'automne ?",
+          0
+        ],
+        [
+          "F",
+          "Non, non. Tout avait gelé.",
+          0
+        ],
+        [
+          "F",
+          "Je pensais même devoir arracher certains de mes rosiers au printemps.",
+          0
+        ],
+        [
+          "F",
+          "Regardez-les maintenant !",
+          0
+        ]
+      ],
+      "children": [
+        [
+          "L",
+          "Vous avez des enfants ?",
+          0
+        ],
+        [
+          "F",
+          "Une petite fille. Elle est à l'étage.",
+          0
+        ],
+        [
+          "F",
+          "Elle a reçu des crayons pour Noël. Il devient difficile de lui faire quitter sa chambre.",
+          0
+        ]
+      ],
+      "permission": [
+        [
+          "L",
+          "Puis-je aller voir votre jardin ?",
+          0
+        ],
+        [
+          "F",
+          "Bien sûr. La porte est ouverte.",
+          0
+        ],
+        [
+          "F",
+          "Je vous attends ici.",
+          0
+        ]
+      ],
+      "reveal": [
+        [
+          "L",
+          "Madame...",
+          0
+        ],
+        [
+          "F",
+          "Vous avez aimé le jardin ?",
+          0
+        ],
+        [
+          "L",
+          "Votre fille s'appelle Louise ?",
+          0
+        ],
+        [
+          "M",
+          "Oui. Vous la connaissez ?",
+          0
+        ],
+        [
+          "L",
+          "Je l'ai rencontrée sur la place, mardi dernier.",
+          0
+        ],
+        [
+          "M",
+          "Ah ! C'était vous !",
+          0
+        ],
+        [
+          "L",
+          "Pardon ?",
+          0
+        ],
+        [
+          "M",
+          "Le bonhomme de neige ! Elle m'en a parlé toute la soirée.",
+          0
+        ],
+        [
+          "L",
+          "Oui, c'était moi.",
+          0
+        ],
+        [
+          "M",
+          "Vous l'avez beaucoup aidée, apparemment.",
+          1200
+        ],
+        [
+          "L",
+          "La tombe, dans votre jardin...",
+          2400
+        ],
+        [
+          "L",
+          "C'est celle de votre fille ?",
+          0
+        ],
+        [
+          "M",
+          "Oui.",
+          0
+        ],
+        [
+          "L",
+          "Je ne comprends pas.",
+          0
+        ],
+        [
+          "M",
+          "Louise est morte le 12 décembre.",
+          1200
+        ],
+        [
+          "L",
+          "Comment ?",
+          0
+        ],
+        [
+          "M",
+          "Elle jouait avec d'autres enfants sur l'étang. La glace a cédé sous ses pieds.",
+          0
+        ],
+        [
+          "M",
+          "Un garçon est venu me chercher. Il n'arrivait même pas à m'expliquer ce qui s'était passé.",
+          0
+        ],
+        [
+          "M",
+          "Quand je suis arrivée, on l'avait sortie de l'eau.",
+          0
+        ],
+        [
+          "M",
+          "Elle était allongée sur la berge.",
+          0
+        ],
+        [
+          "M",
+          "Je l'ai reconnue tout de suite à son manteau.",
+          1200
+        ],
+        [
+          "M",
+          "Je l'ai prise dans mes bras. Elle était glacée.",
+          0
+        ],
+        [
+          "M",
+          "J'ai essayé de la réchauffer.",
+          0
+        ],
+        [
+          "M",
+          "Le médecin m'a dit qu'elle était morte.",
+          2400
+        ],
+        [
+          "M",
+          "Elle avait sept ans.",
+          0
+        ],
+        [
+          "L",
+          "Mais je l'ai vue... Il y a trois jours.",
+          0
+        ],
+        [
+          "M",
+          "Je sais.",
+          0
+        ],
+        [
+          "L",
+          "Alors comment est-ce possible ?",
+          0
+        ],
+        [
+          "M",
+          "Le père Thomas venait me voir depuis l'enterrement. Je ne sortais plus de chez moi.",
+          0
+        ],
+        [
+          "M",
+          "Un soir, il m'a demandé si je voulais retrouver ma fille.",
+          0
+        ],
+        [
+          "L",
+          "Il vous a dit cela ?",
+          0
+        ],
+        [
+          "M",
+          "Oui. Je l'ai mis dehors.",
+          0
+        ],
+        [
+          "M",
+          "Il est revenu le lendemain. Il m'a parlé de Lazare. Il m'a dit que la mort de Louise n'était pas irrévocable.",
+          0
+        ],
+        [
+          "L",
+          "Vous l'avez cru ?",
+          0
+        ],
+        [
+          "M",
+          "Non.",
+          1200
+        ],
+        [
+          "M",
+          "Mais je n'avais plus rien à perdre.",
+          0
+        ],
+        [
+          "M",
+          "Nous sommes allés dans le jardin. Il m'a demandé de rentrer dans la maison et de prier.",
+          0
+        ],
+        [
+          "M",
+          "Je suis restée à genoux pendant des heures.",
+          0
+        ],
+        [
+          "M",
+          "Puis quelqu'un a frappé à la porte.",
+          1200
+        ],
+        [
+          "M",
+          "C'était le père Thomas.",
+          0
+        ],
+        [
+          "M",
+          "Il tenait Louise par la main.",
+          1200
+        ],
+        [
+          "M",
+          "Elle portait la même robe que le jour où nous l'avions enterrée.",
+          0
+        ],
+        [
+          "L",
+          "...",
+          0
+        ],
+        [
+          "M",
+          "Elle m'a demandé pourquoi je pleurais.",
+          0
+        ]
+      ],
+      "memory": [
+        [
+          "L",
+          "Se souvient-elle de ce qui s'est passé ?",
+          0
+        ],
+        [
+          "M",
+          "Elle se souvient de l'étang. Elle dit être tombée dans l'eau.",
+          0
+        ],
+        [
+          "M",
+          "Ensuite, plus rien jusqu'à ce qu'elle ouvre les yeux avec le père Thomas.",
+          0
+        ],
+        [
+          "L",
+          "Elle ne sait pas qu'elle est morte ?",
+          0
+        ],
+        [
+          "M",
+          "Non. Je ne vois pas pourquoi je lui imposerais cela.",
+          0
+        ]
+      ],
+      "same": [
+        [
+          "L",
+          "Vous n'avez remarqué aucun changement chez elle ?",
+          0
+        ],
+        [
+          "M",
+          "Aucun.",
+          0
+        ],
+        [
+          "M",
+          "Elle me raconte les mêmes histoires. Elle rit des mêmes sottises. Elle se rappelle des choses que nous seules connaissions.",
+          0
+        ],
+        [
+          "M",
+          "C'est ma Louise, monsieur Lindner.",
+          0
+        ]
+      ],
+      "secret": [
+        [
+          "L",
+          "Mais il doit y avoir des gens qui savent qu'elle est morte.",
+          0
+        ],
+        [
+          "M",
+          "Quelques voisins, oui. Le médecin aussi, mais il n'est pas revenu depuis.",
+          0
+        ],
+        [
+          "M",
+          "Le père Thomas m'a demandé de ne pas en parler. Il craignait que les autorités ne cherchent à s'en mêler.",
+          0
+        ],
+        [
+          "L",
+          "Et les voisins ?",
+          0
+        ],
+        [
+          "M",
+          "Ceux à qui je l'ai dit ont accepté de garder le silence. Certains connaissent déjà les œuvres du père Thomas.",
+          0
+        ],
+        [
+          "M",
+          "Les autres pensent simplement que Louise est restée malade quelque temps.",
+          1200
+        ],
+        [
+          "M",
+          "Je ne veux pas que ma fille passe le reste de sa vie entre les mains des médecins.",
+          0
+        ],
+        [
+          "M",
+          "Elle a déjà assez souffert.",
+          0
+        ]
+      ],
+      "stone": [
+        [
+          "L",
+          "Pourquoi ne pas avoir retiré la pierre ?",
+          0
+        ],
+        [
+          "M",
+          "Je le ferai.",
+          1200
+        ],
+        [
+          "M",
+          "Pendant plusieurs semaines, c'était tout ce qui me restait d'elle.",
+          0
+        ],
+        [
+          "M",
+          "Je crois que j'ai encore du mal à m'en approcher.",
+          0
+        ]
+      ],
+      "flowers": [
+        [
+          "L",
+          "Les fleurs sont apparues après son retour ?",
+          0
+        ],
+        [
+          "M",
+          "Oui. Quelques jours plus tard.",
+          0
+        ],
+        [
+          "M",
+          "Les premiers bourgeons sont apparus près de sa tombe. Puis les rosiers ont fleuri.",
+          0
+        ],
+        [
+          "M",
+          "C'est étrange, n'est-ce pas ?",
+          0
+        ]
+      ],
+      "thomas": [
+        [
+          "L",
+          "Le père Thomas vous a expliqué ce qu'il avait fait ?",
+          0
+        ],
+        [
+          "M",
+          "Non.",
+          0
+        ],
+        [
+          "L",
+          "Vous ne lui avez jamais demandé ?",
+          0
+        ],
+        [
+          "M",
+          "Monsieur Lindner... Si l'on vous rendait la personne que vous aimez le plus au monde, quelle serait votre première question ?",
+          1200
+        ],
+        [
+          "M",
+          "Moi, je n'en ai posé aucune.",
+          0
+        ]
+      ],
+      "happy": [
+        [
+          "L",
+          "Je suis sincèrement heureux pour vous, madame.",
+          0
+        ],
+        [
+          "M",
+          "Merci, Laurence.",
+          0
+        ]
+      ],
+      "doubt": [
+        [
+          "L",
+          "Pardonnez-moi. J'ai encore beaucoup de mal à comprendre tout cela.",
+          0
+        ],
+        [
+          "M",
+          "Je comprends.",
+          0
+        ],
+        [
+          "M",
+          "Il m'arrive encore de monter dans sa chambre pendant la nuit, simplement pour m'assurer qu'elle est toujours là.",
+          0
+        ]
+      ],
+      "father": [
+        [
+          "L",
+          "Mon père a disparu il y a quelques jours.",
+          0
+        ],
+        [
+          "M",
+          "Oh... Je suis désolée.",
+          0
+        ],
+        [
+          "L",
+          "Pensez-vous que Thomas pourrait m'aider ?",
+          0
+        ],
+        [
+          "M",
+          "Allez le voir.",
+          0
+        ],
+        [
+          "M",
+          "Il a fait pour moi ce que je croyais impossible.",
+          0
+        ]
+      ],
+      "goodbye": [
+        [
+          "M",
+          "Revenez nous voir quand vous voudrez.",
+          0
+        ],
+        [
+          "M",
+          "Louise sera contente de vous revoir.",
+          0
+        ],
+        [
+          "L",
+          "Merci pour votre accueil, madame.",
+          0
+        ]
+      ],
+      "flowersMother": [
+        [
+          "F",
+          "Alors vous savez combien il est difficile de s'en occuper.",
+          0
+        ]
+      ],
+      "flowersBeautiful": [
+        [
+          "F",
+          "Vous devriez voir mes rosiers derrière la maison.",
+          0
+        ]
+      ],
+      "flowersWinter": [
+        [
+          "F",
+          "Attendez de voir le jardin !",
+          0
+        ]
+      ]
+    }
+  }
+}

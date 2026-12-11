@@ -1,5 +1,6 @@
 import Phaser from 'phaser';
-import { getMusicVolume } from '../../audio/audioMix';
+import { getMusicVolume, registerPhaserSoundVolume } from '../../audio/audioMix';
+import { FamilyPrologueAudio } from '../../audio/FamilyPrologueAudio';
 import { useGameStore } from '../../store/useGameStore';
 import i18n from '../../i18n';
 
@@ -7,6 +8,8 @@ export class IntroSequenceScene extends Phaser.Scene {
     private userChoices: number[] = [];
     private currentMusic: Phaser.Sound.BaseSound | null = null;
     private isSkipping: boolean = false;
+    private musicEnvelope = { gain: 0 };
+    private audioBridge?: FamilyPrologueAudio;
 
     constructor() {
         super('IntroSequence');
@@ -27,10 +30,21 @@ export class IntroSequenceScene extends Phaser.Scene {
         this.load.image('lovecraftPortrait', `${baseUrl}assets/lovecraft.jpg`);
     }
 
-    create() {
+    create(data: { fromFamilyPrologue?: boolean; audioBridge?: FamilyPrologueAudio } = {}) {
+        const gentleOpening = data.fromFamilyPrologue === true;
+        this.musicEnvelope = { gain: 0 };
+        this.audioBridge = data.audioBridge;
+        this.audioBridge?.handoff(this);
+        this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
+            this.audioBridge?.destroy();
+            this.audioBridge = undefined;
+            this.currentMusic?.stop();
+            this.currentMusic?.destroy();
+            this.currentMusic = null;
+        });
         useGameStore.getState().setScene('IntroSequence');
         this.cameras.main.setBackgroundColor('#000000');
-        this.cameras.main.fadeIn(2500, 0, 0, 0);
+        this.cameras.main.fadeIn(gentleOpening ? 4500 : 2500, 0, 0, 0);
         this.userChoices = [];
         this.isSkipping = false;
 
@@ -64,21 +78,34 @@ export class IntroSequenceScene extends Phaser.Scene {
 
         this.load.start();
 
-        try {
-            if (this.cache.audio.exists('intro_theme')) {
-                this.currentMusic = this.sound.add('intro_theme', { volume: 0, loop: true });
-                this.currentMusic.play({ seek: 40 });
-                this.tweens.add({ targets: this.currentMusic, volume: getMusicVolume(), duration: 3000 });
+        const beginIntroduction = () => {
+            if (this.isSkipping) return;
+            try {
+                if (this.cache.audio.exists('intro_theme')) {
+                    this.currentMusic = this.sound.add('intro_theme', { volume: 0, loop: true });
+                    registerPhaserSoundVolume(this.currentMusic, () => this.musicEnvelope.gain * getMusicVolume());
+                    this.currentMusic.play({ seek: gentleOpening ? 0 : 40 });
+                    this.tweens.add({
+                        targets: this.musicEnvelope, gain: gentleOpening ? 0.55 : 1,
+                        duration: gentleOpening ? 14000 : 3000, ease: 'Sine.easeInOut',
+                    });
+                }
+            } catch (e) {
+                console.warn('Audio play restricted or unavailable:', e);
             }
-        } catch (e) {
-            console.warn('Audio play restricted or unavailable:', e);
-        }
 
-        this.showAudioWarning(() => {
-            if (!this.isSkipping) {
-                this.askQuestion1();
-            }
-        });
+            this.showAudioWarning(() => {
+                if (!this.isSkipping) {
+                    this.askQuestion1();
+                }
+            });
+        };
+        beginIntroduction();
+    }
+
+    update(_time: number, delta: number) {
+        this.audioBridge?.update(delta);
+        (this.currentMusic as Phaser.Sound.WebAudioSound | null)?.setVolume(this.musicEnvelope.gain * getMusicVolume());
     }
 
     showAudioWarning(onComplete: () => void) {
@@ -117,10 +144,11 @@ export class IntroSequenceScene extends Phaser.Scene {
     }
 
     private stopMusicAndProceed() {
+        this.audioBridge?.fadeOut(500);
         if (this.currentMusic) {
             this.tweens.add({
-                targets: this.currentMusic,
-                volume: 0,
+                targets: this.musicEnvelope,
+                gain: 0,
                 duration: 500,
                 onComplete: () => {
                     if (this.currentMusic) {
@@ -507,7 +535,7 @@ export class IntroSequenceScene extends Phaser.Scene {
             yoyo: true,
             onYoyo: () => {
                 if (!this.currentMusic) return;
-                this.tweens.add({ targets: this.currentMusic, volume: 0, duration: 3500 });
+                this.tweens.add({ targets: this.musicEnvelope, gain: 0, duration: 3500 });
             },
             onComplete: () => {
                 if (this.isSkipping) return;

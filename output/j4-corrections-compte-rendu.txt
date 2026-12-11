@@ -1,0 +1,58 @@
+MAELSTRÖM — INTÉGRATION DES CORRECTIONS J4
+10 décembre 2026
+
+TEXTES
+
+Les dialogues et les huit documents du café et de Blackwater Road ont été remplacés par les textes fournis. Les deux articles du 23 janvier ont également été remplacés. Vérification automatique : 326 répliques du document fourni retrouvées mot pour mot dans les fichiers de localisation, y compris le souvenir de Louise repris du J1.
+
+Les indications de silence et de pause sont des métadonnées de mise en scène ; elles ne sont pas prononcées. Les pauses ordinaires durent 1,2 seconde et les pauses longues 2,4 secondes. Les répliques n'ont pas été reformulées.
+
+La retranscription à jour est dans output/j4-dialogues-retranscription.txt. Elle peut être régénérée avec node output/extract-j4.cjs.
+
+ENCHAÎNEMENTS ET INTERACTIONS
+
+- Premier passage obligatoire à l'église, retour à son illustration extérieure après la modale, puis passage obligatoire au café.
+- Pensée d'arrivée au café, trois conversations corrigées, trois réactions à la tasse puis silence. Les conversations déjà entendues ne déclenchent plus de commentaire.
+- Lecture complète de l'ancienne Gazette du 18 décembre 1924, puis réaction de Laurence. Aucun récapitulatif automatique des deux pistes.
+- Salutation du cocher, saisie libre, distinction entre adresse incorrecte et numéro manquant, variantes de ponctuation, espaces, casse et petites fautes de lettres. Le numéro 18 n'est jamais assimilé au 17. Possibilité d'annuler pour consulter les documents.
+- Conversations du cocher à l'aller, à l'arrivée et au retour. Aucune nouvelle illustration.
+- Observations corrigées dans la maison, hotspot du dépôt noirâtre, réactions après lecture effective du carnet et de la note cachée.
+- Lunette circulaire sur la gravure : déplacement par glissement, zoom à la molette ou avec deux doigts, déclic au passage sur un repère, sélection au clic. Aucun nom de symbole ni compteur de solution affiché. Une erreur réinitialise le ressort sans commentaire répété. La résolution ramène au cabinet.
+- Réponses différentes aux trois choix du seuil chez Madame Ward, récit corrigé avec pauses, questions facultatives et réponses finales corrigées.
+- Silence musical avant le souvenir de Louise ; conservation de l'inscription permanente et des pistes musicales existantes.
+- Pensée sur le retour de Thomas après les deux enquêtes, quel que soit leur ordre.
+- Confrontation, onze tableaux, conversation après le récit, questions facultatives, invitation et conclusion commune de Thomas corrigés. Ajout du sujet sur le père de Laurence et de la question sur le but du rite.
+- Aucun J5 ajouté. Aucune perte de lucidité liée aux miracles ou à Louise.
+
+SAUVEGARDES
+
+Les identifiants historiques des choix et les états de progression sont conservés. Les champs ajoutés reçoivent des valeurs par défaut au chargement ; les séquences d'énigme déjà commencées sont conservées.
+
+Les documents J4 déjà archivés dans une sauvegarde sont actualisés avec les textes corrigés, sans ajouter de document non acquis ni changer leur date d'acquisition. Le nouveau titre de l'article distingue sa date de publication du jour où Laurence le trouve.
+
+Les choix finaux conservent leurs identifiants techniques, mais les nouveaux choix de confiance et de réserve enregistrent désormais des intentions correspondant aux nouvelles répliques, plutôt qu'une opposition explicite au rite.
+
+L'examen de la pierre, des cordes et de la fosse est désormais enregistré pendant J3. La question qui les cite n'est proposée que si les trois observations sont établies. Les anciennes sauvegardes ne contiennent pas cette information : la question y reste masquée si ces examens ne peuvent pas être prouvés. Aucun examen passé n'a été inventé.
+
+POINTS DU DOCUMENT CONSERVÉS SANS RÉÉCRITURE LIBRE
+
+1. La rencontre avec Louise en J1 est facultative dans le jeu, mais le nouveau récit de Madame Ward et le souvenir supposent cette rencontre. Les textes fournis ont été conservés ; aucune variante pour une première rencontre manquée n'a été inventée.
+
+2. Le document mentionne Togetherness I. Aucun fichier portant ce nom n'est présent dans les assets. La piste ost louise.mp3, choisie précédemment pour cette scène, reste utilisée. Elle n'a pas été remplacée par une autre musique supposée correspondre.
+
+3. La note et Laurence disent « sous l'église ». Le parcours J2 situe la cache dans la crypte du cimetière derrière l'église. Les nouveaux textes ont été intégrés tels quels ; le lieu du J2 n'a pas été déplacé.
+
+4. Les indices fournis imposent plusieurs relations entre les symboles, mais ne fixent pas formellement la place de l'éclipse par rapport à la cité. L'ordre technique demandé a été conservé ; aucun indice supplémentaire n'a été inventé.
+
+5. Les observations et commentaires partagés avec les journées précédentes restent inchangés. Les résumés et la comparaison de presse déjà utilisés par le système d'enquête sont conservés ; le document ne fournit pas de nouveaux textes pour ces notes.
+
+VALIDATION
+
+- JSON valides et vérification exacte des répliques fournies.
+- TypeScript et compilation de production réussis.
+- git diff --check sans erreur.
+- Vérification en navigateur : lecture du journal, progression du café, saisie du cocher, déplacement de la lunette, mauvaise séquence silencieuse, six repères accessibles, résolution, note cachée, reprise de sauvegarde et actualisation des anciens documents.
+- Vérification en navigateur : choix du seuil, récit de Madame Ward avec pauses, six questions facultatives, départ, condition de la question sur la fosse et trois conclusions de Thomas.
+- Aucune erreur JavaScript remontée pendant ce parcours.
+
+La compilation conserve les avertissements préexistants sur le chemin de la police Tangerine et la taille du fichier JavaScript.

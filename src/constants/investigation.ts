@@ -11,6 +11,11 @@ export interface ConnectionDefinition {
 }
 
 export const INVESTIGATION_FRAGMENTS: Record<string, InvestigationFragment> = {
+    ...Object.fromEntries([1, 2, 3, 4].flatMap(day => ['gazette', 'courrier'].map(paper => {
+        const id = `press_${paper}_${day}`;
+        return [id, { id, kind: 'document' as const, titleKey: `press.articles.${paper}.${day}.headline`,
+            contentKey: `press.articles.${paper}.${day}.summary`, sourceKey: `press.sources.${paper}` }];
+    }))),
     asylum_letter_decline: { id: 'asylum_letter_decline', kind: 'document', titleKey: 'investigation.fragments.asylum_letter_decline.title', contentKey: 'investigation.fragments.asylum_letter_decline.content', sourceKey: 'investigation.sources.asylum_letter' },
     dream1_unknown_entity: { id: 'dream1_unknown_entity', kind: 'vision', titleKey: 'investigation.fragments.dream1_unknown_entity.title', contentKey: 'investigation.fragments.dream1_unknown_entity.content', sourceKey: 'investigation.sources.dream' },
     father_forgot_name_at_station: { id: 'father_forgot_name_at_station', kind: 'memory', titleKey: 'investigation.fragments.father_forgot_name_at_station.title', contentKey: 'investigation.fragments.father_forgot_name_at_station.content', sourceKey: 'investigation.sources.memory' },

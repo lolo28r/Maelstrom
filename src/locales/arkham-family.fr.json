@@ -1,0 +1,257 @@
+{
+  "arkhamFamily": {
+    "speakers": {
+      "girl": "Petite fille",
+      "louise": "Louise",
+      "mother": "Maman"
+    },
+    "dialogue": {
+      "greeting": [
+        {
+          "speaker": "arkhamFamily.speakers.girl",
+          "text": "Monsieur !"
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Oui ?"
+        },
+        {
+          "speaker": "arkhamFamily.speakers.girl",
+          "text": "Vous pouvez m'aider ?"
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Qu'est-ce que tu fais ?"
+        },
+        {
+          "speaker": "arkhamFamily.speakers.girl",
+          "text": "Un bonhomme de neige. Mais la boule est devenue trop grosse."
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Pourquoi tu l'as faite aussi grosse ?"
+        },
+        {
+          "speaker": "arkhamFamily.speakers.girl",
+          "text": "Parce que je veux qu'il soit plus grand que moi."
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Je vois."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.girl",
+          "text": "Allez, s'il vous plaît ! Juste un petit peu !"
+        }
+      ],
+      "pushing": [
+        {
+          "speaker": "arkhamFamily.speakers.girl",
+          "text": "Par là !"
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Attends, doucement..."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.girl",
+          "text": "Encore un petit peu !"
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Comme ça ?"
+        },
+        {
+          "speaker": "arkhamFamily.speakers.girl",
+          "text": "Oui ! Voilà !"
+        }
+      ],
+      "introduction": [
+        {
+          "speaker": "arkhamFamily.speakers.girl",
+          "text": "Vous voyez ? Il va être énorme !"
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Il lui manque encore une tête."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.girl",
+          "text": "Je sais ! Mais je vais la faire après."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.girl",
+          "text": "Vous êtes vieux ou vous êtes juste grand ?"
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "..."
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Juste grand, j'espère."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.girl",
+          "text": "Ah."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.girl",
+          "text": "Moi, c'est Louise. Louise Ward."
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Laurence Lindner."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.louise",
+          "text": "Louise et Laurence. Ça commence pareil !"
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "C'est vrai."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.louise",
+          "text": "Vous habitez ici ?"
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Oui."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.louise",
+          "text": "Alors je vous montrerai mon bonhomme quand il sera fini !"
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "D'accord. Mais n'oublie pas de lui faire une tête."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.louise",
+          "text": "Mais oui, je sais !"
+        },
+        {
+          "speaker": "arkhamFamily.speakers.louise",
+          "text": "Merci, monsieur Laurence !"
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "De rien, Louise."
+        }
+      ],
+      "mother": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Maman ?"
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Laurence ? Je ne t'ai pas entendu entrer."
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Comment vas-tu ?"
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Oh, tu sais... Ça va."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Tu as vu toute cette neige ? Il fait un froid terrible dehors."
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Oui."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Tu as mangé, au moins ?"
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Oui, ne t'inquiète pas."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Tu dis toujours ça."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Tu veux du thé ? Il doit encore en rester un peu."
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Non, merci. Je ne vais pas rester longtemps."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Ah..."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Tu es occupé en ce moment ?"
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Un peu. J'ai certaines choses à régler."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Rien de grave, j'espère."
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Non, rien de grave."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Ton père disait toujours ça, lui aussi."
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Je sais."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Enfin... Je suis contente que tu sois passé."
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Moi aussi, maman."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Tu reviendras bientôt ?"
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Oui."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Couvre-toi bien en sortant."
+        }
+      ]
+    },
+    "actions": {
+      "square": "Rejoindre la place d’Arkham",
+      "residential": "Prendre la rue résidentielle",
+      "commercial": "Rejoindre le quartier commerçant",
+      "girl": "Parler à la petite fille",
+      "louise": "Parler à Louise",
+      "snowball": "Aider à pousser la boule de neige",
+      "motherHouse": "Entrer chez maman",
+      "mother": "Parler à maman",
+      "cup": "Regarder sa tasse",
+      "window": "Regarder la fenêtre"
+    },
+    "houseThought": "Je devrais aller voir maman. Cela fait quelques jours que je ne suis pas passé.",
+    "houseBlocked": "Mieux vaut ne pas embêter maman avec ça pour le moment...",
+    "motherReminder": "Ne t’en fais pas pour moi. Fais attention à toi, surtout.",
+    "louiseReminder": "Vous avez déjà oublié ? Il faut encore que je lui fasse une tête !",
+    "cup": "Elle n’a presque pas touché à son thé.",
+    "window": "La neige n’a pas cessé de tomber depuis ce matin."
+  }
+}

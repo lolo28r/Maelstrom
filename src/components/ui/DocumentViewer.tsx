@@ -27,6 +27,7 @@ export const DocumentViewer: React.FC = () => {
     if (!activeDocument) return null;
 
     const handleClose = () => {
+        if (page === pages.length - 1) activeDocument.onRead?.();
         if (activeDocument.onClose) {
             activeDocument.onClose();
         }

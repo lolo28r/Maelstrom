@@ -1,0 +1,410 @@
+{
+  "day4": {
+    "intention": "Il faut que je voie le père Thomas. Après ce que j'ai découvert hier, je ne peux plus attendre.",
+    "absence": "Une jeune femme occupée à nettoyer l'église m'apprend que le père Thomas s'est absenté tôt ce matin. Il ne sera pas de retour avant cet après-midi.",
+    "absenceTitle": "Église d'Arkham",
+    "coffeeThought": "Bon... Je vais aller boire un café. Ça fait une éternité.\n\nIl y en a un dans l'avenue, à l'opposé du chemin de l'asile.",
+    "gates": {
+      "churchFirst": "Je dois d'abord parler à Thomas.",
+      "enterCafe": "Je vais prendre ce café. J'ai encore toute la matinée devant moi.",
+      "cafeFirst": "Je vais prendre ce café. J'ai encore toute la matinée devant moi.",
+      "cafeRead": "Je vais jeter un œil à ce journal avant de partir.",
+      "cafeListen": "Les gens près de la fenêtre parlent d'une maison en fleurs...",
+      "blackwaterFirst": "Il faut encore que je tire cette histoire au clair.",
+      "wardFirst": "J'aimerais voir cette maison dont parlaient les gens au café.",
+      "addressUnknown": "Je ne saurais pas encore où lui demander de me conduire.",
+      "wardReturn": "Le père Thomas doit être rentré, maintenant.",
+      "thomasAbsent": "Thomas ne sera pas rentré avant cet après-midi.",
+      "exitUnread": "Tiens, un journal. Je vais y jeter un œil avant de partir.",
+      "exitUnheard": "Qu'est-ce qu'ils racontent, à côté de la fenêtre ?"
+    },
+    "actions": {
+      "cafe": "Aller au café, en face de la route de l'asile",
+      "enterCafe": "Entrer dans le café",
+      "coachman": "Parler au cocher",
+      "newspaper": "Lire le journal",
+      "coffee": "Prendre une gorgée de café",
+      "flowerClients": "Écouter la table près de la fenêtre",
+      "miracleClients": "Écouter la table du fond",
+      "otherClients": "Écouter les clients à gauche",
+      "exit": "Sortir",
+      "frontDoor": "Pousser la porte",
+      "windows": "Regarder les fenêtres",
+      "swamp": "Regarder les marais",
+      "carriage": "Reprendre la calèche",
+      "cabinet": "Entrer dans le cabinet, à gauche",
+      "dining": "Entrer dans la salle à manger, à droite",
+      "bedroom": "Monter à l'étage",
+      "notebook": "Lire le carnet",
+      "wallNotes": "Examiner les notes au mur",
+      "bed": "Regarder le lit",
+      "book": "Consulter le livre ouvert",
+      "papers": "Lire les journaux annotés",
+      "map": "Examiner la carte",
+      "globe": "Regarder la mappemonde",
+      "clock": "Regarder l'horloge",
+      "fireplace": "Examiner la cheminée",
+      "engraving": "Regarder la gravure",
+      "telescope": "Regarder dans le télescope",
+      "desk": "Lire les feuillets du bureau",
+      "cupboard": "Ouvrir l'armoire",
+      "shelves": "Examiner les livres",
+      "substance": "Regarder le dépôt au sol"
+    },
+    "cafe": {
+      "cupFirst": "Encore brûlant.",
+      "cupSecond": "J'avais oublié à quel point j'aimais venir ici.",
+      "cupEmpty": "Il est presque froid, maintenant.",
+      "flowersRepeat": "Les clients parlent maintenant de leurs jardins, à l'automne.",
+      "miraclesRepeat": "Leur conversation s'est éloignée de Thomas.",
+      "otherRepeat": "Ils attendent toujours leur commande.",
+      "leadsReady": "La maison fleurie est au bout de la rue résidentielle. Pour celle des marais, j'ai une adresse : 17 Blackwater Road.",
+      "flowers": [
+        {
+          "speaker": "day4.speakers.clientWoman",
+          "text": "Vous connaissez la petite rue qui part de la place, derrière les maisons ?"
+        },
+        {
+          "speaker": "day4.speakers.clientMan",
+          "text": "Celle qui ne mène nulle part ?"
+        },
+        {
+          "speaker": "day4.speakers.clientWoman",
+          "text": "Oui, celle-là. Vous devriez aller voir la dernière maison."
+        },
+        {
+          "speaker": "day4.speakers.clientMan",
+          "text": "Pourquoi donc ?"
+        },
+        {
+          "speaker": "day4.speakers.clientWoman",
+          "text": "Les rosiers sont en fleurs."
+        },
+        {
+          "speaker": "day4.speakers.clientMan",
+          "text": "En janvier ?"
+        },
+        {
+          "speaker": "day4.speakers.clientWoman",
+          "text": "Je suis passée devant hier. Il y avait même des fleurs sur les arbres."
+        },
+        {
+          "speaker": "day4.speakers.clientMan",
+          "text": "Avec le froid qu'il fait..."
+        },
+        {
+          "speaker": "day4.speakers.clientWoman",
+          "text": "Allez voir, puisque vous ne me croyez pas."
+        }
+      ],
+      "miracles": [
+        {
+          "speaker": "day4.speakers.oldClient",
+          "text": "Vous vous souvenez de Margaret ?"
+        },
+        {
+          "speaker": "day4.speakers.clientWoman",
+          "text": "La fille des Fletcher ?"
+        },
+        {
+          "speaker": "day4.speakers.oldClient",
+          "text": "Je l'ai croisée hier, en sortant de chez le boulanger."
+        },
+        {
+          "speaker": "day4.speakers.clientWoman",
+          "text": "Elle est sortie de chez elle ?"
+        },
+        {
+          "speaker": "day4.speakers.oldClient",
+          "text": "Elle marchait toute seule."
+        },
+        {
+          "speaker": "day4.speakers.clientWoman",
+          "text": "Mais elle ne pouvait même plus se tenir debout !"
+        },
+        {
+          "speaker": "day4.speakers.oldClient",
+          "text": "Le père Thomas est venu la voir dimanche dernier."
+        },
+        {
+          "speaker": "day4.speakers.clientWoman",
+          "text": "Dieu soit loué."
+        },
+        {
+          "speaker": "day4.speakers.oldClient",
+          "text": "Son père pleurait comme un enfant. Vous auriez dû le voir."
+        }
+      ],
+      "other": [
+        {
+          "speaker": "day4.speakers.manOne",
+          "text": "Ma femme tient absolument à ce que j'aille voir le père Thomas."
+        },
+        {
+          "speaker": "day4.speakers.manTwo",
+          "text": "Pour votre jambe ?"
+        },
+        {
+          "speaker": "day4.speakers.manOne",
+          "text": "Oui. Elle croit qu'il pourrait y faire quelque chose."
+        },
+        {
+          "speaker": "day4.speakers.manTwo",
+          "text": "Et pourquoi n'y allez-vous pas ?"
+        },
+        {
+          "speaker": "day4.speakers.manOne",
+          "text": "Oh, vous savez... J'ai cessé de croire à tout ça depuis longtemps."
+        },
+        {
+          "speaker": "day4.speakers.manTwo",
+          "text": "J'étais comme vous."
+        },
+        {
+          "speaker": "day4.speakers.manOne",
+          "text": "Et qu'est-ce qui vous a fait changer d'avis ?"
+        },
+        {
+          "speaker": "day4.speakers.manTwo",
+          "text": "Mon fils.",
+          "pauseAfter": 1200
+        },
+        {
+          "speaker": "day4.speakers.manTwo",
+          "text": "Cela faisait onze ans qu'il n'avait pas vu le visage de sa mère."
+        },
+        {
+          "speaker": "day4.speakers.manOne",
+          "text": "Vous voulez dire que..."
+        },
+        {
+          "speaker": "day4.speakers.manTwo",
+          "text": "Il a recouvré la vue."
+        },
+        {
+          "speaker": "day4.speakers.manOne",
+          "text": "Vous plaisantez ?"
+        },
+        {
+          "speaker": "day4.speakers.manTwo",
+          "text": "Venez dîner chez nous dimanche. Vous le constaterez vous-même."
+        }
+      ],
+      "arrival": "Ça fait du bien.",
+      "articleReaction": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Un historien de Miskatonic...",
+          "pauseAfter": 0
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Décembre dernier. Quelques jours avant l'internement de mon père.",
+          "pauseAfter": 1200
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Il faut que j'aille voir cette maison.",
+          "pauseAfter": 0
+        }
+      ]
+    },
+    "speakers": {
+      "clientWoman": "Une cliente",
+      "clientMan": "Un client",
+      "oldClient": "Un homme âgé",
+      "youngClient": "Une jeune femme",
+      "deliveryMan": "Un livreur",
+      "server": "La serveuse",
+      "coachman": "Le cocher",
+      "manOne": "Un homme",
+      "manTwo": "Un autre homme"
+    },
+    "address": {
+      "prompt": "Où voulez-vous aller ?",
+      "label": "Adresse de destination",
+      "placeholder": "Numéro et nom de la route",
+      "submit": "Donner l'adresse",
+      "cancel": "Rester ici",
+      "wrong": "Je ne connais pas cette adresse, monsieur.",
+      "accepted": "Blackwater Road ? Je connais. Je vous attendrai devant la maison.",
+      "outbound": "La calèche quitte les rues pavées. Les roues s'enfoncent bientôt dans les ornières de Blackwater Road.",
+      "return": "Le cocher remet ses gants et fait tourner les chevaux vers Arkham.",
+      "greeting": "Bonjour, monsieur. Où souhaitez-vous aller ?",
+      "incomplete": "Auriez-vous le numéro de la propriété ?",
+      "conversation": [
+        {
+          "speaker": "day4.speakers.coachman",
+          "text": "Le 17 Blackwater Road ?"
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Oui."
+        },
+        {
+          "speaker": "day4.speakers.coachman",
+          "text": "La vieille maison dans les marais ?"
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "C'est bien cela."
+        },
+        {
+          "speaker": "day4.speakers.coachman",
+          "text": "Je ne pensais pas qu'il y avait encore quelqu'un là-bas."
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Vous connaissez son propriétaire ?"
+        },
+        {
+          "speaker": "day4.speakers.coachman",
+          "text": "Non, monsieur. Mais on m'a déjà demandé de conduire quelqu'un jusque-là."
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Quand cela ?"
+        },
+        {
+          "speaker": "day4.speakers.coachman",
+          "text": "Il y a quelque temps. Avant Noël, il me semble."
+        },
+        {
+          "speaker": "day4.speakers.coachman",
+          "text": "Enfin, montez. Nous en avons pour un moment."
+        }
+      ],
+      "arrival": [
+        {
+          "speaker": "day4.speakers.coachman",
+          "text": "Nous y voilà."
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Pourriez-vous m'attendre ?"
+        },
+        {
+          "speaker": "day4.speakers.coachman",
+          "text": "Bien sûr, monsieur."
+        }
+      ],
+      "returnQuestion": "Vous avez trouvé ce que vous cherchiez, monsieur ?",
+      "returnReply": "Très bien. Montez.",
+      "returnChoices": [
+        "Oui, merci.",
+        "Pas exactement.",
+        "Ramenons-nous à Arkham, je vous prie."
+      ]
+    },
+    "house": {
+      "windows": "On ne distingue rien derrière les vitres.",
+      "swamp": "Il n'y a pas une autre maison à l'horizon.",
+      "bed": "Quelqu'un a vécu ici.",
+      "bedroomWindow": "Des marais à perte de vue.",
+      "table": "La table sert de bureau. Des papiers recouvrent même les places où l'on devrait poser les assiettes.",
+      "globe": "Certaines régions ont été marquées à l'encre.",
+      "clock": "Elle s'est arrêtée.",
+      "fireplace": "Le foyer est froid.",
+      "engraving": "Quelle étrange gravure...",
+      "shelves": "Des ouvrages d'astronomie, de mécanique, d'histoire ancienne...\n\nJe reconnais certains livres que mon père possédait autrefois.",
+      "locked": "Elle est fermée.\n\nIl n'y a pourtant aucune serrure apparente.",
+      "unlocked": "L'armoire...",
+      "wrong": "Le ressort revient en place. Il faut reprendre la séquence.",
+      "progress": "Déclics retenus : {{count}} / 6",
+      "solved": "Le mécanisme est déverrouillé.",
+      "noteReaction": "Je reconnais la façon dont mon père formait les lettres. Il reste même une rature qu'il faisait toujours sur le même mot.",
+      "arrival": "C'est donc ici.",
+      "door": "Elle n'est pas fermée à clé.",
+      "substance": "Une sorte de dépôt noirâtre...\n\nJe ferais mieux de ne pas y toucher.",
+      "notebookReaction": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Cette écriture...",
+          "pauseAfter": 1200
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "C'est celle de mon père.",
+          "pauseAfter": 0
+        }
+      ],
+      "papersReaction": "Moyen de communication rudimentaire, mais exploitable.",
+      "telescope": "Un télescope ?\n\nPourquoi l'avoir orienté vers le tableau ?",
+      "firstClick": "Attendez...\n\nJ'entends quelque chose lorsque je l'oriente à certains endroits.",
+      "hiddenReaction": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Sous l'église...",
+          "pauseAfter": 1200
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Cet objet noir.",
+          "pauseAfter": 1200
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Mais à qui écrivait-il ?",
+          "pauseAfter": 0
+        }
+      ]
+    },
+    "symbols": {
+      "ruins": "Les ruines",
+      "city": "La cité",
+      "eclipse": "L'éclipse",
+      "key": "La clé",
+      "door": "La porte",
+      "yog": "Yog-Sothoth"
+    },
+    "documents": {
+      "article": {
+        "title": "La Gazette d'Arkham — 18 décembre 1924",
+        "content": "Jeudi 18 décembre 1924 — Affaires locales\n\nUNE ÉTRANGE DEMEURE AU CŒUR DES MARAIS\n\nLes habitants sont invités à ne pas s'approcher de la propriété.\n\nPlusieurs plaintes ont été déposées ces dernières semaines au sujet d'une ancienne demeure située au 17 Blackwater Road, dans les marais à l'extérieur d'Arkham.\n\nL'occupant, un homme vivant seul et ne recevant pratiquement aucune visite, aurait chassé avec une grande violence plusieurs personnes venues frapper à sa porte.\n\nUn livreur rapporte avoir entendu des voix s'élevant de l'intérieur de la maison. Selon son témoignage, les paroles prononcées ne ressemblaient à aucune langue qu'il connaissait.\n\nDes chasseurs ayant séjourné dans les environs affirment également avoir entendu d'étranges bruits métalliques en pleine nuit.\n\nL'un des témoins croit avoir reconnu en l'occupant un historien autrefois rattaché à l'université de Miskatonic.\n\nLes autorités n'ont toutefois pas confirmé son identité.\n\nDans l'attente de plus amples renseignements, il est recommandé aux habitants de ne pas s'aventurer aux abords de la demeure."
+      },
+      "notebook": {
+        "title": "Carnet de recherches",
+        "content": "17 octobre 1924\n\nLes conditions sont loin d'être idéales. Il m'est difficile de poursuivre mes travaux sans attirer l'attention. Les visites impromptues deviennent de plus en plus fréquentes.\n\n29 octobre 1924\n\nLe correspondant n'a toujours pas répondu. Il est possible que le dépôt ait été découvert avant son arrivée.\n\n8 novembre 1924\n\nUne nouvelle occultation est prévue pour janvier. Les observations antérieures laissent présager des conditions plus favorables.\n\n2 décembre 1924\n\nJ'ai reçu une réponse. Les méthodes employées en 1936 semblent avoir donné de meilleurs résultats.\n\nIl nous faudra néanmoins attendre le 24 janvier."
+      },
+      "wall": {
+        "title": "Feuillets astronomiques",
+        "content": "Plusieurs tableaux comparent les positions du Soleil et de la Lune à différentes dates.\n\nUne annotation manuscrite figure sous un dessin représentant un disque noir :\n\n« L'obscurité ne provoque pas le passage. Elle en facilite seulement l'accomplissement. »\n\nSur un autre feuillet, quelques lignes ont été recopiées :\n\n« Lorsque l'astre s'éteint, le voyageur peut enfin saisir ce qui lui ouvrira le chemin. »"
+      },
+      "book": {
+        "title": "DE PORTA ET CLAVI",
+        "content": "De la Porte et de la Clef\n\nUn ouvrage ancien dont l'auteur et la date de publication ne sont pas identifiables.\n\nPassage traduit à la main :\n\n« Avant de franchir le seuil, contemple les demeures de ceux qui ne sont plus, puis celles de ceux qui ne sont pas encore venus au monde.\n\nCar ce qui fut et ce qui sera ne sont séparés que pour celui dont l'existence est prisonnière des heures. »\n\nPlus loin, un second passage :\n\n« Et lorsque tu auras franchi la Porte, lève les yeux vers Celui à qui nul instant ne saurait être dissimulé. »"
+      },
+      "papers": {
+        "title": "Coupures de presse annotées",
+        "content": "Plusieurs articles traitent des progrès de l'aviation, de la médecine, des communications et des transports.\n\nDans la marge d'un article consacré à un appareil radiophonique :\n\n« Moyen de communication rudimentaire, mais exploitable. »\n\nDans la marge d'un article médical :\n\n« Cette théorie est encore communément admise. »\n\nDans la marge d'un article traitant d'un accident ferroviaire :\n\n« Vérifier auprès d'un témoin direct. Les comptes rendus divergent. »"
+      },
+      "map": {
+        "title": "Carte annotée",
+        "content": "Plusieurs emplacements ont été entourés à l'encre.\n\nCertains se trouvent en Nouvelle-Angleterre, d'autres en Europe et en Asie.\n\nUne annotation figure au bas de la carte :\n\n« Les lieux demeurent parfois accessibles longtemps après la disparition des édifices. Privilégier les structures souterraines. »\n\nUne seconde annotation :\n\n« Le dépôt doit pouvoir être retrouvé indépendamment de l'état des connaissances locales. »"
+      },
+      "desk": {
+        "title": "Croquis du mécanisme",
+        "content": "Un dessin représente le télescope, son support et plusieurs pièces métalliques reliées au mur.\n\nAu-dessous :\n\n« Six positions successives. Le ressort revient à sa position initiale si la course est interrompue au mauvais endroit. »\n\nUne autre note, écrite dans la marge :\n\n« Celui qui détient la clef peut franchir le seuil. »"
+      },
+      "hidden": {
+        "title": "Feuille manuscrite non datée",
+        "content": "L'objet est arrivé intact. Je l'ai déposé à l'endroit convenu, sous l'église.\n\nLes résultats communiqués en 1936 sont conformes à nos observations.\n\nLes conditions du 24 janvier devraient permettre un nouveau passage. Je ne peux toutefois garantir la stabilité de la transition.\n\nSi je ne suis plus ici à votre arrivée, poursuivez les recherches.\n\nNe déplacez pas l'objet avant d'en avoir relevé le contenu."
+      }
+    },
+    "telescope": {
+      "controls": "Déplacez la loupe avec la souris, le doigt ou les flèches. Molette ou + / − pour grossir.",
+      "aim": "Visez un détail de la gravure.",
+      "target": "Repère visé : {{target}}",
+      "confirm": "Valider ce repère",
+      "targets": {
+        "ruins": "les ruines",
+        "city": "la cité",
+        "eclipse": "l’éclipse",
+        "key": "la clé",
+        "door": "la porte",
+        "yog": "l’œil"
+      },
+      "submitted": "Choix transmis : {{target}}"
+    }
+  }
+}

@@ -1,6 +1,7 @@
 import Phaser from 'phaser';
 import { getMusicVolume, getSfxVolume } from '../../audio/audioMix';
 import i18n from '../../i18n';
+import { offerNewspapers } from '../helper/Newspapers';
 import { useGameStore } from '../../store/useGameStore';
 import { HotspotZone } from '../helper/HotSpotZone';
 import { createSceneNavigationButton, isSceneInteractionBlocked } from '../helper/SceneNavigationButton';
@@ -364,6 +365,9 @@ export class Day3ForestScene extends Phaser.Scene {
                 actionLabel: i18n.t(`story.day3.observations.${observation.id}.label`),
                 onClick: () => {
                     if (this.transitioning || this.isInteractionBlocked()) return;
+                    if(['coveredStone','ritualRopes','emptyTrench'].includes(observation.id)){
+                        useGameStore.getState().recordChoice(`day3_observed_${observation.id}`,this.scene.key,{});
+                    }
                     if (observation.id === 'hiddenCoat') {
                         this.inspectHiddenCoat();
                         return;
@@ -567,7 +571,10 @@ export class Day3ForestScene extends Phaser.Scene {
             useGameStore.getState().setDialog({
                 textKey,
                 speaker: i18n.t('characters.laurence'), type: 'bottom',
-                onComplete: () => this.goTo(next),
+                onComplete: () => {
+                    if(location==='ticketOffice')offerNewspapers(3,()=>this.goTo(next),'station');
+                    else this.goTo(next);
+                },
             });
             return;
         }

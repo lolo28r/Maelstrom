@@ -14,6 +14,12 @@ import { Day2DreamScene } from './scenes/Day2DreamScene';
 import { Day3ForestScene } from './scenes/Day3ForestScene';
 import { Day3SilentDreamScene } from './scenes/Day3SilentDreamScene';
 import { Day4ThomasScene } from './scenes/Day4ThomasScene';
+import { Day4WardScene } from './scenes/Day4WardScene';
+import { Day4CityScene } from './scenes/Day4CityScene';
+import { Day4CafeScene } from './scenes/Day4CafeScene';
+import { Day4BlackwaterScene } from './scenes/Day4BlackwaterScene';
+import { FamilyPrologueScene } from './scenes/FamilyPrologueScene';
+import { ArkhamFamilyScene } from './scenes/ArkhamFamilyScene';
 
 export const phaserGameConfig: Phaser.Types.Core.GameConfig = {
     type: Phaser.AUTO,
@@ -30,5 +36,5 @@ export const phaserGameConfig: Phaser.Types.Core.GameConfig = {
     dom: {
         createContainer: true, // <--- Indispensable pour injecter du HTML/CSS (comme le titre en Tangerine)
     },
-    scene: [MainMenuScene, IntroSequenceScene, ProfessorOfficeScene, DreamScene, DeskMorningScene, CityExplorerScene, NightmareScene, ChapterEndScene, Day2OfficeScene, AsylumScene, Day2CityScene, Day2DreamScene, Day3ForestScene, Day3SilentDreamScene, Day4ThomasScene],
+    scene: [MainMenuScene, FamilyPrologueScene, IntroSequenceScene, ProfessorOfficeScene, DreamScene, DeskMorningScene, CityExplorerScene, ArkhamFamilyScene, NightmareScene, ChapterEndScene, Day2OfficeScene, AsylumScene, Day2CityScene, Day2DreamScene, Day3ForestScene, Day3SilentDreamScene, Day4CityScene, Day4CafeScene, Day4BlackwaterScene, Day4WardScene, Day4ThomasScene],
 };

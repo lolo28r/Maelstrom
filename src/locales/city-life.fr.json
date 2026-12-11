@@ -1,0 +1,353 @@
+{
+  "familyVisit": {
+    "prompts": {
+      "news": "Tu as eu des nouvelles de l'asile ?",
+      "hope": "Tu crois qu'il redeviendra comme avant ?",
+      "topics": "Tu peux rester encore un peu ?"
+    },
+    "choices": {
+      "lie": "Lui mentir pour la préserver.",
+      "minimize": "Minimiser la situation.",
+      "truth": "Lui dire la vérité.",
+      "unknown": "Je n'ai pas encore eu de nouvelles.",
+      "reassure": "La rassurer.",
+      "uncertain": "Reconnaître que je ne sais pas.",
+      "silent": "Garder le silence.",
+      "health": "Comment te sens-tu ?",
+      "days": "Comment occupes-tu tes journées ?",
+      "memory": "Évoquer un souvenir en famille.",
+      "goodbye": "Lui dire au revoir."
+    },
+    "dialogue": {
+      "arrival": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Bonjour, maman."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Laurence ! Entre, tu dois être gelé."
+        }
+      ],
+      "news_lie": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Non, rien de nouveau. Je pense qu'il va mieux."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Dieu merci... J'avais peur qu'on nous annonce encore de mauvaises nouvelles."
+        }
+      ],
+      "news_minimize": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Ils préfèrent le laisser se reposer quelque temps. Les visites sont suspendues."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Mais je pourrai le revoir, n'est-ce pas ?"
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Je te tiendrai au courant."
+        }
+      ],
+      "news_truth": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Son état s'est aggravé. Ils l'ont placé à l'isolement."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "À l'isolement ? Mais il n'a fait de mal à personne..."
+        }
+      ],
+      "news_unknown": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Je n'ai pas encore de nouvelles à te donner."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Tu me diras quand ils t'auront répondu ?"
+        }
+      ],
+      "hope_reassure": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Je veux le croire, maman. Nous allons continuer à nous occuper de lui."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Oui. Il ne faut pas qu'il se sente seul."
+        }
+      ],
+      "hope_uncertain": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Je ne sais pas. J'aimerais pouvoir te dire oui."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Je sais, mon cœur. Je sais."
+        }
+      ],
+      "health": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Et toi, tu dors un peu ?"
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Je me réveille tôt. Je reste au lit à écouter les voisins partir travailler."
+        }
+      ],
+      "days": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Comment occupes-tu tes journées ?"
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Je fais un peu de couture. Madame Miller vient parfois prendre le thé. Cela me fait du bien de parler avec elle."
+        }
+      ],
+      "memory_constellation": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Tu te souviens du dessin que j'avais inventé dans les étoiles ?"
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Tu lui avais donné un nom."
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "{{name}}."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Oui... Nous étions restés dehors tous les trois."
+        }
+      ],
+      "memory_moon": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Je repensais à la Lune dans le télescope de papa."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Je me souviens. Tu avais tant de choses à nous raconter."
+        }
+      ],
+      "memory_books": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Papa m'avait promis de m'apprendre à lire ses vieux livres."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Tu lui posais tellement de questions. Il aimait cela."
+        }
+      ],
+      "memory_faith": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Ce soir-là, dans le jardin, tu m'avais dit que Dieu avait créé les étoiles."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Je le crois toujours, Laurence."
+        }
+      ],
+      "memory_sky": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Je repensais à cette soirée avec le télescope."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Nous avions fini par nous asseoir tous les trois dans l'herbe."
+        }
+      ],
+      "goodbye": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Je dois y aller, maman."
+        },
+        {
+          "speaker": "arkhamFamily.speakers.mother",
+          "text": "Couvre-toi bien. Et reviens me voir."
+        }
+      ]
+    }
+  },
+  "press": {
+    "names": {
+      "gazette": "La Gazette d'Arkham",
+      "courrier": "Le Courrier de Miskatonic"
+    },
+    "dates": {
+      "1": "20 janvier 1925",
+      "2": "21 janvier 1925",
+      "3": "22 janvier 1925",
+      "4": "23 janvier 1925"
+    },
+    "sources": {
+      "gazette": "Source : Gazette d'Arkham — article de presse",
+      "courrier": "Source : Courrier de Miskatonic — article de presse"
+    },
+    "prompts": {
+      "shop": "Qu'est-ce qu'il vous faut ?",
+      "store": "Les deux éditions du jour sont au comptoir.",
+      "station": "Le guichet propose aussi les deux journaux du matin.",
+      "church": "Un vendeur propose les journaux du matin devant l'église."
+    },
+    "choices": {
+      "read": "Lire {{name}} — {{date}}.",
+      "askPaper": "Demander le journal du jour.",
+      "askPapers": "Demander les journaux du jour.",
+      "discuss_gazette": "Discuter de l'article de la Gazette.",
+      "discuss_courrier": "Discuter de l'article du Courrier.",
+      "business": "Demander comment se passent les affaires.",
+      "leaveShop": "Quitter le magasin.",
+      "pressTopic": "Parler des journaux du jour.",
+      "back": "Revenir à la conversation.",
+      "continue_station": "Prendre le train.",
+      "continue_church": "Entrer dans l'église.",
+      "continue_store": "Reposer les journaux."
+    },
+    "articles": {
+      "gazette": {
+        "1": {
+          "headline": "L'ÉCLIPSE ALIMENTE LES CRAINTES DE LA POPULATION",
+          "content": "L'éclipse totale annoncée pour le 24 janvier ne laisse pas Arkham indifférente. Malgré les appels au calme de l'Observatoire de Miskatonic, les rumeurs se multiplient.\n\nDes habitants signalent des rassemblements nocturnes en lisière des bois. Un prédicateur, que ses fidèles appelleraient le Guide, attirerait de nouveaux adeptes à l'approche du phénomène. La police invite les témoins à se faire connaître.\n\nAucun lien entre ces réunions et l'éclipse n'est établi. Mais cette réserve suffira-t-elle à rassurer les familles ?",
+          "summary": "La Gazette rapporte des rumeurs de rassemblements autour d'un prédicateur et les rapproche de l'éclipse, sans établir de lien."
+        },
+        "2": {
+          "headline": "DES RASSEMBLEMENTS CLANDESTINS SIGNALÉS",
+          "content": "Plusieurs habitants disent avoir entendu des voix près de lieux de culte après la fermeture. Des groupes auraient également été aperçus sur les routes de l'ouest.\n\nLes témoignages recueillis par notre rédaction ne concordent ni sur leur nombre ni sur leur destination. La police n'a annoncé aucune arrestation.\n\nÀ trois jours de l'éclipse, le silence entourant ces veillées entretient les soupçons.",
+          "summary": "La Gazette évoque des veillées nocturnes à partir de témoignages imprécis. Elle ne donne ni noms ni preuve d'une infraction."
+        },
+        "3": {
+          "headline": "DES FAMILLES DISENT ÊTRE SANS NOUVELLES",
+          "content": "Deux familles ont indiqué à notre rédaction qu'un proche ne leur avait pas donné de nouvelles depuis plusieurs jours. L'une évoque un départ volontaire, l'autre affirme ne connaître aucune destination.\n\nCes récits alimentent les inquiétudes autour des réunions dans les bois. Aucun élément communiqué à ce jour ne permet toutefois de les relier.\n\nNous invitons les personnes concernées à contacter leurs familles plutôt qu'à laisser prospérer les rumeurs.",
+          "summary": "La Gazette rapproche des absences signalées et des réunions dans les bois, tout en reconnaissant ne disposer d'aucun lien établi."
+        },
+        "4": {
+          "headline": "ARKHAM À LA VEILLE DE L'ÉCLIPSE",
+          "content": "À quelques heures de l'éclipse solaire annoncée pour demain matin, l'inquiétude demeure palpable dans plusieurs quartiers de la ville.\n\nCertains commerçants rapportent avoir vendu davantage de provisions qu'à l'ordinaire. Plusieurs familles auraient également décidé de quitter Arkham avant la nuit.\n\nD'autres habitants se réjouissent de pouvoir assister à un phénomène astronomique exceptionnel.\n\nLes autorités rappellent qu'aucune mesure particulière n'a été ordonnée et invitent la population à ne pas céder aux rumeurs.",
+          "summary": "La Gazette décrit les inquiétudes des habitants avant l'éclipse. Son article ne confirme aucun danger précis."
+        }
+      },
+      "courrier": {
+        "1": {
+          "headline": "UNE ÉCLIPSE SANS DANGER, ASSURE L'OBSERVATOIRE",
+          "content": "L'Observatoire de l'Université Miskatonic rappelle que l'éclipse du 24 janvier résulte du passage de la Lune devant le Soleil. Les calculs ne justifient aucune des prédictions de catastrophe qui circulent actuellement. L'observation du Soleil exige néanmoins les précautions habituelles.\n\nDes lecteurs signalent des animaux agités et des rassemblements d'oiseaux. Faute de relevés précis, il serait prématuré d'y voir un effet du phénomène céleste. Le froid, les déplacements de nourriture et les habitudes locales restent à examiner.",
+          "summary": "Le Courrier présente l'éclipse comme un phénomène astronomique prévisible. Il rapporte aussi des comportements animaux encore inexpliqués."
+        },
+        "2": {
+          "headline": "LE GEL NE SUFFIT PAS À EXPLIQUER TOUS LES SIGNALEMENTS",
+          "content": "Oiseaux immobiles sur les toits, animaux refusant certaines rues, pousses aperçues malgré la neige : les récits adressés à notre rédaction sont nombreux, mais rarement accompagnés de mesures ou d'échantillons.\n\nLes naturalistes consultés demandent de noter les lieux, les heures et les températures. Ils ne proposent pas encore d'explication commune.\n\nRien dans les calculs de l'éclipse n'explique à lui seul ces signalements. Il reste à déterminer lesquels correspondent à des observations vérifiables.",
+          "summary": "Le Courrier demande des relevés sur les anomalies rapportées et reconnaît ne pas disposer d'une explication commune."
+        },
+        "3": {
+          "headline": "LES ACTIVITÉS FORESTIÈRES PERTURBÉES",
+          "content": "Des livraisons de bois ont été retardées sur les routes de l'ouest. Le gel rend plusieurs pistes difficiles, et certains chantiers auraient suspendu leurs coupes.\n\nDes ouvriers auraient aussi signalé des arbres malades et des animaux retrouvés morts. Aucune inspection complète n'a encore permis d'en déterminer la cause.\n\nL'état des chemins explique une partie des retards ; il ne suffit pas à trancher les autres récits. Notre rédaction attend les observations des équipes sur place.",
+          "summary": "Le Courrier rapporte une interruption partielle des travaux forestiers. Il distingue les difficultés d'accès des causes encore inconnues des autres signalements."
+        },
+        "4": {
+          "headline": "LES ASTRONOMES SE PRÉPARENT À L'OCCULTATION",
+          "content": "Les équipes de l'observatoire de Miskatonic procéderont demain à plusieurs relevés scientifiques durant l'éclipse.\n\nLes chercheurs espèrent notamment étudier les variations de température et de luminosité accompagnant l'occultation solaire.\n\nMalgré les nombreuses rumeurs circulant actuellement dans la région, les responsables de l'observatoire rappellent que les éclipses constituent des phénomènes astronomiques naturels et prévisibles.\n\nLes résultats des observations seront publiés dans notre prochaine édition.\n\n---",
+          "summary": "Le Courrier décrit les préparatifs de l'Observatoire. Ses prévisions astronomiques ne résolvent pas les autres événements rapportés en ville."
+        }
+      }
+    },
+    "comparison": {
+      "1": "La Gazette insiste sur les rumeurs de culte ; le Courrier sur les calculs de l'éclipse. Les deux rapportent des informations encore incomplètes. Leurs articles donnent des pistes, pas la cause des événements.",
+      "2": "La Gazette s'intéresse aux veillées et le Courrier aux signalements naturels. Aucun des deux ne démontre que ces faits sont liés, ni qu'ils sont indépendants.",
+      "3": "La Gazette rapproche des absences et des réunions ; le Courrier décrit des chantiers perturbés. Ces articles ne prouvent pas que les mêmes événements expliquent tout.",
+      "4": "La Gazette décrit la peur des habitants ; le Courrier les préparatifs de l'Observatoire. Les calculs du ciel n'expliquent pas à eux seuls ce qui se passe en ville, et la peur ne permet pas davantage d'en connaître la cause.",
+      "title": "CONSTAT — Deux lectures des mêmes événements"
+    },
+    "dialogue": {
+      "gazette1": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Vous avez entendu parler de ces rassemblements dans les bois ?"
+        },
+        {
+          "speaker": "characters.shopkeeper",
+          "text": "Oh, la Gazette... Si un chat disparaît, ils en font une affaire de sorcellerie."
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Vous pensez qu'ils inventent tout ?"
+        },
+        {
+          "speaker": "characters.shopkeeper",
+          "text": "Pas forcément. Mais la peur fait vendre du papier."
+        }
+      ],
+      "courrier1": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Vous croyez que les gens s'inquiètent pour rien ?"
+        },
+        {
+          "speaker": "characters.shopkeeper",
+          "text": "Pour l'éclipse ? Certainement. Pour le reste, je ne sais pas."
+        },
+        {
+          "speaker": "characters.laurence",
+          "text": "Le reste ?"
+        },
+        {
+          "speaker": "characters.shopkeeper",
+          "text": "Les gens sont étranges ici. Je ne saurais pas vous expliquer pourquoi."
+        }
+      ],
+      "business1": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Les affaires vont bien ?"
+        },
+        {
+          "speaker": "characters.shopkeeper",
+          "text": "Le froid garde les gens chez eux. Ils entrent surtout pour se réchauffer près du poêle. J'espère que cela ne durera pas."
+        }
+      ],
+      "gazette2": [
+        {
+          "speaker": "characters.laurence",
+          "text": "La Gazette parle encore de réunions nocturnes."
+        },
+        {
+          "speaker": "characters.shopkeeper",
+          "text": "Ils auraient pu demander à ceux qui habitent ici avant d'imprimer tout cela. On entend des voix, oui. Le journal n'en sait pas beaucoup plus."
+        }
+      ],
+      "courrier2": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Le Courrier reconnaît ne pas savoir ce qui arrive aux animaux."
+        },
+        {
+          "speaker": "characters.shopkeeper",
+          "text": "Au moins, ils le disent. Mais leurs relevés ne feront pas avancer mes livraisons."
+        }
+      ],
+      "business2": [
+        {
+          "speaker": "characters.laurence",
+          "text": "Toujours pas de livraison ?"
+        },
+        {
+          "speaker": "characters.shopkeeper",
+          "text": "Les voitures passent mal. Pour le tabac, il faudra encore attendre. Je vends ce qui me reste."
+        }
+      ]
+    }
+  }
+}

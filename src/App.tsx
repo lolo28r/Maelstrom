@@ -31,6 +31,7 @@ export const App: React.FC = () => {
     const masterVolume = useGameStore((state) => state.masterVolume);
     const musicVolume = useGameStore((state) => state.musicVolume);
     const sfxVolume = useGameStore((state) => state.sfxVolume);
+    const isFamilyPrologue = useGameStore((state) => state.currentScene === 'FamilyPrologueScene');
 
     useEffect(() => {
         if (!gameRef.current) {
@@ -77,7 +78,7 @@ export const App: React.FC = () => {
     }, [masterVolume, musicVolume, sfxVolume]);
 
     return (
-        <div id="game-shell" className="game-shell">
+        <div id="game-shell" className={`game-shell${isFamilyPrologue ? ' family-prologue' : ''}`}>
             {/* Canvas Phaser */}
             <div id="phaser-container" style={{ position: 'absolute', top: 0, right: 0, bottom: 0, left: 0, width: '100%', height: '100%' }} />
 
@@ -103,11 +104,13 @@ export const App: React.FC = () => {
                 onTouchEnd={stopUiEventPropagation}
                 onWheel={stopUiEventPropagation}
             >
+            {!isFamilyPrologue && <>
             <InventoryHUD />
             <CosmicStatusHUD />
             <JournalModal />
             <SmokingOverlay /> {/* <-- C'est lui qui affiche le background smokeBackground.jpg */}
             <ConnectionBoardModal />
+            </>}
 
             {/* Overlays narratifs & Toasts */}
             <NarrativeDialog />

@@ -8,6 +8,11 @@ import { createNarrativeSlice } from './narrativeSlice';
 import { createPersistenceSlice } from './persistenceSlice';
 import { createStatsSlice } from './statsSlice';
 import { createAudioSlice } from './audioSlice';
+import { createPrologueSlice, type PrologueSlice } from './prologueSlice';
+import { createArkhamFamilySlice, type ArkhamFamilySlice } from './arkhamFamilySlice';
+import { createPressSlice, type PressSlice } from './pressSlice';
+import { createDay4WardSlice, type Day4WardSlice } from './day4WardSlice';
+import { createDay4Slice, type Day4Slice } from './day4Slice';
 import type {
     AudioSlice,
     ChoicesSlice,
@@ -29,7 +34,12 @@ export type GameState = StatsSlice
     & JournalSlice
     & DevSlice
     & PersistenceSlice
-    & AudioSlice;
+    & AudioSlice
+    & PrologueSlice
+    & ArkhamFamilySlice
+    & PressSlice
+    & Day4WardSlice
+    & Day4Slice;
 
 export type {
     ActiveDocumentState,
@@ -56,4 +66,9 @@ export const useGameStore = create<GameState>()((set, get, store) => ({
     ...createDevSlice(set, get, store),
     ...createPersistenceSlice(set, get, store),
     ...createAudioSlice(set, get, store),
+    ...createPrologueSlice(set, get, store),
+    ...createArkhamFamilySlice(set, get, store),
+    ...createPressSlice(set, get, store),
+    ...createDay4WardSlice(set, get, store),
+    ...createDay4Slice(set, get, store),
 }));
